@@ -1,0 +1,401 @@
+CODE||DESCRIPTION||DISTANCE
+ach||Acoli,acoli||0.879
+alt||Southern Altai,altai du Sud||0.879
+crh||Crimean Tatar; Crimean Turkish,tatar de Crimé||0.879
+kaa||Kara-Kalpak,karakalpak||0.879
+kaz||kk,Kazakh,kazakh||0.879
+krc||Karachay-Balkar,karatchai balkar||0.879
+kum||Kumyk,koumyk||0.879
+nog||Nogai,nogaï; nogay||0.879
+pap||Papiamento,papiamento||0.879
+sco||Scots,écossais||0.879
+tat||tt,Tatar,tatar||0.879
+tuk||tk,Turkmen,turkmène||0.879
+xal||Kalmyk; Oirat,kalmouk; oïrat||0.879
+ale||Aleut,aléoute||0.8278
+mad||Madurese,madourais||0.8278
+srp||sr,Serbian,serbe||0.8278
+vai||Vai,vaï||0.8278
+was||Washo,washo||0.8278
+uig||ug,Uighur; Uyghur,ouïgour||0.7877
+haw||Hawaiian,hawaïen||0.7532
+ain||Ainu,aïnou||0.7223
+gil||Gilbertese,kiribati||0.7223
+jav||jv,Javanese,javanais||0.7223
+mos||Mossi,moré||0.7223
+rap||Rapanui,rapanui||0.7223
+car||Galibi Carib,karib; galibi; carib||0.6936
+pon||Pohnpeian,pohnpei||0.6936
+aka||ak,Akan,akan||0.6667
+chr||Cherokee,cherokee||0.6667
+kas||ks,Kashmiri,kashmiri||0.6667
+khm||km,Central Khmer,khmer central||0.6667
+nep||ne,Nepali,népalais||0.6667
+shn||Shan,chan||0.6667
+sin||si,Sinhala; Sinhalese,singhalais||0.6667
+cad||Caddo,caddo||0.641
+efi||Efik,efik||0.641
+fij||fj,Fijian,fidjien||0.641
+iba||Iban,iban||0.641
+kan||kn,Kannada,kannada||0.641
+kor||ko,Korean,coréen||0.641
+kru||Kurukh,kurukh||0.641
+lit||lt,Lithuanian,lituanien||0.641
+lui||Luiseno,luiseno||0.641
+mas||Masai,massaï||0.641
+mnc||Manchu,mandchou||0.641
+new||Nepal Bhasa; Newari,nepal bhasa; newari||0.641
+sma||Southern Sami,sami du Sud||0.641
+tel||te,Telugu,télougou||0.641
+tet||Tetum,tetum||0.641
+umb||Umbundu,umbundu||0.641
+wol||wo,Wolof,wolof||0.641
+zun||Zuni,zuni||0.641
+arn||Mapudungun; Mapuche,mapudungun; mapuche; mapuce||0.6162
+bej||Beja; Bedawiyet,bedja||0.6162
+ben||bn,Bengali,bengali||0.6162
+bul||bg,Bulgarian,bulgare||0.6162
+cat||ca,Catalan; Valencian,catalan; valencien||0.6162
+hup||Hupa,hupa||0.6162
+jpn||ja,Japanese,japonais||0.6162
+kac||Kachin; Jingpho,kachin; jingpho||0.6162
+luo||Luo (Kenya and Tanzania),luo (Kenya et Tanzanie)||0.6162
+pol||pl,Polish,polonais||0.6162
+rus||ru,Russian,russe||0.6162
+sel||Selkup,selkoupe||0.6162
+snd||sd,Sindhi,sindhi||0.6162
+tli||Tlingit,tlingit||0.6162
+bre||br,Breton,breton||0.5922
+cha||ch,Chamorro,chamorro||0.5922
+chv||cv,Chuvash,tchouvache||0.5922
+hin||hi,Hindi,hindi||0.5922
+hun||hu,Hungarian,hongrois||0.5922
+kha||Khasi,khasi||0.5922
+kut||Kutenai,kutenai||0.5922
+lav||lv,Latvian,letton||0.5922
+lua||Luba-Lulua,luba-lulua||0.5922
+nob||nb,Bokmål, Norwegian; Norwegian Bokmål,norvégien bokmål||0.5922
+sah||Yakut,iakoute||0.5922
+spa||es,Spanish; Castilian,espagnol; castillan||0.5922
+tgl||tl,Tagalog,tagalog||0.5922
+tur||tr,Turkish,turc||0.5922
+tyv||Tuvinian,touva||0.5922
+yor||yo,Yoruba,yoruba||0.5922
+amh||am,Amharic,amharique||0.5687
+bam||bm,Bambara,bambara||0.5687
+chp||Chipewyan; Dene Suline,chipewyan||0.5687
+eng||en,English,anglais||0.5687
+ewo||Ewondo,éwondo||0.5687
+fin||fi,Finnish,finnois||0.5687
+gaa||Ga,ga||0.5687
+ind||id,Indonesian,indonésien||0.5687
+som||so,Somali,somali||0.5687
+tem||Timne,temne||0.5687
+tha||th,Thai,thaï||0.5687
+tig||Tigre,tigré||0.5687
+yap||Yapese,yapois||0.5687
+abk||ab,Abkhazian,abkhaze||0.5456
+hau||ha,Hausa,haoussa||0.5456
+ibo||ig,Igbo,igbo||0.5456
+kal||kl,Kalaallisut; Greenlandic,groenlandais||0.5456
+kir||ky,Kirghiz; Kyrgyz,kirghiz||0.5456
+nav||nv,Navajo; Navaho,navaho||0.5456
+sad||Sandawe,sandawe||0.5456
+sag||sg,Sango,sango||0.5456
+tsi||Tsimshian,tsimshian||0.5456
+vie||vi,Vietnamese,vietnamien||0.5456
+ewe||ee,Ewe,éwé||0.5228
+inh||Ingush,ingouche||0.5228
+kbd||Kabardian,kabardien||0.5228
+lez||Lezghian,lezghien||0.5228
+mni||Manipuri,manipuri||0.5228
+zul||zu,Zulu,zoulou||0.5228
+ava||av,Avaric,avar||0.5
+bak||ba,Bashkir,bachkir||0.5
+aar||aa,Afar,afar||0.0002
+ace||Achinese,aceh||0.0002
+ada||Adangme,adangme||0.0002
+ady||Adyghe; Adygei,adyghé||0.0002
+afh||Afrihili,afrihili||0.0002
+afr||af,Afrikaans,afrikaans||0.0002
+akk||Akkadian,akkadien||0.0002
+alb||sqi,sq,Albanian,albanais||0.0002
+ang||English, Old (ca.450-1100),anglo-saxon (ca.450-1100)||0.0002
+anp||Angika,angika||0.0002
+ara||ar,Arabic,arabe||0.0002
+arc||Official Aramaic (700-300 BCE); Imperial Aramaic (700-300 BCE),araméen d'empire (700-300 BCE)||0.0002
+arg||an,Aragonese,aragonais||0.0002
+arp||Arapaho,arapaho||0.0002
+arw||Arawak,arawak||0.0002
+asm||as,Assamese,assamais||0.0002
+ast||Asturian; Bable; Leonese; Asturleonese,asturien; bable; léonais; asturoléonais||0.0002
+ave||ae,Avestan,avestique||0.0002
+awa||Awadhi,awadhi||0.0002
+aym||ay,Aymara,aymara||0.0002
+aze||az,Azerbaijani,azéri||0.0002
+bal||Baluchi,baloutchi||0.0002
+ban||Balinese,balinais||0.0002
+bas||Basa,basa||0.0002
+bel||be,Belarusian,biélorusse||0.0002
+bem||Bemba,bemba||0.0002
+bho||Bhojpuri,bhojpuri||0.0002
+bik||Bikol,bikol||0.0002
+bin||Bini; Edo,bini; edo||0.0002
+bis||bi,Bislama,bichlamar||0.0002
+bla||Siksika,blackfoot||0.0002
+bos||bs,Bosnian,bosniaque||0.0002
+bra||Braj,braj||0.0002
+bua||Buriat,bouriate||0.0002
+bug||Buginese,bugi||0.0002
+byn||Blin; Bilin,blin; bilen||0.0002
+ceb||Cebuano,cebuano||0.0002
+chb||Chibcha,chibcha||0.0002
+che||ce,Chechen,tchétchène||0.0002
+chg||Chagatai,djaghataï||0.0002
+chk||Chuukese,chuuk||0.0002
+chm||Mari,mari||0.0002
+chn||Chinook jargon,chinook, jargon||0.0002
+cho||Choctaw,choctaw||0.0002
+chu||cu,Church Slavic; Old Slavonic; Church Slavonic; Old Bulgarian; Old Church Slavonic,slavon d'église; vieux slave; slavon liturgique; vieux bulgare||0.0002
+chy||Cheyenne,cheyenne||0.0002
+cop||Coptic,copte||0.0002
+cor||kw,Cornish,cornique||0.0002
+cos||co,Corsican,corse||0.0002
+cre||cr,Cree,cree||0.0002
+csb||Kashubian,kachoube||0.0002
+dak||Dakota,dakota||0.0002
+dan||da,Danish,danois||0.0002
+dar||Dargwa,dargwa||0.0002
+del||Delaware,delaware||0.0002
+den||Slave (Athapascan),esclave (athapascan)||0.0002
+dgr||Dogrib,dogrib||0.0002
+din||Dinka,dinka||0.0002
+div||dv,Divehi; Dhivehi; Maldivian,maldivien||0.0002
+doi||Dogri,dogri||0.0002
+dsb||Lower Sorbian,bas-sorabe||0.0002
+dua||Duala,douala||0.0002
+dum||Dutch, Middle (ca.1050-1350),néerlandais moyen (ca. 1050-1350)||0.0002
+dyu||Dyula,dioula||0.0002
+dzo||dz,Dzongkha,dzongkha||0.0002
+egy||Egyptian (Ancient),égyptien||0.0002
+eka||Ekajuk,ekajuk||0.0002
+elx||Elamite,élamite||0.0002
+enm||English, Middle (1100-1500),anglais moyen (1100-1500)||0.0002
+epo||eo,Esperanto,espéranto||0.0002
+est||et,Estonian,estonien||0.0002
+fan||Fang,fang||0.0002
+fao||fo,Faroese,féroïen||0.0002
+fat||Fanti,fanti||0.0002
+fil||Filipino; Pilipino,filipino; pilipino||0.0002
+fon||Fon,fon||0.0002
+frm||French, Middle (ca.1400-1600),français moyen (1400-1600)||0.0002
+fro||French, Old (842-ca.1400),français ancien (842-ca.1400)||0.0002
+frr||Northern Frisian,frison septentrional||0.0002
+frs||Eastern Frisian,frison oriental||0.0002
+fry||fy,Western Frisian,frison occidental||0.0002
+ful||ff,Fulah,peul||0.0002
+fur||Friulian,frioulan||0.0002
+gay||Gayo,gayo||0.0002
+gba||Gbaya,gbaya||0.0002
+gez||Geez,guèze||0.0002
+gla||gd,Gaelic; Scottish Gaelic,gaélique; gaélique écossais||0.0002
+gle||ga,Irish,irlandais||0.0002
+glg||gl,Galician,galicien||0.0002
+glv||gv,Manx,manx; mannois||0.0002
+gmh||German, Middle High (ca.1050-1500),allemand, moyen haut (ca. 1050-1500)||0.0002
+goh||German, Old High (ca.750-1050),allemand, vieux haut (ca. 750-1050)||0.0002
+gon||Gondi,gond||0.0002
+gor||Gorontalo,gorontalo||0.0002
+got||Gothic,gothique||0.0002
+grb||Grebo,grebo||0.0002
+grc||Greek, Ancient (to 1453),grec ancien (jusqu'à 1453)||0.0002
+gre||ell,el,Greek, Modern (1453-),grec moderne (après 1453)||0.0002
+grn||gn,Guarani,guarani||0.0002
+gsw||Swiss German; Alemannic; Alsatian,suisse alémanique; alémanique; alsacien||0.0002
+guj||gu,Gujarati,goudjrati||0.0002
+gwi||Gwich'in,gwich'in||0.0002
+hai||Haida,haida||0.0002
+hat||ht,Haitian; Haitian Creole,haïtien; créole haïtien||0.0002
+heb||he,Hebrew,hébreu||0.0002
+her||hz,Herero,herero||0.0002
+hil||Hiligaynon,hiligaynon||0.0002
+hit||Hittite,hittite||0.0002
+hmn||Hmong; Mong,hmong||0.0002
+hmo||ho,Hiri Motu,hiri motu||0.0002
+hrv||hr,Croatian,croate||0.0002
+hsb||Upper Sorbian,haut-sorabe||0.0002
+ido||io,Ido,ido||0.0002
+iii||ii,Sichuan Yi; Nuosu,yi de Sichuan||0.0002
+iku||iu,Inuktitut,inuktitut||0.0002
+ile||ie,Interlingue; Occidental,interlingue||0.0002
+ilo||Iloko,ilocano||0.0002
+ina||ia,Interlingua (International Auxiliary Language Association),interlingua (langue auxiliaire internationale)||0.0002
+ipk||ik,Inupiaq,inupiaq||0.0002
+ita||it,Italian,italien||0.0002
+jbo||Lojban,lojban||0.0002
+jpr||Judeo-Persian,judéo-persan||0.0002
+jrb||Judeo-Arabic,judéo-arabe||0.0002
+kab||Kabyle,kabyle||0.0002
+kam||Kamba,kamba||0.0002
+kau||kr,Kanuri,kanouri||0.0002
+kaw||Kawi,kawi||0.0002
+kho||Khotanese; Sakan,khotanais; sakan||0.0002
+kik||ki,Kikuyu; Gikuyu,kikuyu||0.0002
+kin||rw,Kinyarwanda,rwanda||0.0002
+kmb||Kimbundu,kimbundu||0.0002
+kok||Konkani,konkani||0.0002
+kom||kv,Komi,kom||0.0002
+kon||kg,Kongo,kongo||0.0002
+kos||Kosraean,kosrae||0.0002
+kpe||Kpelle,kpellé||0.0002
+krl||Karelian,carélien||0.0002
+kua||kj,Kuanyama; Kwanyama,kuanyama; kwanyama||0.0002
+kur||ku,Kurdish,kurde||0.0002
+lad||Ladino,judéo-espagnol||0.0002
+lah||Lahnda,lahnda||0.0002
+lam||Lamba,lamba||0.0002
+lao||lo,Lao,lao||0.0002
+lat||la,Latin,latin||0.0002
+lim||li,Limburgan; Limburger; Limburgish,limbourgeois||0.0002
+lin||ln,Lingala,lingala||0.0002
+lol||Mongo,mongo||0.0002
+loz||Lozi,lozi||0.0002
+ltz||lb,Luxembourgish; Letzeburgesch,luxembourgeois||0.0002
+lub||lu,Luba-Katanga,luba-katanga||0.0002
+lug||lg,Ganda,ganda||0.0002
+lun||Lunda,lunda||0.0002
+lus||Lushai,lushai||0.0002
+mag||Magahi,magahi||0.0002
+mah||mh,Marshallese,marshall||0.0002
+mai||Maithili,maithili||0.0002
+mak||Makasar,makassar||0.0002
+mal||ml,Malayalam,malayalam||0.0002
+man||Mandingo,mandingue||0.0002
+mar||mr,Marathi,marathe||0.0002
+mdf||Moksha,moksa||0.0002
+mdr||Mandar,mandar||0.0002
+men||Mende,mendé||0.0002
+mga||Irish, Middle (900-1200),irlandais moyen (900-1200)||0.0002
+mic||Mi'kmaq; Micmac,mi'kmaq; micmac||0.0002
+min||Minangkabau,minangkabau||0.0002
+mis||Uncoded languages,langues non codées||0.0002
+mlg||mg,Malagasy,malgache||0.0002
+mlt||mt,Maltese,maltais||0.0002
+moh||Mohawk,mohawk||0.0002
+mon||mn,Mongolian,mongol||0.0002
+mul||Multiple languages,multilingue||0.0002
+mus||Creek,muskogee||0.0002
+mwl||Mirandese,mirandais||0.0002
+mwr||Marwari,marvari||0.0002
+myv||Erzya,erza||0.0002
+nap||Neapolitan,napolitain||0.0002
+nau||na,Nauru,nauruan||0.0002
+nbl||nr,Ndebele, South; South Ndebele,ndébélé du Sud||0.0002
+nde||nd,Ndebele, North; North Ndebele,ndébélé du Nord||0.0002
+ndo||ng,Ndonga,ndonga||0.0002
+nds||Low German; Low Saxon; German, Low; Saxon, Low,bas allemand; bas saxon; allemand, bas; saxon, bas||0.0002
+nia||Nias,nias||0.0002
+niu||Niuean,niué||0.0002
+nno||nn,Norwegian Nynorsk; Nynorsk, Norwegian,norvégien nynorsk; nynorsk, norvégien||0.0002
+non||Norse, Old,norrois, vieux||0.0002
+nor||no,Norwegian,norvégien||0.0002
+nqo||N'Ko,n'ko||0.0002
+nso||Pedi; Sepedi; Northern Sotho,pedi; sepedi; sotho du Nord||0.0002
+nwc||Classical Newari; Old Newari; Classical Nepal Bhasa,newari classique||0.0002
+nya||ny,Chichewa; Chewa; Nyanja,chichewa; chewa; nyanja||0.0002
+nym||Nyamwezi,nyamwezi||0.0002
+nyn||Nyankole,nyankolé||0.0002
+nyo||Nyoro,nyoro||0.0002
+nzi||Nzima,nzema||0.0002
+oci||oc,Occitan (post 1500); Provençal,occitan (après 1500); provençal||0.0002
+oji||oj,Ojibwa,ojibwa||0.0002
+ori||or,Oriya,oriya||0.0002
+orm||om,Oromo,galla||0.0002
+osa||Osage,osage||0.0002
+oss||os,Ossetian; Ossetic,ossète||0.0002
+ota||Turkish, Ottoman (1500-1928),turc ottoman (1500-1928)||0.0002
+pag||Pangasinan,pangasinan||0.0002
+pal||Pahlavi,pahlavi||0.0002
+pam||Pampanga; Kapampangan,pampangan||0.0002
+pan||pa,Panjabi; Punjabi,pendjabi||0.0002
+pau||Palauan,palau||0.0002
+peo||Persian, Old (ca.600-400 B.C.),perse, vieux (ca. 600-400 av. J.-C.)||0.0002
+phn||Phoenician,phénicien||0.0002
+pli||pi,Pali,pali||0.0002
+por||pt,Portuguese,portugais||0.0002
+pro||Provençal, Old (to 1500),provençal ancien (jusqu'à 1500)||0.0002
+pus||ps,Pushto; Pashto,pachto||0.0002
+que||qu,Quechua,quechua||0.0002
+raj||Rajasthani,rajasthani||0.0002
+rar||Rarotongan; Cook Islands Maori,rarotonga; maori des îles Cook||0.0002
+roh||rm,Romansh,romanche||0.0002
+rom||Romany,tsigane||0.0002
+run||rn,Rundi,rundi||0.0002
+rup||Aromanian; Arumanian; Macedo-Romanian,aroumain; macédo-roumain||0.0002
+sam||Samaritan Aramaic,samaritain||0.0002
+san||sa,Sanskrit,sanskrit||0.0002
+sas||Sasak,sasak||0.0002
+sat||Santali,santal||0.0002
+scn||Sicilian,sicilien||0.0002
+sga||Irish, Old (to 900),irlandais ancien (jusqu'à 900)||0.0002
+sid||Sidamo,sidamo||0.0002
+slv||sl,Slovenian,slovène||0.0002
+sme||se,Northern Sami,sami du Nord||0.0002
+smj||Lule Sami,sami de Lule||0.0002
+smn||Inari Sami,sami d'Inari||0.0002
+smo||sm,Samoan,samoan||0.0002
+sms||Skolt Sami,sami skolt||0.0002
+sna||sn,Shona,shona||0.0002
+snk||Soninke,soninké||0.0002
+sog||Sogdian,sogdien||0.0002
+sot||st,Sotho, Southern,sotho du Sud||0.0002
+srd||sc,Sardinian,sarde||0.0002
+srn||Sranan Tongo,sranan tongo||0.0002
+srr||Serer,sérère||0.0002
+ssw||ss,Swati,swati||0.0002
+suk||Sukuma,sukuma||0.0002
+sun||su,Sundanese,soundanais||0.0002
+sus||Susu,soussou||0.0002
+sux||Sumerian,sumérien||0.0002
+swa||sw,Swahili,swahili||0.0002
+swe||sv,Swedish,suédois||0.0002
+syc||Classical Syriac,syriaque classique||0.0002
+syr||Syriac,syriaque||0.0002
+tah||ty,Tahitian,tahitien||0.0002
+tam||ta,Tamil,tamoul||0.0002
+ter||Tereno,tereno||0.0002
+tgk||tg,Tajik,tadjik||0.0002
+tir||ti,Tigrinya,tigrigna||0.0002
+tiv||Tiv,tiv||0.0002
+tkl||Tokelau,tokelau||0.0002
+tlh||Klingon; tlhIngan-Hol,klingon||0.0002
+tmh||Tamashek,tamacheq||0.0002
+tog||Tonga (Nyasa),tonga (Nyasa)||0.0002
+ton||to,Tonga (Tonga Islands),tongan (Îles Tonga)||0.0002
+tpi||Tok Pisin,tok pisin||0.0002
+tsn||tn,Tswana,tswana||0.0002
+tso||ts,Tsonga,tsonga||0.0002
+tum||Tumbuka,tumbuka||0.0002
+tvl||Tuvalu,tuvalu||0.0002
+twi||tw,Twi,twi||0.0002
+udm||Udmurt,oudmourte||0.0002
+uga||Ugaritic,ougaritique||0.0002
+ukr||uk,Ukrainian,ukrainien||0.0002
+und||Undetermined,indéterminée||0.0002
+urd||ur,Urdu,ourdou||0.0002
+uzb||uz,Uzbek,ouszbek||0.0002
+ven||ve,Venda,venda||0.0002
+vol||vo,Volapük,volapük||0.0002
+vot||Votic,vote||0.0002
+wal||Walamo,walamo||0.0002
+war||Waray,waray||0.0002
+wln||wa,Walloon,wallon||0.0002
+xho||xh,Xhosa,xhosa||0.0002
+yao||Yao,yao||0.0002
+yid||yi,Yiddish,yiddish||0.0002
+zap||Zapotec,zapotèque||0.0002
+zbl||Blissymbols; Blissymbolics; Bliss,symboles Bliss; Bliss||0.0002
+zen||Zenaga,zenaga||0.0002
+zha||za,Zhuang; Chuang,zhuang; chuang||0.0002
+zxx||No linguistic content; Not applicable,pas de contenu linguistique; non applicable||0.0002
+zza||Zaza; Dimili; Dimli; Kirdki; Kirmanjki; Zazaki,zaza; dimili; dimli; kirdki; kirmanjki; zazaki||0.0002

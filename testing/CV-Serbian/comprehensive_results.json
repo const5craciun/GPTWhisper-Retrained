@@ -1,0 +1,77 @@
+{
+    "metadata": {
+        "evaluation_date": "2024-12-15 21:41:01",
+        "base_model": "openai/whisper-small",
+        "finetuned_model": "cbc/whisper-small-ftspeech",
+        "num_samples": null,
+        "dataset": "mozilla-foundation/common_voice_15_0/sr"
+    },
+    "overall_metrics": {
+        "base_model": {
+            "wer": 101.67230738602429,
+            "cer": 87.40658732355384
+        },
+        "finetuned": {
+            "wer": 103.12562213816446,
+            "cer": 91.99649414152597
+        }
+    },
+    "improvement_analysis": {
+        "mean_improvement": -1.557908661456815,
+        "median_improvement": 0.0,
+        "std_improvement": 12.59783291467096,
+        "percent_improved": 4.127443881245474,
+        "best_cases": [
+            {
+                "reference": "\u043d\u0435\u043c\u0430 \u0434\u0438\u043b\u0435\u043c\u0435",
+                "base_pred": "nema di li je me",
+                "finetuned_pred": "nema di nema",
+                "improvement": 100.0,
+                "base_wer": 250.0,
+                "finetuned_wer": 150.0
+            },
+            {
+                "reference": "\u0435 \u0458\u0430 \u043d\u0438\u0441\u0430\u043c",
+                "base_pred": "e i ani i sam",
+                "finetuned_pred": "e janjisa",
+                "improvement": 66.66666666666669,
+                "base_wer": 166.66666666666669,
+                "finetuned_wer": 100.0
+            },
+            {
+                "reference": "\u0437\u0430\u0443\u0437\u0435\u0442\u043e \u0458\u0435",
+                "base_pred": "zaoze 2 je",
+                "finetuned_pred": "zauzeta je",
+                "improvement": 50.0,
+                "base_wer": 150.0,
+                "finetuned_wer": 100.0
+            }
+        ],
+        "worst_cases": [
+            {
+                "reference": "\u0440\u0443\u0441\u0438\u0458\u0430 \u0458\u0435 \u0440\u0435\u0430\u043b\u043d\u043e\u0441\u0442",
+                "base_pred": "rusije je realnost",
+                "finetuned_pred": "me rocija ja da je omnost",
+                "improvement": -100.0,
+                "base_wer": 100.0,
+                "finetuned_wer": 200.0
+            },
+            {
+                "reference": "\u043f\u043e\u0433\u043b\u0435\u0434\u0430\u0458\u0442\u0435 \u0441\u0430\u043c\u043e",
+                "base_pred": "poledajte samo",
+                "finetuned_pred": "bolje da jekte samo",
+                "improvement": -100.0,
+                "base_wer": 100.0,
+                "finetuned_wer": 200.0
+            },
+            {
+                "reference": "\u0430 \u0448\u0442\u043e \u0458\u0435",
+                "base_pred": "\u0430 \u0448\u0442\u043e \u0458\u0435",
+                "finetuned_pred": "astoje",
+                "improvement": -100.0,
+                "base_wer": 0.0,
+                "finetuned_wer": 100.0
+            }
+        ]
+    }
+}

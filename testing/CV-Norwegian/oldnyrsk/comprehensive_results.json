@@ -1,0 +1,77 @@
+{
+    "metadata": {
+        "evaluation_date": "2024-12-15 12:49:12",
+        "base_model": "openai/whisper-small",
+        "finetuned_model": "cbc/whisper-small-ftspeech",
+        "num_samples": null,
+        "dataset": "mozilla-foundation/common_voice_15_0/nn-NO"
+    },
+    "overall_metrics": {
+        "base_model": {
+            "wer": 57.028824833702885,
+            "cer": 20.086580086580085
+        },
+        "finetuned": {
+            "wer": 76.05321507760532,
+            "cer": 33.04761904761905
+        }
+    },
+    "improvement_analysis": {
+        "mean_improvement": -19.66193231371803,
+        "median_improvement": -17.42424242424243,
+        "std_improvement": 26.444323229274072,
+        "percent_improved": 11.785714285714285,
+        "best_cases": [
+            {
+                "reference": "noko moderator trenger vi ikkje",
+                "base_pred": "n\u00e5 kommer det r\u00e5tt hver tenker vi ikke",
+                "finetuned_pred": "nokomoderat tvinger vi ikke",
+                "improvement": 60.0,
+                "base_wer": 140.0,
+                "finetuned_wer": 80.0
+            },
+            {
+                "reference": "eit favorittspr\u00e5k",
+                "base_pred": "edd favorit spr\u00e5k",
+                "finetuned_pred": "et favoritsblok",
+                "improvement": 50.0,
+                "base_wer": 150.0,
+                "finetuned_wer": 100.0
+            },
+            {
+                "reference": "om \u00e5 skrive ein erotisk roman",
+                "base_pred": "og man skriver en erotisk roman",
+                "finetuned_pred": "om \u00e5 skrive en erotisk roman",
+                "improvement": 49.99999999999999,
+                "base_wer": 66.66666666666666,
+                "finetuned_wer": 16.666666666666664
+            }
+        ],
+        "worst_cases": [
+            {
+                "reference": "eg er eg",
+                "base_pred": "eg er eg",
+                "finetuned_pred": "er det \u00e6rk",
+                "improvement": -100.0,
+                "base_wer": 0.0,
+                "finetuned_wer": 100.0
+            },
+            {
+                "reference": "minst ein elefant",
+                "base_pred": "minst ein elefant",
+                "finetuned_pred": "mindstegn eller fond",
+                "improvement": -100.0,
+                "base_wer": 0.0,
+                "finetuned_wer": 100.0
+            },
+            {
+                "reference": "ein skuffelse",
+                "base_pred": "en skuffelse",
+                "finetuned_pred": "er en sk\u00f8ftf\u00e6lse",
+                "improvement": -100.0,
+                "base_wer": 50.0,
+                "finetuned_wer": 150.0
+            }
+        ]
+    }
+}

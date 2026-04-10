@@ -1,0 +1,77 @@
+{
+    "metadata": {
+        "evaluation_date": "2024-12-16 19:34:58",
+        "base_model": "openai/whisper-small",
+        "finetuned_model": "cbc/whisper-small-ftspeech",
+        "num_samples": 2500,
+        "dataset": "alexandrainst/ftspeech/default"
+    },
+    "overall_metrics": {
+        "base_model": {
+            "wer": 34.199304598832256,
+            "cer": 18.040693798348563
+        },
+        "finetuned": {
+            "wer": 33.61761682958298,
+            "cer": 24.532110706796825
+        }
+    },
+    "improvement_analysis": {
+        "mean_improvement": -1.9809409813442904,
+        "median_improvement": 15.0,
+        "std_improvement": 108.21056149702062,
+        "percent_improved": 74.51690821256038,
+        "best_cases": [
+            {
+                "reference": "modtager f\u00f8lsomme oplysninger",
+                "base_pred": "det er en god m\u00e5de til at f\u00f8lge som oplysninger",
+                "finetuned_pred": "modtager f\u00f8lsomme oplysninger",
+                "improvement": 300.0,
+                "base_wer": 300.0,
+                "finetuned_wer": 0.0
+            },
+            {
+                "reference": "forladt kontanthj\u00e6lpssystemet",
+                "base_pred": "for at l\u00e6re kontant i systemet",
+                "finetuned_pred": "forl\u00e6rt kontanthj\u00e6lpssystemet",
+                "improvement": 250.0,
+                "base_wer": 300.0,
+                "finetuned_wer": 50.0
+            },
+            {
+                "reference": "noget",
+                "base_pred": "hvad er det",
+                "finetuned_pred": "det",
+                "improvement": 200.0,
+                "base_wer": 300.0,
+                "finetuned_wer": 100.0
+            }
+        ],
+        "worst_cases": [
+            {
+                "reference": "milit\u00e6r hele retssystemet",
+                "base_pred": "1 milit\u00e6r hele rettsystemet",
+                "finetuned_pred": "dansk sikkerhedspolitik b\u00f8r b\u00e5de diplomatisk med 1 milit\u00e6rt stedv\u00e6relse gennem 1 internationalt efterretningssamarbejde prioritere en indsats som sikrer dansk national selvst\u00e6ndighed ogs\u00e5 p\u00e5 lang sigt danmark har brug for at indg\u00e5 politisk milit\u00e6r alliance med de venligstjernede lande for at kunne beskytte den status som 1 selvstedtet land hvor danskerne kan leve frit bestemme over deres liv",
+                "improvement": -1800.0,
+                "base_wer": 66.66666666666666,
+                "finetuned_wer": 1866.6666666666667
+            },
+            {
+                "reference": "til nybyggeri at landsbyggefonden",
+                "base_pred": "landsbyggefronten",
+                "finetuned_pred": "\u00e5rs 5 \u00e5rs efter synes sikre at der gribes hurtigt ind s\u00e5 byggeskaderne ved renoveringsarbejdet kan udbedres i tide samtidig sikrer ordningen at der hens\u00e6ttes bel\u00f8b til eventuelle skader i forbindelse med renoveringen den eksisterende byggeskadefond for nybyggeri udvides med en ny afdeling der f\u00e5r til opgave at d\u00e6kke byggesskader i forbindelse mellem renoveringer b sf opdeles i 2 afdelinger en for ny byggeri en for renovering bidrager til at udvide",
+                "improvement": -1600.0,
+                "base_wer": 100.0,
+                "finetuned_wer": 1700.0
+            },
+            {
+                "reference": "l\u00e6ngerevarende arbejdsl\u00f8shed",
+                "base_pred": "l\u00e6ngere var en arbejdsl\u00f8ses",
+                "finetuned_pred": "pr\u00f8ver at vi er afviklet landsbyggefondens venteliste til renovering inden for en rimelig periode hvor vi hver dag i november f\u00f8lger op p\u00e5 hvordan afviklingen g\u00e5r vi forh\u00f8jer derfor at renoveringsrammen er ekstraordin\u00e6rt med",
+                "improvement": -1500.0,
+                "base_wer": 200.0,
+                "finetuned_wer": 1700.0
+            }
+        ]
+    }
+}

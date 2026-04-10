@@ -1,0 +1,77 @@
+{
+    "metadata": {
+        "evaluation_date": "2024-12-16 21:08:49",
+        "base_model": "openai/whisper-small",
+        "finetuned_model": "cbc/whisper-small-ftspeech",
+        "num_samples": null,
+        "dataset": "mozilla-foundation/common_voice_15_0/sv-SE"
+    },
+    "overall_metrics": {
+        "base_model": {
+            "wer": 21.850125680770844,
+            "cer": 8.075621986036802
+        },
+        "finetuned": {
+            "wer": 53.80446166736489,
+            "cer": 26.219140615628223
+        }
+    },
+    "improvement_analysis": {
+        "mean_improvement": -32.82521599864684,
+        "median_improvement": -30.769230769230777,
+        "std_improvement": 31.633465135006418,
+        "percent_improved": 5.908562572646261,
+        "best_cases": [
+            {
+                "reference": "en svart delfin",
+                "base_pred": "den \u00e4r svart och fin",
+                "finetuned_pred": "en svart delfin",
+                "improvement": 133.33333333333331,
+                "base_wer": 133.33333333333331,
+                "finetuned_wer": 0.0
+            },
+            {
+                "reference": "bort bort f\u00e5geld\u00f6dare",
+                "base_pred": "b\u00e5t b\u00e5t f\u00e5gel d\u00e4r d\u00e4r",
+                "finetuned_pred": "bort bort f\u00e5r gildet",
+                "improvement": 100.00000000000003,
+                "base_wer": 166.66666666666669,
+                "finetuned_wer": 66.66666666666666
+            },
+            {
+                "reference": "isen bryter upp",
+                "base_pred": "i sen bl\u00f6ter upp",
+                "finetuned_pred": "isen bryter upp",
+                "improvement": 100.0,
+                "base_wer": 100.0,
+                "finetuned_wer": 0.0
+            }
+        ],
+        "worst_cases": [
+            {
+                "reference": "f\u00f6rutom pacifism",
+                "base_pred": "f\u00f6rutom pacifism",
+                "finetuned_pred": "f\u00e5 ut dem passivissen",
+                "improvement": -200.0,
+                "base_wer": 0.0,
+                "finetuned_wer": 200.0
+            },
+            {
+                "reference": "en f\u00f6rbannad zebra",
+                "base_pred": "en f\u00f6rbannad zebra",
+                "finetuned_pred": "j\u00e4mf\u00f6rt med att det ser bra",
+                "improvement": -200.0,
+                "base_wer": 0.0,
+                "finetuned_wer": 200.0
+            },
+            {
+                "reference": "han sm\u00e5log",
+                "base_pred": "han sm\u00e5log",
+                "finetuned_pred": "har en sm\u00e5 log",
+                "improvement": -200.0,
+                "base_wer": 0.0,
+                "finetuned_wer": 200.0
+            }
+        ]
+    }
+}

@@ -1,0 +1,280 @@
+Running on desktop1.hpc.itu.dk:
+Requirement already satisfied: transformers in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (4.47.0)
+Requirement already satisfied: evaluate in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (0.4.3)
+Requirement already satisfied: filelock in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (3.13.1)
+Requirement already satisfied: huggingface-hub<1.0,>=0.24.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (0.26.3)
+Requirement already satisfied: numpy>=1.17 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (1.26.4)
+Requirement already satisfied: packaging>=20.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (24.2)
+Requirement already satisfied: pyyaml>=5.1 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (6.0.2)
+Requirement already satisfied: regex!=2019.12.17 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (2024.11.6)
+Requirement already satisfied: requests in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (2.32.3)
+Requirement already satisfied: tokenizers<0.22,>=0.21 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (0.21.0)
+Requirement already satisfied: safetensors>=0.4.1 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (0.4.5)
+Requirement already satisfied: tqdm>=4.27 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (4.67.1)
+Requirement already satisfied: datasets>=2.0.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from evaluate) (3.1.0)
+Requirement already satisfied: dill in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from evaluate) (0.3.8)
+Requirement already satisfied: pandas in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from evaluate) (2.2.3)
+Requirement already satisfied: xxhash in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from evaluate) (3.5.0)
+Requirement already satisfied: multiprocess in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from evaluate) (0.70.16)
+Requirement already satisfied: fsspec>=2021.05.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from fsspec[http]>=2021.05.0->evaluate) (2024.9.0)
+Requirement already satisfied: pyarrow>=15.0.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from datasets>=2.0.0->evaluate) (16.1.0)
+Requirement already satisfied: aiohttp in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from datasets>=2.0.0->evaluate) (3.11.9)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from huggingface-hub<1.0,>=0.24.0->transformers) (4.12.2)
+Requirement already satisfied: charset-normalizer<4,>=2 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from requests->transformers) (3.3.2)
+Requirement already satisfied: idna<4,>=2.5 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from requests->transformers) (3.7)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from requests->transformers) (2.2.3)
+Requirement already satisfied: certifi>=2017.4.17 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from requests->transformers) (2024.8.30)
+Requirement already satisfied: python-dateutil>=2.8.2 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from pandas->evaluate) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from pandas->evaluate) (2024.1)
+Requirement already satisfied: tzdata>=2022.7 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from pandas->evaluate) (2024.2)
+Requirement already satisfied: aiohappyeyeballs>=2.3.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from aiohttp->datasets>=2.0.0->evaluate) (2.4.4)
+Requirement already satisfied: aiosignal>=1.1.2 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from aiohttp->datasets>=2.0.0->evaluate) (1.3.1)
+Requirement already satisfied: attrs>=17.3.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from aiohttp->datasets>=2.0.0->evaluate) (24.2.0)
+Requirement already satisfied: frozenlist>=1.1.1 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from aiohttp->datasets>=2.0.0->evaluate) (1.5.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from aiohttp->datasets>=2.0.0->evaluate) (6.1.0)
+Requirement already satisfied: propcache>=0.2.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from aiohttp->datasets>=2.0.0->evaluate) (0.2.1)
+Requirement already satisfied: yarl<2.0,>=1.17.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from aiohttp->datasets>=2.0.0->evaluate) (1.18.3)
+Requirement already satisfied: six>=1.5 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from python-dateutil>=2.8.2->pandas->evaluate) (1.17.0)
+/home/gifa/.conda/envs/pytorchenv/bin/python
+Python 3.12.2
+NVIDIA GeForce RTX 2070
+WARNING: The dataset language default does not match the model language (da). If this is on purpose, ignore.
+Evaluation Configuration:
+Base Model: whisper-small
+Fine-tuned Model: whisper-small-ftspeech
+Number of samples: 2500
+Batch size: 8
+Max audio length: 30.0 seconds
+Dataset: alexandrainst/ftspeech/default
+
+Loading dataset...
+Full dataset size: 5837
+Available fields: ['utterance_id', 'speaker_gender', 'sentence', 'speaker_id', 'audio']
+
+Selecting 2500 samples...
+Selected dataset size: 2500
+
+Dataset Overview and Characteristics:
+==================================================
+Dataset Overview:
+--------------------------------------------------
+Number of samples: 2500
+Features available: ['utterance_id', 'speaker_gender', 'sentence', 'speaker_id', 'audio']
+
+Audio Characteristics:
+--------------------------------------------------
+Sampling rate: 16000 Hz
+Average duration: 7.11 seconds
+Min duration: 2.00 seconds
+Max duration: 57.11 seconds
+
+Text Characteristics:
+--------------------------------------------------
+Average words per sample: 19.23
+Min words: 1
+Max words: 154
+
+Number of unique speakers: 18
+
+Example Sample:
+--------------------------------------------------
+Text: lovforslagets formål er at oprette et samlet disciplinær og klagenævn og det er meningen at nævnet skal overtage erhvervs og byggestyrelsens behandling af disciplinærsager og behandlingen af forbrugerklager over tilstandsrapporter fra ankenævnet for huseftersyn i dansk folkeparti mener vi også at oprettelsen af et samlet uafhængigt disciplinært klagenævn for de to
+Speaker ID: S018
+Duration: 25.17 seconds
+
+Generating dataset distribution plots...
+
+Starting model comparison...
+Using CUDA GPU: NVIDIA GeForce RTX 2070
+Loading base model...
+Loading fine-tuned model...
+Loading dataset...
+
+Processing dataset...
+  0%|          | 0/313 [00:00<?, ?it/s]You have passed task=transcribe, but also have set `forced_decoder_ids` to [[1, 50259], [2, 50359], [3, 50363]] which creates a conflict. `forced_decoder_ids` will be ignored in favor of task=transcribe.
+From v4.47 onwards, when a model cache is to be returned, `generate` will return a `Cache` instance instead by default (as opposed to the legacy tuple of tuples format). If you want to keep returning the legacy format, please set `return_legacy_cache=True`.
+  0%|          | 1/313 [00:33<2:54:19, 33.52s/it]  1%|          | 2/313 [01:08<2:57:45, 34.29s/it]  1%|          | 3/313 [01:27<2:20:46, 27.25s/it]  1%|▏         | 4/313 [01:48<2:07:19, 24.72s/it]  2%|▏         | 5/313 [02:22<2:23:59, 28.05s/it]  2%|▏         | 6/313 [02:41<2:08:39, 25.14s/it]  2%|▏         | 7/313 [02:58<1:53:50, 22.32s/it]  3%|▎         | 8/313 [03:08<1:34:08, 18.52s/it]  3%|▎         | 9/313 [03:20<1:23:52, 16.55s/it]  3%|▎         | 10/313 [03:28<1:09:25, 13.75s/it]  4%|▎         | 11/313 [04:04<1:43:53, 20.64s/it]  4%|▍         | 12/313 [04:31<1:54:05, 22.74s/it]  4%|▍         | 13/313 [05:06<2:11:14, 26.25s/it]  4%|▍         | 14/313 [05:17<1:48:16, 21.73s/it]  5%|▍         | 15/313 [05:51<2:06:45, 25.52s/it]  5%|▌         | 16/313 [06:00<1:40:47, 20.36s/it]  5%|▌         | 17/313 [06:40<2:10:05, 26.37s/it]  6%|▌         | 18/313 [07:12<2:17:48, 28.03s/it]  6%|▌         | 19/313 [07:45<2:24:30, 29.49s/it]  6%|▋         | 20/313 [07:58<1:59:46, 24.53s/it]  7%|▋         | 21/313 [08:33<2:15:13, 27.79s/it]  7%|▋         | 22/313 [08:49<1:57:19, 24.19s/it]  7%|▋         | 23/313 [09:16<2:01:13, 25.08s/it]  8%|▊         | 24/313 [09:27<1:40:18, 20.82s/it]  8%|▊         | 25/313 [09:51<1:45:08, 21.90s/it]  8%|▊         | 26/313 [10:19<1:52:55, 23.61s/it]  9%|▊         | 27/313 [10:38<1:45:37, 22.16s/it]  9%|▉         | 28/313 [10:57<1:40:53, 21.24s/it]  9%|▉         | 29/313 [11:14<1:35:16, 20.13s/it] 10%|▉         | 30/313 [11:30<1:28:19, 18.73s/it] 10%|▉         | 31/313 [11:42<1:17:58, 16.59s/it] 10%|█         | 32/313 [11:52<1:08:28, 14.62s/it] 11%|█         | 33/313 [12:03<1:03:18, 13.57s/it] 11%|█         | 34/313 [12:13<57:54, 12.45s/it]   11%|█         | 35/313 [12:29<1:03:29, 13.70s/it] 12%|█▏        | 36/313 [12:41<1:01:06, 13.24s/it] 12%|█▏        | 37/313 [12:54<59:49, 13.01s/it]   12%|█▏        | 38/313 [13:08<1:01:20, 13.38s/it] 12%|█▏        | 39/313 [13:33<1:17:04, 16.88s/it] 13%|█▎        | 40/313 [13:47<1:12:56, 16.03s/it] 13%|█▎        | 41/313 [13:56<1:03:35, 14.03s/it] 13%|█▎        | 42/313 [14:08<59:20, 13.14s/it]   14%|█▎        | 43/313 [14:17<54:39, 12.15s/it] 14%|█▍        | 44/313 [14:40<1:08:18, 15.24s/it] 14%|█▍        | 45/313 [15:11<1:29:14, 19.98s/it] 15%|█▍        | 46/313 [15:24<1:19:44, 17.92s/it] 15%|█▌        | 47/313 [15:43<1:21:28, 18.38s/it] 15%|█▌        | 48/313 [15:54<1:10:52, 16.05s/it] 16%|█▌        | 49/313 [16:08<1:07:57, 15.45s/it] 16%|█▌        | 50/313 [16:17<59:03, 13.47s/it]   16%|█▋        | 51/313 [16:29<57:04, 13.07s/it] 17%|█▋        | 52/313 [16:41<54:46, 12.59s/it] 17%|█▋        | 53/313 [16:49<48:57, 11.30s/it] 17%|█▋        | 54/313 [17:03<52:31, 12.17s/it] 18%|█▊        | 55/313 [17:21<1:00:19, 14.03s/it] 18%|█▊        | 56/313 [17:38<1:03:32, 14.83s/it] 18%|█▊        | 57/313 [17:47<56:16, 13.19s/it]   19%|█▊        | 58/313 [18:03<59:41, 14.04s/it] 19%|█▉        | 59/313 [18:16<56:55, 13.45s/it] 19%|█▉        | 60/313 [18:25<51:14, 12.15s/it] 19%|█▉        | 61/313 [18:36<50:16, 11.97s/it] 20%|█▉        | 62/313 [18:53<55:53, 13.36s/it] 20%|██        | 63/313 [19:04<53:00, 12.72s/it] 20%|██        | 64/313 [19:23<1:01:03, 14.71s/it] 21%|██        | 65/313 [19:59<1:27:05, 21.07s/it] 21%|██        | 66/313 [20:12<1:16:54, 18.68s/it] 21%|██▏       | 67/313 [20:35<1:21:46, 19.95s/it] 22%|██▏       | 68/313 [20:56<1:22:10, 20.13s/it] 22%|██▏       | 69/313 [21:18<1:24:09, 20.70s/it] 22%|██▏       | 70/313 [21:37<1:21:40, 20.17s/it] 23%|██▎       | 71/313 [21:47<1:08:40, 17.03s/it] 23%|██▎       | 72/313 [22:06<1:11:04, 17.69s/it] 23%|██▎       | 73/313 [22:29<1:17:51, 19.46s/it] 24%|██▎       | 74/313 [22:55<1:25:21, 21.43s/it] 24%|██▍       | 75/313 [23:06<1:11:47, 18.10s/it] 24%|██▍       | 76/313 [23:29<1:18:14, 19.81s/it] 25%|██▍       | 77/313 [23:47<1:15:09, 19.11s/it] 25%|██▍       | 78/313 [23:55<1:02:20, 15.92s/it] 25%|██▌       | 79/313 [24:14<1:05:22, 16.76s/it] 26%|██▌       | 80/313 [24:34<1:08:59, 17.77s/it] 26%|██▌       | 81/313 [24:51<1:07:31, 17.46s/it] 26%|██▌       | 82/313 [25:24<1:25:34, 22.23s/it] 27%|██▋       | 83/313 [25:41<1:18:58, 20.60s/it] 27%|██▋       | 84/313 [25:53<1:08:15, 17.88s/it] 27%|██▋       | 85/313 [26:11<1:08:16, 17.97s/it] 27%|██▋       | 86/313 [26:39<1:19:34, 21.03s/it] 28%|██▊       | 87/313 [27:08<1:28:37, 23.53s/it] 28%|██▊       | 88/313 [27:17<1:11:45, 19.14s/it] 28%|██▊       | 89/313 [27:50<1:27:06, 23.33s/it] 29%|██▉       | 90/313 [28:08<1:20:05, 21.55s/it] 29%|██▉       | 91/313 [28:42<1:33:58, 25.40s/it] 29%|██▉       | 92/313 [29:09<1:34:35, 25.68s/it] 30%|██▉       | 93/313 [29:36<1:36:03, 26.20s/it] 30%|███       | 94/313 [30:03<1:36:12, 26.36s/it] 30%|███       | 95/313 [30:34<1:41:10, 27.85s/it] 31%|███       | 96/313 [30:45<1:22:45, 22.88s/it] 31%|███       | 97/313 [31:20<1:35:28, 26.52s/it] 31%|███▏      | 98/313 [31:36<1:23:04, 23.18s/it] 32%|███▏      | 99/313 [31:48<1:11:19, 20.00s/it] 32%|███▏      | 100/313 [32:22<1:25:25, 24.07s/it] 32%|███▏      | 101/313 [32:33<1:11:21, 20.20s/it] 33%|███▎      | 102/313 [32:52<1:09:34, 19.78s/it] 33%|███▎      | 103/313 [33:03<59:59, 17.14s/it]   33%|███▎      | 104/313 [33:12<51:46, 14.87s/it] 34%|███▎      | 105/313 [33:20<43:49, 12.64s/it] 34%|███▍      | 106/313 [33:30<41:13, 11.95s/it] 34%|███▍      | 107/313 [33:43<42:07, 12.27s/it] 35%|███▍      | 108/313 [33:56<42:44, 12.51s/it] 35%|███▍      | 109/313 [34:15<49:01, 14.42s/it] 35%|███▌      | 110/313 [34:29<48:36, 14.37s/it] 35%|███▌      | 111/313 [34:38<42:08, 12.52s/it] 36%|███▌      | 112/313 [34:53<44:25, 13.26s/it] 36%|███▌      | 113/313 [35:04<42:16, 12.68s/it] 36%|███▋      | 114/313 [35:17<42:13, 12.73s/it] 37%|███▋      | 115/313 [35:36<48:49, 14.80s/it] 37%|███▋      | 116/313 [36:05<1:02:32, 19.05s/it] 37%|███▋      | 117/313 [36:20<57:51, 17.71s/it]   38%|███▊      | 118/313 [36:31<51:06, 15.73s/it] 38%|███▊      | 119/313 [36:51<55:25, 17.14s/it] 38%|███▊      | 120/313 [37:01<47:27, 14.75s/it] 39%|███▊      | 121/313 [37:13<44:34, 13.93s/it] 39%|███▉      | 122/313 [37:30<47:18, 14.86s/it] 39%|███▉      | 123/313 [37:49<51:46, 16.35s/it] 40%|███▉      | 124/313 [38:06<51:25, 16.32s/it] 40%|███▉      | 125/313 [38:37<1:05:06, 20.78s/it] 40%|████      | 126/313 [39:07<1:13:23, 23.55s/it] 41%|████      | 127/313 [39:22<1:05:00, 20.97s/it] 41%|████      | 128/313 [39:35<57:33, 18.67s/it]   41%|████      | 129/313 [39:57<59:54, 19.54s/it] 42%|████▏     | 130/313 [40:19<1:02:20, 20.44s/it] 42%|████▏     | 131/313 [40:36<58:41, 19.35s/it]   42%|████▏     | 132/313 [41:04<1:06:32, 22.06s/it] 42%|████▏     | 133/313 [41:22<1:01:58, 20.66s/it] 43%|████▎     | 134/313 [41:49<1:07:27, 22.61s/it] 43%|████▎     | 135/313 [42:04<59:54, 20.20s/it]   43%|████▎     | 136/313 [42:15<51:55, 17.60s/it] 44%|████▍     | 137/313 [42:35<53:57, 18.39s/it] 44%|████▍     | 138/313 [42:51<50:51, 17.43s/it] 44%|████▍     | 139/313 [43:00<43:53, 15.14s/it] 45%|████▍     | 140/313 [43:19<46:54, 16.27s/it] 45%|████▌     | 141/313 [43:38<48:53, 17.05s/it] 45%|████▌     | 142/313 [43:56<49:07, 17.24s/it] 46%|████▌     | 143/313 [44:10<46:32, 16.43s/it] 46%|████▌     | 144/313 [44:36<53:46, 19.09s/it] 46%|████▋     | 145/313 [44:49<48:39, 17.38s/it] 47%|████▋     | 146/313 [45:02<45:00, 16.17s/it] 47%|████▋     | 147/313 [45:19<45:25, 16.42s/it] 47%|████▋     | 148/313 [45:53<59:03, 21.48s/it] 48%|████▊     | 149/313 [46:12<56:34, 20.70s/it] 48%|████▊     | 150/313 [46:27<51:43, 19.04s/it] 48%|████▊     | 151/313 [46:47<52:00, 19.26s/it] 49%|████▊     | 152/313 [46:59<45:50, 17.08s/it] 49%|████▉     | 153/313 [47:12<42:27, 15.92s/it] 49%|████▉     | 154/313 [47:24<39:34, 14.93s/it] 50%|████▉     | 155/313 [47:47<45:30, 17.28s/it] 50%|████▉     | 156/313 [48:00<41:37, 15.91s/it] 50%|█████     | 157/313 [48:10<36:35, 14.07s/it] 50%|█████     | 158/313 [48:28<39:28, 15.28s/it] 51%|█████     | 159/313 [48:44<40:21, 15.72s/it] 51%|█████     | 160/313 [49:00<39:50, 15.63s/it] 51%|█████▏    | 161/313 [49:20<43:10, 17.04s/it] 52%|█████▏    | 162/313 [49:33<39:42, 15.78s/it] 52%|█████▏    | 163/313 [49:54<43:37, 17.45s/it] 52%|█████▏    | 164/313 [50:15<46:02, 18.54s/it] 53%|█████▎    | 165/313 [50:38<48:21, 19.60s/it] 53%|█████▎    | 166/313 [51:00<49:59, 20.40s/it] 53%|█████▎    | 167/313 [51:16<46:13, 19.00s/it] 54%|█████▎    | 168/313 [51:51<58:02, 24.02s/it] 54%|█████▍    | 169/313 [52:17<59:02, 24.60s/it] 54%|█████▍    | 170/313 [52:36<54:31, 22.88s/it] 55%|█████▍    | 171/313 [52:50<47:37, 20.13s/it] 55%|█████▍    | 172/313 [53:25<57:46, 24.59s/it] 55%|█████▌    | 173/313 [53:57<1:02:56, 26.98s/it] 56%|█████▌    | 174/313 [54:36<1:10:36, 30.48s/it] 56%|█████▌    | 175/313 [55:10<1:12:17, 31.43s/it] 56%|█████▌    | 176/313 [55:21<58:10, 25.48s/it]   57%|█████▋    | 177/313 [55:35<49:27, 21.82s/it] 57%|█████▋    | 178/313 [55:53<46:44, 20.78s/it] 57%|█████▋    | 179/313 [56:11<44:28, 19.92s/it] 58%|█████▊    | 180/313 [56:34<46:11, 20.83s/it] 58%|█████▊    | 181/313 [56:50<42:57, 19.53s/it] 58%|█████▊    | 182/313 [57:01<37:00, 16.95s/it] 58%|█████▊    | 183/313 [57:31<44:57, 20.75s/it] 59%|█████▉    | 184/313 [57:45<40:06, 18.66s/it] 59%|█████▉    | 185/313 [58:02<38:59, 18.28s/it] 59%|█████▉    | 186/313 [58:23<40:27, 19.11s/it] 60%|█████▉    | 187/313 [58:43<40:29, 19.28s/it] 60%|██████    | 188/313 [58:55<35:42, 17.14s/it] 60%|██████    | 189/313 [59:10<34:05, 16.49s/it] 61%|██████    | 190/313 [59:27<33:58, 16.57s/it] 61%|██████    | 191/313 [59:38<30:14, 14.88s/it] 61%|██████▏   | 192/313 [59:50<28:40, 14.22s/it] 62%|██████▏   | 193/313 [1:00:07<29:53, 14.94s/it] 62%|██████▏   | 194/313 [1:00:29<33:57, 17.12s/it] 62%|██████▏   | 195/313 [1:00:44<32:37, 16.59s/it] 63%|██████▎   | 196/313 [1:00:52<27:01, 13.86s/it] 63%|██████▎   | 197/313 [1:01:27<39:18, 20.33s/it] 63%|██████▎   | 198/313 [1:01:43<36:34, 19.08s/it] 64%|██████▎   | 199/313 [1:01:58<33:44, 17.75s/it] 64%|██████▍   | 200/313 [1:02:24<37:53, 20.12s/it] 64%|██████▍   | 201/313 [1:02:37<33:32, 17.96s/it] 65%|██████▍   | 202/313 [1:02:48<29:45, 16.09s/it] 65%|██████▍   | 203/313 [1:03:03<28:37, 15.61s/it] 65%|██████▌   | 204/313 [1:03:14<25:59, 14.31s/it] 65%|██████▌   | 205/313 [1:03:38<31:04, 17.26s/it] 66%|██████▌   | 206/313 [1:04:04<35:13, 19.75s/it] 66%|██████▌   | 207/313 [1:04:42<44:22, 25.12s/it] 66%|██████▋   | 208/313 [1:05:17<49:18, 28.18s/it] 67%|██████▋   | 209/313 [1:05:32<42:05, 24.29s/it] 67%|██████▋   | 210/313 [1:05:50<38:37, 22.50s/it] 67%|██████▋   | 211/313 [1:06:02<32:31, 19.13s/it] 68%|██████▊   | 212/313 [1:06:16<29:58, 17.81s/it] 68%|██████▊   | 213/313 [1:06:39<31:53, 19.13s/it] 68%|██████▊   | 214/313 [1:06:53<29:13, 17.72s/it] 69%|██████▊   | 215/313 [1:07:09<27:57, 17.12s/it] 69%|██████▉   | 216/313 [1:07:19<24:25, 15.11s/it] 69%|██████▉   | 217/313 [1:07:43<28:19, 17.71s/it] 70%|██████▉   | 218/313 [1:07:56<25:53, 16.35s/it] 70%|██████▉   | 219/313 [1:08:12<25:24, 16.22s/it] 70%|███████   | 220/313 [1:08:21<21:51, 14.10s/it] 71%|███████   | 221/313 [1:08:36<22:08, 14.44s/it] 71%|███████   | 222/313 [1:08:48<20:49, 13.73s/it] 71%|███████   | 223/313 [1:08:57<18:22, 12.25s/it] 72%|███████▏  | 224/313 [1:09:08<17:18, 11.67s/it] 72%|███████▏  | 225/313 [1:09:17<16:09, 11.02s/it] 72%|███████▏  | 226/313 [1:09:26<15:15, 10.52s/it] 73%|███████▎  | 227/313 [1:09:43<17:46, 12.40s/it] 73%|███████▎  | 228/313 [1:09:57<18:07, 12.79s/it] 73%|███████▎  | 229/313 [1:10:09<17:32, 12.53s/it] 73%|███████▎  | 230/313 [1:10:18<15:52, 11.47s/it] 74%|███████▍  | 231/313 [1:10:28<15:03, 11.02s/it] 74%|███████▍  | 232/313 [1:10:39<14:57, 11.08s/it] 74%|███████▍  | 233/313 [1:10:54<16:18, 12.24s/it] 75%|███████▍  | 234/313 [1:11:05<15:41, 11.92s/it] 75%|███████▌  | 235/313 [1:11:21<17:05, 13.15s/it] 75%|███████▌  | 236/313 [1:11:34<16:56, 13.20s/it] 76%|███████▌  | 237/313 [1:11:56<19:46, 15.62s/it] 76%|███████▌  | 238/313 [1:12:08<18:25, 14.74s/it] 76%|███████▋  | 239/313 [1:12:29<20:25, 16.56s/it] 77%|███████▋  | 240/313 [1:12:58<24:26, 20.09s/it] 77%|███████▋  | 241/313 [1:13:12<22:06, 18.43s/it] 77%|███████▋  | 242/313 [1:13:29<21:11, 17.91s/it] 78%|███████▊  | 243/313 [1:13:46<20:47, 17.82s/it] 78%|███████▊  | 244/313 [1:13:58<18:21, 15.97s/it] 78%|███████▊  | 245/313 [1:14:12<17:32, 15.47s/it] 79%|███████▊  | 246/313 [1:14:26<16:46, 15.02s/it] 79%|███████▉  | 247/313 [1:14:37<14:56, 13.59s/it] 79%|███████▉  | 248/313 [1:14:51<14:50, 13.70s/it] 80%|███████▉  | 249/313 [1:15:01<13:29, 12.65s/it] 80%|███████▉  | 250/313 [1:15:17<14:32, 13.86s/it] 80%|████████  | 251/313 [1:15:39<16:40, 16.13s/it] 81%|████████  | 252/313 [1:15:53<15:42, 15.45s/it] 81%|████████  | 253/313 [1:16:09<15:43, 15.72s/it] 81%|████████  | 254/313 [1:16:34<18:15, 18.57s/it] 81%|████████▏ | 255/313 [1:16:59<19:38, 20.31s/it] 82%|████████▏ | 256/313 [1:17:17<18:40, 19.66s/it] 82%|████████▏ | 257/313 [1:17:31<16:49, 18.03s/it] 82%|████████▏ | 258/313 [1:17:50<16:52, 18.40s/it] 83%|████████▎ | 259/313 [1:18:07<16:04, 17.87s/it] 83%|████████▎ | 260/313 [1:18:17<13:39, 15.47s/it] 83%|████████▎ | 261/313 [1:18:35<14:01, 16.17s/it] 84%|████████▎ | 262/313 [1:19:00<16:09, 19.00s/it] 84%|████████▍ | 263/313 [1:19:21<16:20, 19.60s/it] 84%|████████▍ | 264/313 [1:19:46<17:18, 21.20s/it] 85%|████████▍ | 265/313 [1:19:58<14:45, 18.44s/it] 85%|████████▍ | 266/313 [1:20:20<15:10, 19.37s/it] 85%|████████▌ | 267/313 [1:20:49<17:01, 22.21s/it] 86%|████████▌ | 268/313 [1:21:05<15:21, 20.47s/it] 86%|████████▌ | 269/313 [1:21:25<14:57, 20.39s/it] 86%|████████▋ | 270/313 [1:21:33<11:51, 16.56s/it] 87%|████████▋ | 271/313 [1:21:48<11:18, 16.16s/it] 87%|████████▋ | 272/313 [1:22:00<10:17, 15.05s/it] 87%|████████▋ | 273/313 [1:22:29<12:41, 19.05s/it] 88%|████████▊ | 274/313 [1:22:50<12:44, 19.61s/it] 88%|████████▊ | 275/313 [1:23:02<10:56, 17.27s/it] 88%|████████▊ | 276/313 [1:23:22<11:09, 18.09s/it] 88%|████████▊ | 277/313 [1:23:40<10:50, 18.07s/it] 89%|████████▉ | 278/313 [1:24:07<12:13, 20.96s/it] 89%|████████▉ | 279/313 [1:24:30<12:13, 21.56s/it] 89%|████████▉ | 280/313 [1:24:44<10:35, 19.26s/it] 90%|████████▉ | 281/313 [1:25:03<10:08, 19.02s/it] 90%|█████████ | 282/313 [1:25:28<10:46, 20.85s/it] 90%|█████████ | 283/313 [1:25:58<11:45, 23.53s/it] 91%|█████████ | 284/313 [1:26:10<09:45, 20.19s/it] 91%|█████████ | 285/313 [1:26:35<10:06, 21.65s/it] 91%|█████████▏| 286/313 [1:27:01<10:20, 22.97s/it] 92%|█████████▏| 287/313 [1:27:37<11:36, 26.80s/it] 92%|█████████▏| 288/313 [1:27:51<09:37, 23.10s/it] 92%|█████████▏| 289/313 [1:28:10<08:45, 21.88s/it] 93%|█████████▎| 290/313 [1:28:45<09:52, 25.75s/it] 93%|█████████▎| 291/313 [1:28:56<07:46, 21.21s/it] 93%|█████████▎| 292/313 [1:29:09<06:34, 18.77s/it] 94%|█████████▎| 293/313 [1:29:45<07:59, 23.99s/it] 94%|█████████▍| 294/313 [1:30:05<07:14, 22.84s/it] 94%|█████████▍| 295/313 [1:30:28<06:53, 22.96s/it] 95%|█████████▍| 296/313 [1:31:04<07:37, 26.91s/it] 95%|█████████▍| 297/313 [1:31:19<06:09, 23.12s/it] 95%|█████████▌| 298/313 [1:31:56<06:51, 27.41s/it] 96%|█████████▌| 299/313 [1:32:08<05:18, 22.77s/it] 96%|█████████▌| 300/313 [1:32:23<04:25, 20.41s/it] 96%|█████████▌| 301/313 [1:32:44<04:06, 20.58s/it] 96%|█████████▋| 302/313 [1:32:59<03:29, 19.06s/it] 97%|█████████▋| 303/313 [1:33:18<03:10, 19.01s/it] 97%|█████████▋| 304/313 [1:33:30<02:30, 16.72s/it] 97%|█████████▋| 305/313 [1:33:40<01:57, 14.68s/it] 98%|█████████▊| 306/313 [1:34:07<02:08, 18.41s/it] 98%|█████████▊| 307/313 [1:34:37<02:11, 21.89s/it] 98%|█████████▊| 308/313 [1:34:48<01:33, 18.64s/it] 99%|█████████▊| 309/313 [1:35:24<01:35, 23.84s/it] 99%|█████████▉| 310/313 [1:35:35<01:00, 20.18s/it] 99%|█████████▉| 311/313 [1:35:46<00:34, 17.16s/it]100%|█████████▉| 312/313 [1:35:58<00:15, 15.75s/it]100%|██████████| 313/313 [1:36:04<00:00, 12.77s/it]100%|██████████| 313/313 [1:36:04<00:00, 18.42s/it]
+Error during batch processing: CUDA out of memory. Tried to allocate 176.00 MiB. GPU 0 has a total capacity of 7.61 GiB of which 114.19 MiB is free. Including non-PyTorch memory, this process has 7.49 GiB memory in use. Of the allocated memory 6.79 GiB is allocated by PyTorch, and 601.67 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Error during batch processing: CUDA out of memory. Tried to allocate 176.00 MiB. GPU 0 has a total capacity of 7.61 GiB of which 152.19 MiB is free. Including non-PyTorch memory, this process has 7.46 GiB memory in use. Of the allocated memory 6.90 GiB is allocated by PyTorch, and 450.01 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Error during batch processing: CUDA out of memory. Tried to allocate 176.00 MiB. GPU 0 has a total capacity of 7.61 GiB of which 160.19 MiB is free. Including non-PyTorch memory, this process has 7.45 GiB memory in use. Of the allocated memory 6.77 GiB is allocated by PyTorch, and 571.95 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Error during batch processing: CUDA out of memory. Tried to allocate 176.00 MiB. GPU 0 has a total capacity of 7.61 GiB of which 152.19 MiB is free. Including non-PyTorch memory, this process has 7.46 GiB memory in use. Of the allocated memory 6.90 GiB is allocated by PyTorch, and 450.02 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+Analyzing error patterns...
+Creating visualizations...
+
+==================================================
+EVALUATION RESULTS
+==================================================
+
+Overall Metrics:
+Base Model     - WER: 34.20% | CER: 18.04%
+Fine-tuned     - WER: 33.62% | CER: 24.53%
+Improvement    - WER: 0.58% | CER: -6.49%
+
+Analysis by Utterance Length:
+
+Short utterances:
+Base Model     - WER: 92.59% ± 78.93% (n=163)
+Fine-tuned     - WER: 115.03% ± 269.28%
+
+Medium utterances:
+Base Model     - WER: 43.05% ± 29.44% (n=1213)
+Fine-tuned     - WER: 46.32% ± 112.42%
+
+Long utterances:
+Base Model     - WER: 30.36% ± 14.38% (n=1108)
+Fine-tuned     - WER: 27.93% ± 43.54%
+
+Improvement Analysis:
+Mean Improvement: -1.98%
+Median Improvement: 15.00%
+Percentage of Samples Improved: 74.5%
+
+Best Improvements:
+
+1. Improvement: 300.00%
+Reference: modtager følsomme oplysninger
+Base Model: det er en god måde til at følge som oplysninger
+Fine-tuned: modtager følsomme oplysninger
+
+2. Improvement: 250.00%
+Reference: forladt kontanthjælpssystemet
+Base Model: for at lære kontant i systemet
+Fine-tuned: forlært kontanthjælpssystemet
+
+3. Improvement: 200.00%
+Reference: noget
+Base Model: hvad er det
+Fine-tuned: det
+
+Worst Cases:
+
+1. Deterioration: 1800.00%
+Reference: militær hele retssystemet
+Base Model: 1 militær hele rettsystemet
+Fine-tuned: dansk sikkerhedspolitik bør både diplomatisk med 1 militært stedværelse gennem 1 internationalt efterretningssamarbejde prioritere en indsats som sikrer dansk national selvstændighed også på lang sigt danmark har brug for at indgå politisk militær alliance med de venligstjernede lande for at kunne beskytte den status som 1 selvstedtet land hvor danskerne kan leve frit bestemme over deres liv
+
+2. Deterioration: 1600.00%
+Reference: til nybyggeri at landsbyggefonden
+Base Model: landsbyggefronten
+Fine-tuned: års 5 års efter synes sikre at der gribes hurtigt ind så byggeskaderne ved renoveringsarbejdet kan udbedres i tide samtidig sikrer ordningen at der hensættes beløb til eventuelle skader i forbindelse med renoveringen den eksisterende byggeskadefond for nybyggeri udvides med en ny afdeling der får til opgave at dække byggesskader i forbindelse mellem renoveringer b sf opdeles i 2 afdelinger en for ny byggeri en for renovering bidrager til at udvide
+
+3. Deterioration: 1500.00%
+Reference: længerevarende arbejdsløshed
+Base Model: længere var en arbejdsløses
+Fine-tuned: prøver at vi er afviklet landsbyggefondens venteliste til renovering inden for en rimelig periode hvor vi hver dag i november følger op på hvordan afviklingen går vi forhøjer derfor at renoveringsrammen er ekstraordinært med
+
+Detailed Error Analysis
+==================================================
+
+1. Best Improvements:
+
+Example 1 (Improvement: 300.00%)
+Reference: modtager følsomme oplysninger
+Base Model: det er en god måde til at følge som oplysninger
+Fine-tuned: modtager følsomme oplysninger
+
+Improvement Analysis:
+Words correctly added: {'modtager', 'følsomme'}
+Incorrect words removed: {'som', 'en', 'er', 'følge', 'god', 'måde', 'det', 'til', 'at'}
+
+Example 2 (Improvement: 250.00%)
+Reference: forladt kontanthjælpssystemet
+Base Model: for at lære kontant i systemet
+Fine-tuned: forlært kontanthjælpssystemet
+
+Improvement Analysis:
+Words correctly added: {'kontanthjælpssystemet'}
+Incorrect words removed: {'systemet', 'kontant', 'lære', 'for', 'at', 'i'}
+
+Example 3 (Improvement: 200.00%)
+Reference: noget
+Base Model: hvad er det
+Fine-tuned: det
+
+Improvement Analysis:
+Words correctly added: set()
+Incorrect words removed: {'er', 'hvad'}
+
+2. Worst Cases:
+
+Example 1 (Deterioration: 1800.00%)
+Reference: militær hele retssystemet
+Base Model: 1 militær hele rettsystemet
+Fine-tuned: dansk sikkerhedspolitik bør både diplomatisk med 1 militært stedværelse gennem 1 internationalt efterretningssamarbejde prioritere en indsats som sikrer dansk national selvstændighed også på lang sigt danmark har brug for at indgå politisk militær alliance med de venligstjernede lande for at kunne beskytte den status som 1 selvstedtet land hvor danskerne kan leve frit bestemme over deres liv
+
+Error Analysis:
+Words incorrectly removed: {'hele'}
+Incorrect words added: {'brug', 'på', 'beskytte', 'også', 'national', 'indsats', 'status', 'liv', 'politisk', 'deres', 'hvor', 'prioritere', 'lang', 'efterretningssamarbejde', 'selvstedtet', 'land', 'både', 'bør', 'militært', 'alliance', 'de', 'venligstjernede', 'frit', 'med', 'indgå', 'internationalt', 'dansk', 'har', 'bestemme', 'kan', 'danskerne', 'stedværelse', 'lande', 'sigt', 'sikrer', 'sikkerhedspolitik', 'leve', 'kunne', 'diplomatisk', 'den', 'for', 'at', 'som', 'danmark', 'en', 'over', 'gennem', 'selvstændighed'}
+
+Example 2 (Deterioration: 1600.00%)
+Reference: til nybyggeri at landsbyggefonden
+Base Model: landsbyggefronten
+Fine-tuned: års 5 års efter synes sikre at der gribes hurtigt ind så byggeskaderne ved renoveringsarbejdet kan udbedres i tide samtidig sikrer ordningen at der hensættes beløb til eventuelle skader i forbindelse med renoveringen den eksisterende byggeskadefond for nybyggeri udvides med en ny afdeling der får til opgave at dække byggesskader i forbindelse mellem renoveringer b sf opdeles i 2 afdelinger en for ny byggeri en for renovering bidrager til at udvide
+
+Error Analysis:
+Words incorrectly removed: set()
+Incorrect words added: {'byggeri', 'hurtigt', 'afdelinger', 'ny', 'udvide', 'byggeskaderne', 'beløb', 'der', 'samtidig', 'forbindelse', 'i', 'så', 'udvides', 'hensættes', 'efter', '2', 'byggeskadefond', 'udbedres', 'med', 'kan', 'afdeling', 'renoveringen', '5', 'dække', 'sikrer', 'ind', 'gribes', 'sikre', 'den', 'for', 'synes', 'eksisterende', 'opgave', 'b', 'byggesskader', 'renoveringer', 'får', 'bidrager', 'ordningen', 'eventuelle', 'renoveringsarbejdet', 'års', 'en', 'ved', 'sf', 'skader', 'opdeles', 'renovering', 'tide', 'mellem'}
+
+Example 3 (Deterioration: 1500.00%)
+Reference: længerevarende arbejdsløshed
+Base Model: længere var en arbejdsløses
+Fine-tuned: prøver at vi er afviklet landsbyggefondens venteliste til renovering inden for en rimelig periode hvor vi hver dag i november følger op på hvordan afviklingen går vi forhøjer derfor at renoveringsrammen er ekstraordinært med
+
+Error Analysis:
+Words incorrectly removed: set()
+Incorrect words added: {'landsbyggefondens', 'på', 'hver', 'renoveringsrammen', 'inden', 'følger', 'går', 'for', 'november', 'periode', 'hvor', 'ekstraordinært', 'at', 'i', 'prøver', 'derfor', 'dag', 'vi', 'er', 'hvordan', 'afviklingen', 'venteliste', 'renovering', 'rimelig', 'til', 'afviklet', 'med', 'op', 'forhøjer'}
+
+Creating advanced visualizations...
+
+Overall Results
+==================================================
+
+1. Overall Performance:
+Base Model WER: 34.20%
+Fine-tuned WER: 33.62%
+WER Improvement: 0.58%
+
+2. Character Error Rate (CER) Analysis:
+Base Model CER: 18.04%
+Fine-tuned CER: 24.53%
+CER Improvement: -6.49%
+
+3. Analysis by Utterance Length:
+
+Short utterances:
+Number of samples: 163
+Base Model:
+  - Average WER: 92.59% ± 78.93%
+  - Median WER: 75.00%
+Fine-tuned Model:
+  - Average WER: 115.03% ± 269.28%
+  - Median WER: 50.00%
+
+Medium utterances:
+Number of samples: 1213
+Base Model:
+  - Average WER: 43.05% ± 29.44%
+  - Median WER: 38.46%
+Fine-tuned Model:
+  - Average WER: 46.32% ± 112.42%
+  - Median WER: 16.67%
+
+Long utterances:
+Number of samples: 1108
+Base Model:
+  - Average WER: 30.36% ± 14.38%
+  - Median WER: 28.12%
+Fine-tuned Model:
+  - Average WER: 27.93% ± 43.54%
+  - Median WER: 14.29%
+
+Saving all results...
+
+Evaluation complete. Results saved to:
+- comprehensive_results.json (readable results)
+- evaluation_results.pkl (complete data for further analysis)
+- transcriptions.json (all transcriptions)
+- dataset_distributions.png
+- detailed_analysis.png
+- asr_analysis.png

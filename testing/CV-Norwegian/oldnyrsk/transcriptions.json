@@ -1,0 +1,2524 @@
+{
+    "samples": [
+        {
+            "reference": "eg vert ikkje ferdig med han",
+            "base_prediction": "jeg var ikke ferdig med den",
+            "finetuned_prediction": "er ikke v\u00e6rt is\u00e6r f\u00e6rdig med armen",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -33.33333333333334,
+            "utterance_length": 6
+        },
+        {
+            "reference": "og me skull sj\u00e5 sola g\u00e5 ned i det bl\u00e5",
+            "base_prediction": "\u00e5h meskul sj\u00f8 s\u00f8la g\u00f8nnet idetbl\u00e5",
+            "finetuned_prediction": "og m\u00e5 skulle jeg s\u00e5 langt g\u00e5 nett i det bl\u00e5",
+            "base_wer": 100.0,
+            "finetuned_wer": 60.0,
+            "wer_improvement": 40.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "men eit eller anna er tydlegvis feil",
+            "base_prediction": "men et eller annet er det legger vi skj\u00f8l",
+            "finetuned_prediction": "men et eller andet er det det l\u00e6kkes fejl",
+            "base_wer": 85.71428571428571,
+            "finetuned_wer": 85.71428571428571,
+            "wer_improvement": 0.0,
+            "utterance_length": 7
+        },
+        {
+            "reference": "skulle vi ikkje kunna leita",
+            "base_prediction": "skulle vi ikke kunne ha leiter",
+            "finetuned_prediction": "skulle vi ikke kunne leite",
+            "base_wer": 80.0,
+            "finetuned_wer": 60.0,
+            "wer_improvement": 20.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "ei bok som eg kan lese fleire gonger",
+            "base_prediction": "jeg bok som jeg kan lese flere ganger",
+            "finetuned_prediction": "er i bok som akron l\u00e6ser flere gonger",
+            "base_wer": 50.0,
+            "finetuned_wer": 75.0,
+            "wer_improvement": -25.0,
+            "utterance_length": 8
+        },
+        {
+            "reference": "eg kj\u00f8pte ei kassert bok p\u00e5 bibliotetek for nokre m\u00e5nadar sidan",
+            "base_prediction": "jeg kj\u00f8pte i kassert bok p\u00e5 biblioteket for noen m\u00e5neder siden",
+            "finetuned_prediction": "er kj\u00f8pte i kassert bok p\u00e5 biblioteket for noen m\u00e5neder siden",
+            "base_wer": 54.54545454545454,
+            "finetuned_wer": 54.54545454545454,
+            "wer_improvement": 0.0,
+            "utterance_length": 11
+        },
+        {
+            "reference": "dette med f\u00f8lg boka skj\u00f8nte eg heller ikkje heilt vitsen med",
+            "base_prediction": "dette med full bogo skj\u00f8nte jeg heller ikke helt vitsen med",
+            "finetuned_prediction": "dette med f\u00f8lge bogo som der ikke heller ikke er helt vitsen med",
+            "base_wer": 45.45454545454545,
+            "finetuned_wer": 72.72727272727273,
+            "wer_improvement": -27.27272727272728,
+            "utterance_length": 11
+        },
+        {
+            "reference": "knausg\u00e5rd kan ikkje settast i b\u00e5s med denne typen forfattarar",
+            "base_prediction": "kn\u00f8yskoer kan ikke sette oss i b\u00e5s med genetypen forfattere",
+            "finetuned_prediction": "kn\u00f8skor kan ikke s\u00e6tte oss de b\u00e5s med genetydende forfattere",
+            "base_wer": 70.0,
+            "finetuned_wer": 80.0,
+            "wer_improvement": -10.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "eg er aleine",
+            "base_prediction": "eg er online",
+            "finetuned_prediction": "\u00e6g art online",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -66.66666666666667,
+            "utterance_length": 3
+        },
+        {
+            "reference": "kanskje ikkje s\u00e5 uventa sidan det er nesser ein av mine favorittforfattarar",
+            "base_prediction": "kanskje ikke s\u00e5 uventet siden det er neste en av mine favorittforfattere",
+            "finetuned_prediction": "kanskje ikke s\u00e5 iventer siden det er det n\u00e6ste ene og mine favorit forfatteret",
+            "base_wer": 50.0,
+            "finetuned_wer": 75.0,
+            "wer_improvement": -25.0,
+            "utterance_length": 12
+        },
+        {
+            "reference": "jon fosse er og blir ein favorittforfattar",
+            "base_prediction": "john fosse er og blir ein favoritforfattar",
+            "finetuned_prediction": "jonfosse er og bliver en favoritforfatter",
+            "base_wer": 28.57142857142857,
+            "finetuned_wer": 71.42857142857143,
+            "wer_improvement": -42.85714285714286,
+            "utterance_length": 7
+        },
+        {
+            "reference": "kanskje eg skal gi lie ein ny sjanse",
+            "base_prediction": "kanskje jeg skal gi lien en ny chans",
+            "finetuned_prediction": "kanskje ekspert egentlig er en ny chance",
+            "base_wer": 50.0,
+            "finetuned_wer": 75.0,
+            "wer_improvement": -25.0,
+            "utterance_length": 8
+        },
+        {
+            "reference": "eg lurar p\u00e5 om derrick",
+            "base_prediction": "jeg lurer p\u00e5 om derrick",
+            "finetuned_prediction": "jeg l\u00f8d det p\u00e5 om datik",
+            "base_wer": 40.0,
+            "finetuned_wer": 80.0,
+            "wer_improvement": -40.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "men eg kan relatere til di vurdering av duun",
+            "base_prediction": "men jeg kan relaterere til de vurderingene du har",
+            "finetuned_prediction": "men n\u00e6kon eller terror til de vurdering om dyrene",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 66.66666666666666,
+            "wer_improvement": 0.0,
+            "utterance_length": 9
+        },
+        {
+            "reference": "eg syns i grunn det vart litt for mange historier her",
+            "base_prediction": "eksjensegr\u00f8n er vart litt for mange historier her",
+            "finetuned_prediction": "eksensikker\u00f8nne har v\u00e6ret lidt for mange historier her",
+            "base_wer": 45.45454545454545,
+            "finetuned_wer": 63.63636363636363,
+            "wer_improvement": -18.18181818181818,
+            "utterance_length": 11
+        },
+        {
+            "reference": "eg lytta til lydboka p\u00e5 engelsk",
+            "base_prediction": "jeg grytter til lydboka p\u00e5 engelsk",
+            "finetuned_prediction": "jeg lytter til leudbukkerpengask",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 83.33333333333334,
+            "wer_improvement": -50.000000000000014,
+            "utterance_length": 6
+        },
+        {
+            "reference": "utover sommaren blir det lite mat til lemena og dei begynner \u00e5 d\u00f8y",
+            "base_prediction": "utover sommeren blir lite mat og lemmene hadde begynnet \u00e5 d\u00f8ye",
+            "finetuned_prediction": "utover sommeren bliver et lille mat og lemmene og det begynner \u00e5 d\u00f8ye",
+            "base_wer": 61.53846153846154,
+            "finetuned_wer": 61.53846153846154,
+            "wer_improvement": 0.0,
+            "utterance_length": 13
+        },
+        {
+            "reference": "andre var meir skeptiske",
+            "base_prediction": "andre var mer skeptiske",
+            "finetuned_prediction": "andre var mer skeptiske",
+            "base_wer": 25.0,
+            "finetuned_wer": 25.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "er det eit reelt problem",
+            "base_prediction": "er det et reelt problem",
+            "finetuned_prediction": "er det et reelt problem",
+            "base_wer": 20.0,
+            "finetuned_wer": 20.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "d\u00e5 m\u00e5tte eg tenkja p\u00e5 sirkusdirekt\u00f8rens datter av jostein gaarder",
+            "base_prediction": "da m\u00e5tte jeg tjente seg p\u00e5 psykiskdirekt\u00f8ren statter av justeng\u00e5rder",
+            "finetuned_prediction": "der m\u00e5tte jeg utensye p\u00e5 cirkesdirekt\u00f8ren stod der vi jo steng\u00e5r der",
+            "base_wer": 80.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -20.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "den tristaste og samtidig ei av dei nydelegaste b\u00f8ker eg har lese",
+            "base_prediction": "den tristeste og samtidig eg av der nyleste b\u00f8ker eg har lese",
+            "finetuned_prediction": "den tristeste og samtidig eg af der nylaste b\u00f8ker jeg har l\u00e6set",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 58.333333333333336,
+            "wer_improvement": -25.000000000000007,
+            "utterance_length": 12
+        },
+        {
+            "reference": "ein god del humor",
+            "base_prediction": "en god del humor",
+            "finetuned_prediction": "er en god derlig hygemod",
+            "base_wer": 25.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -75.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "ikkje imponert",
+            "base_prediction": "is jeg imponert",
+            "finetuned_prediction": "is jeg imponeret",
+            "base_wer": 100.0,
+            "finetuned_wer": 150.0,
+            "wer_improvement": -50.0,
+            "utterance_length": 2
+        },
+        {
+            "reference": "ho aj aj aj aj boff",
+            "base_prediction": "fu ai ai ai buf",
+            "finetuned_prediction": "fu aiaiaiai boof",
+            "base_wer": 100.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 6
+        },
+        {
+            "reference": "dermed er ogs\u00e5 kunsten eit sentralt objekt for analyse av samfunnet",
+            "base_prediction": "dermer ogs\u00e5 kunsten er et sentralt objekt for analyse av samfunnet",
+            "finetuned_prediction": "dermed ogs\u00e5 kunsten er et centralt objekt for analyse av samfunnet",
+            "base_wer": 36.36363636363637,
+            "finetuned_wer": 36.36363636363637,
+            "wer_improvement": 0.0,
+            "utterance_length": 11
+        },
+        {
+            "reference": "det gjer ho",
+            "base_prediction": "det gj\u00f8r hun",
+            "finetuned_prediction": "der er jeg her",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 133.33333333333331,
+            "wer_improvement": -66.66666666666666,
+            "utterance_length": 3
+        },
+        {
+            "reference": "sikkert ikkje utan grunn",
+            "base_prediction": "sikkerisje utan grunn",
+            "finetuned_prediction": "sikker ikke utom grunnen",
+            "base_wer": 50.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -50.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "eg er einig med annelinga i at det er interessant \u00e5 samanlikne forskjellige omsetjingar",
+            "base_prediction": "jeg er enig med annelinger at det er interessant \u00e5 sammenlikne forskjellige omseskingar",
+            "finetuned_prediction": "jeg er enig med annelinger at det er interessant og sammenliggende forskjellige ansesninger",
+            "base_wer": 42.857142857142854,
+            "finetuned_wer": 50.0,
+            "wer_improvement": -7.142857142857146,
+            "utterance_length": 14
+        },
+        {
+            "reference": "s\u00e5 defor vil eg ha ei variert bokhylle",
+            "base_prediction": "s\u00e5 defor vil jeg ha ei variert p\u00e5 kule",
+            "finetuned_prediction": "s\u00e5 de f\u00e5r vel ikke har ejveriart bokkylder",
+            "base_wer": 37.5,
+            "finetuned_wer": 87.5,
+            "wer_improvement": -50.0,
+            "utterance_length": 8
+        },
+        {
+            "reference": "eg er eg",
+            "base_prediction": "eg er eg",
+            "finetuned_prediction": "er det \u00e6rk",
+            "base_wer": 0.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -100.0,
+            "utterance_length": 3
+        },
+        {
+            "reference": "han likar \u00e5 vere i fred",
+            "base_prediction": "han liker \u00e5 v\u00e6re i fred",
+            "finetuned_prediction": "ham liker og v\u00e6re i sred",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 83.33333333333334,
+            "wer_improvement": -50.000000000000014,
+            "utterance_length": 6
+        },
+        {
+            "reference": "eg tykkjer nesten ikkje at dei kunne funne nokon betre",
+            "base_prediction": "jeg tykker nesten ikke at jeg kunne f\u00f8lge noen bedre",
+            "finetuned_prediction": "jeg tisjer n\u00e6sten ikke at det kunne f\u00f8lge noe bedre",
+            "base_wer": 70.0,
+            "finetuned_wer": 80.0,
+            "wer_improvement": -10.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "men korleis kan eit menneske makte \u00e5 lyde",
+            "base_prediction": "men korleis kan ikke menneske makt og lyde",
+            "finetuned_prediction": "men hvordan skal man ikke skal magte og lytte",
+            "base_wer": 37.5,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -62.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "eg synes at baz luhrmann sin filmatisering av stykket er sv\u00e6rt bra",
+            "base_prediction": "jeg synes at bas l\u00fcrmans i filmet \u00e6stering av stuttgart er svann bra",
+            "finetuned_prediction": "jeg synes at bas l\u00f8yman sin firma diis der ingafstikket er svandt bra",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 66.66666666666666,
+            "wer_improvement": 0.0,
+            "utterance_length": 12
+        },
+        {
+            "reference": "eg har plukka ut desse tre krimforfattarane",
+            "base_prediction": "jeg har plukket ut disse tre krimforfattere",
+            "finetuned_prediction": "jeg har plukket ut disse tre krimforfattarene",
+            "base_wer": 57.14285714285714,
+            "finetuned_wer": 57.14285714285714,
+            "wer_improvement": 0.0,
+            "utterance_length": 7
+        },
+        {
+            "reference": "ser fram til meir fr\u00e5 jonasson",
+            "base_prediction": "ser frem til maer fr\u00f8y hansson",
+            "finetuned_prediction": "ser frem til mig fru johansen",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 66.66666666666666,
+            "wer_improvement": 0.0,
+            "utterance_length": 6
+        },
+        {
+            "reference": "ein m\u00e5 kunne skilje mellom god litteratur og meir underholdningsprega litteratur",
+            "base_prediction": "ein m\u00e5 kunne sj\u00f8gje mellom gul literatur og mer unnelhojningspr\u00e9ga literatur",
+            "finetuned_prediction": "egn m\u00e5 kunne skjulje mellom god litteratur og mer og unnelh\u00f8jningsspr\u00e6g og litteratur",
+            "base_wer": 54.54545454545454,
+            "finetuned_wer": 54.54545454545454,
+            "wer_improvement": 0.0,
+            "utterance_length": 11
+        },
+        {
+            "reference": "eg har tenkt p\u00e5 det samme sj\u00f8lv",
+            "base_prediction": "jeg har tenkt \u00e5 putte som mesjold",
+            "finetuned_prediction": "jeg h\u00f8rte p\u00e5 det samme chauff",
+            "base_wer": 71.42857142857143,
+            "finetuned_wer": 57.14285714285714,
+            "wer_improvement": 14.285714285714292,
+            "utterance_length": 7
+        },
+        {
+            "reference": "dette diktet av stein mehren syns eg er nydelig",
+            "base_prediction": "da det dykket av steineren synes jeg er nydelig",
+            "finetuned_prediction": "n\u00e5r det dikter \u00e5 stande her s\u00e5 ser jeg nydelig",
+            "base_wer": 77.77777777777779,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -22.222222222222214,
+            "utterance_length": 9
+        },
+        {
+            "reference": "eg trengte litt tid f\u00f8r notidshistoria fenga skikkeleg",
+            "base_prediction": "jeg trengte litt tid for noe tidshistorie av en norsikkele",
+            "finetuned_prediction": "jeg trengte lidt ti f\u00f8r nordtidshistoriet fandre skikkelet",
+            "base_wer": 87.5,
+            "finetuned_wer": 75.0,
+            "wer_improvement": 12.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "og d\u00e5 synest eg ikkje det gjer noko om dette manglar",
+            "base_prediction": "og s\u00e5 synes jeg ikke gj\u00f8r noe om dette mangler",
+            "finetuned_prediction": "og n\u00e5 synes jeg ikke gj\u00f8r noe om dette mangle",
+            "base_wer": 72.72727272727273,
+            "finetuned_wer": 72.72727272727273,
+            "wer_improvement": 0.0,
+            "utterance_length": 11
+        },
+        {
+            "reference": "dostojevskij viser oss at dmitrij har eit motiv",
+            "base_prediction": "dost og jemske viser oss at dimitri har et motiv",
+            "finetuned_prediction": "l\u00e5st og hj\u00e6lpst jeg viser s\u00e5 demitri har et motiv",
+            "base_wer": 62.5,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -37.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "eg er ein dedikert engelskl\u00e6rar",
+            "base_prediction": "jeg er en dedikert engelsk lever",
+            "finetuned_prediction": "jeg er en dedikert engelsk l\u00e6rere",
+            "base_wer": 80.0,
+            "finetuned_wer": 80.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "eg m\u00e5 innr\u00f8mma at eg blei noko sliten av dei ei stund",
+            "base_prediction": "jeg m\u00e5 innr\u00f8mme at det pleier nok i sleten av deg i stund",
+            "finetuned_prediction": "jeg m\u00e5 indr\u00f8mme at det ble nok i sletten",
+            "base_wer": 75.0,
+            "finetuned_wer": 83.33333333333334,
+            "wer_improvement": -8.333333333333343,
+            "utterance_length": 12
+        },
+        {
+            "reference": "coraline bur i eit gammalt hus saman med mor og far",
+            "base_prediction": "koraline burde i et gammalt hus sammen med norefarr",
+            "finetuned_prediction": "for alene burde jeg jobbe altid sammen med mor og far",
+            "base_wer": 63.63636363636363,
+            "finetuned_wer": 63.63636363636363,
+            "wer_improvement": 0.0,
+            "utterance_length": 11
+        },
+        {
+            "reference": "sovande sorg skal ein ikkje vekkja",
+            "base_prediction": "s\u00e5 var det sorgig sp\u00f8r jeg ikke vekkjere",
+            "finetuned_prediction": "s\u00e5 var den s\u00e5rige spj\u00f8en ikke v\u00e6kjere",
+            "base_wer": 133.33333333333331,
+            "finetuned_wer": 116.66666666666667,
+            "wer_improvement": 16.666666666666643,
+            "utterance_length": 6
+        },
+        {
+            "reference": "syns ikkje at jakob sande skal bli gl\u00f8ymt av dei norske diktarane",
+            "base_prediction": "sen ser jeg at jakob sandes skal bli gl\u00f8mt av de norske dikterne",
+            "finetuned_prediction": "set siger at jacob sandes jobb l\u00f8mter det norske diktrene",
+            "base_wer": 58.333333333333336,
+            "finetuned_wer": 83.33333333333334,
+            "wer_improvement": -25.000000000000007,
+            "utterance_length": 12
+        },
+        {
+            "reference": "sj\u00f8lv sit eg lur og seidar",
+            "base_prediction": "skj\u00f8l seg til lurer saida",
+            "finetuned_prediction": "sj\u00f8else til lyre sajder",
+            "base_wer": 100.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 6
+        },
+        {
+            "reference": "m\u00e5 innr\u00f8mme at eg berre har skumma denne",
+            "base_prediction": "m\u00e5 innre meg at jeg bare har skommet denne",
+            "finetuned_prediction": "m\u00e5 indre m\u00f8r og d\u00e6kke b\u00e6re h\u00e5r skummer og denne",
+            "base_wer": 62.5,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -37.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "endringar i klimaet kan medf\u00f8re endringar i kvar og n\u00e5r store nedb\u00f8rsmengder kjem",
+            "base_prediction": "endringer i klima kan medf\u00f8re endringer ikvarr og n\u00e5r store nedbyrdsmengder skjen",
+            "finetuned_prediction": "andringer i klima kommer med til andre i kvar og n\u00e5r store n\u00e6rb\u00f8rsmangler skjer",
+            "base_wer": 53.84615384615385,
+            "finetuned_wer": 61.53846153846154,
+            "wer_improvement": -7.692307692307693,
+            "utterance_length": 13
+        },
+        {
+            "reference": "men synes det er ein veldig interessant sjanger",
+            "base_prediction": "man synes det er en veldig intressant skjong nog",
+            "finetuned_prediction": "men senest er en veldig interessant genre",
+            "base_wer": 62.5,
+            "finetuned_wer": 50.0,
+            "wer_improvement": 12.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "bygg deg eit slott av plast",
+            "base_prediction": "bygdegg er et slott av plast",
+            "finetuned_prediction": "bygge d\u00e6g er et slott af plast",
+            "base_wer": 50.0,
+            "finetuned_wer": 83.33333333333334,
+            "wer_improvement": -33.33333333333334,
+            "utterance_length": 6
+        },
+        {
+            "reference": "ho er velskriven og rommar veldig mykje",
+            "base_prediction": "og valgskriv en ruma valg de misa",
+            "finetuned_prediction": "hvor valgskriven og rummer valgte miksjer",
+            "base_wer": 100.0,
+            "finetuned_wer": 85.71428571428571,
+            "wer_improvement": 14.285714285714292,
+            "utterance_length": 7
+        },
+        {
+            "reference": "eg skulle \u00f8nske eg levde p\u00e5 den tida",
+            "base_prediction": "jeg skulle \u00f8nske \u00e5 leve det p\u00e5 den tiden",
+            "finetuned_prediction": "ikke skylde \u00f8nske er lavt p\u00e5 den tider",
+            "base_wer": 62.5,
+            "finetuned_wer": 62.5,
+            "wer_improvement": 0.0,
+            "utterance_length": 8
+        },
+        {
+            "reference": "nok ein grunn til at vi b\u00f8r sj\u00e5ast fredag",
+            "base_prediction": "n\u00e5 kan gr\u00f8nne til at vi b\u00f8r show oss fredag",
+            "finetuned_prediction": "nu kan gr\u00f8nne til at vi b\u00f8r show os fredok",
+            "base_wer": 55.55555555555556,
+            "finetuned_wer": 66.66666666666666,
+            "wer_improvement": -11.1111111111111,
+            "utterance_length": 9
+        },
+        {
+            "reference": "rivalen har tydelegvis ikkje noko \u00e5 stille opp med her",
+            "base_prediction": "vi valgte hyldeligvis ikke noe \u00e5 stille opp med her",
+            "finetuned_prediction": "rival og tydeligvis ikke n\u00e5 g\u00e5r til \u00e5p med her",
+            "base_wer": 50.0,
+            "finetuned_wer": 80.0,
+            "wer_improvement": -30.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "deler av denne boka vart skriven heime hos oss p\u00e5 byre i ryfylke",
+            "base_prediction": "djelder denne boka v\u00e5rt skriven heime hos oss p\u00e5 byre i ryf\u00f8lge",
+            "finetuned_prediction": "det er allerede andre buker hvor skriven hjemme husker os p\u00e5 byer i rigf\u00f8lge",
+            "base_wer": 30.76923076923077,
+            "finetuned_wer": 84.61538461538461,
+            "wer_improvement": -53.84615384615384,
+            "utterance_length": 13
+        },
+        {
+            "reference": "hvilke b\u00f8ker syns dere b\u00f8r vere i allemanns bokhyller",
+            "base_prediction": "hva beker sineste bev\u00e6re i allemans spukiller",
+            "finetuned_prediction": "hvor beker sinnes der bev\u00e6re i aldermands spukiller",
+            "base_wer": 88.88888888888889,
+            "finetuned_wer": 88.88888888888889,
+            "wer_improvement": 0.0,
+            "utterance_length": 9
+        },
+        {
+            "reference": "og d\u00e5 brukar eg gjetningar som utgangspunkt for kva eg skal velje bort",
+            "base_prediction": "og d\u00e5 bruker jeg gjetninger som utgangspunkt for hva jeg skal v\u00e6lge bort",
+            "finetuned_prediction": "og d\u00e5 bruger regjetninger som utgangspunkt for kvar jeg skal v\u00e6lge bort",
+            "base_wer": 46.15384615384615,
+            "finetuned_wer": 46.15384615384615,
+            "wer_improvement": 0.0,
+            "utterance_length": 13
+        },
+        {
+            "reference": "korfor er dette eit problem",
+            "base_prediction": "hva er dette et problem",
+            "finetuned_prediction": "hvorfor dette problem",
+            "base_wer": 40.0,
+            "finetuned_wer": 60.0,
+            "wer_improvement": -20.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "eg ville ta med meg ei bok fr\u00e5 landet er bes\u00f8kte",
+            "base_prediction": "jeg ville ta med meg i bokfr\u00e5lene jeg bes\u00f8kte",
+            "finetuned_prediction": "jeg vil tage med meg i bok fra landet og jeg bes\u00f8kte",
+            "base_wer": 54.54545454545454,
+            "finetuned_wer": 63.63636363636363,
+            "wer_improvement": -9.090909090909093,
+            "utterance_length": 11
+        },
+        {
+            "reference": "og eg syns eigentleg den var ganske lettlest",
+            "base_prediction": "og jeg synes egentlig det var ganske lett lest",
+            "finetuned_prediction": "og jeg synes egentlig at det var ganske lettl\u00e6st",
+            "base_wer": 75.0,
+            "finetuned_wer": 75.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 8
+        },
+        {
+            "reference": "det er ein av grunnane til at eg er ein flittig brukar av biblioteket",
+            "base_prediction": "det er ingen grunn om til \u00e5 ta igjen flyttig bruker av bibliotekket",
+            "finetuned_prediction": "det er ingen gr\u00f8nge om til at der er en flyttig br\u00f8ker og bibliotekke",
+            "base_wer": 71.42857142857143,
+            "finetuned_wer": 64.28571428571429,
+            "wer_improvement": 7.142857142857139,
+            "utterance_length": 14
+        },
+        {
+            "reference": "om kvekarar og anna rogalandsk lokalhistorie i eit allment perspektiv",
+            "base_prediction": "om kvekarer og annen ruhelands glokalhistoria i et allent perspektiv",
+            "finetuned_prediction": "om kv\u00e6kker og andre og rollands klokohistorier i et alment perspektiv",
+            "base_wer": 60.0,
+            "finetuned_wer": 70.0,
+            "wer_improvement": -10.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "i g\u00e5r kveld tok eg ho endeleg fram og vart gledeleg overraska",
+            "base_prediction": "i g\u00e5r kveld tok jeg ho endelig fram og var gledelig overraska",
+            "finetuned_prediction": "i g\u00e5r kveld tog jeg g\u00e5 endelig frem og var gl\u00e6elig overrasker",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 66.66666666666666,
+            "wer_improvement": -33.33333333333333,
+            "utterance_length": 12
+        },
+        {
+            "reference": "s\u00e5 lenge eg veit du vil koma i blant",
+            "base_prediction": "s\u00e5 lenge jeg vet du vil komme i blant",
+            "finetuned_prediction": "s\u00e5 langt jeg ikke ved at det kommer i blomt",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 88.88888888888889,
+            "wer_improvement": -55.55555555555556,
+            "utterance_length": 9
+        },
+        {
+            "reference": "eg likte denne biografien sv\u00e6rt godt",
+            "base_prediction": "jeg likte denne biografien svart godt",
+            "finetuned_prediction": "jeg likte denne biografi en svart godt",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 66.66666666666666,
+            "wer_improvement": -33.33333333333333,
+            "utterance_length": 6
+        },
+        {
+            "reference": "eg m\u00e5 forresten f\u00e5 rose deg litt for bloggen din tone",
+            "base_prediction": "jeg m\u00e5 forresten forrose deg litt for bloggen din tone",
+            "finetuned_prediction": "jeg m\u00e5 forresten f\u00e5 roset derfor blokindene toner",
+            "base_wer": 27.27272727272727,
+            "finetuned_wer": 72.72727272727273,
+            "wer_improvement": -45.45454545454547,
+            "utterance_length": 11
+        },
+        {
+            "reference": "dette blir ei bok eg kjem til \u00e5 ha under huda lenge",
+            "base_prediction": "dette blir jeg bok jeg kommer til \u00e5 ha under huda lenge",
+            "finetuned_prediction": "dette bliver i bok jeg kommer til \u00e5 ha under hudet l\u00e6nge",
+            "base_wer": 25.0,
+            "finetuned_wer": 50.0,
+            "wer_improvement": -25.0,
+            "utterance_length": 12
+        },
+        {
+            "reference": "dei viser godt korleis eins eigne erfaringar p\u00e5virkar korleis ein les b\u00f8ker",
+            "base_prediction": "det viser godt korleis ens egne erfaringer p\u00e5virker korleise einleis b\u00f8ker",
+            "finetuned_prediction": "der viser godt kurdlejse ens egne erfaringer p\u00e5 hvilket kurdlejs egne l\u00e6s b\u00f8ker",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 83.33333333333334,
+            "wer_improvement": -16.666666666666686,
+            "utterance_length": 12
+        },
+        {
+            "reference": "velkomponert med eit flytande spr\u00e5k",
+            "base_prediction": "velkomponert med et flytende spr\u00e5k",
+            "finetuned_prediction": "velkomponert med et flytende sprog",
+            "base_wer": 40.0,
+            "finetuned_wer": 60.0,
+            "wer_improvement": -20.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "eg tek med eitt av mange som eg likar godt",
+            "base_prediction": "jeg tek meg et av mange som jeg liker godt",
+            "finetuned_prediction": "jeg vil ikke t\u00e6kke med eit av mange som jeg ikke liker",
+            "base_wer": 50.0,
+            "finetuned_wer": 80.0,
+            "wer_improvement": -30.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "dette vart sl\u00e5tt hardt ned p\u00e5",
+            "base_prediction": "dette vaksl\u00e5tt hardt ned p\u00e5",
+            "finetuned_prediction": "dette var sl\u00e5tt h\u00e5rdt n\u00e6r p\u00e5",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 50.0,
+            "wer_improvement": -16.66666666666667,
+            "utterance_length": 6
+        },
+        {
+            "reference": "har eg dekt meg med song og harpespel",
+            "base_prediction": "har jeg dekt meg med s\u00e5nn og harte bespil",
+            "finetuned_prediction": "har jeg ikke d\u00e6kt meg med s\u00e5ng og harte bespahl",
+            "base_wer": 50.0,
+            "finetuned_wer": 75.0,
+            "wer_improvement": -25.0,
+            "utterance_length": 8
+        },
+        {
+            "reference": "m\u00e5 nesten lese ho f\u00f8r eg d\u00f8mmer ho",
+            "base_prediction": "n\u00e5 n\u00e6sten lese ho f\u00f8r jeg d\u00f8mmer ho",
+            "finetuned_prediction": "n\u00e5 n\u00e6sten l\u00e6se ho f\u00f8r jeg d\u00f8mmer det",
+            "base_wer": 37.5,
+            "finetuned_wer": 62.5,
+            "wer_improvement": -25.0,
+            "utterance_length": 8
+        },
+        {
+            "reference": "f\u00f8ler at det er fyrst n\u00e5 at eg er kommen i gang",
+            "base_prediction": "f\u00f8lger at det er f\u00f8rst noe at jeg er kommende i gang",
+            "finetuned_prediction": "f\u00f8lger at det er fiss nord at det ikke er kommende gang",
+            "base_wer": 41.66666666666667,
+            "finetuned_wer": 58.333333333333336,
+            "wer_improvement": -16.666666666666664,
+            "utterance_length": 12
+        },
+        {
+            "reference": "sj\u00f8lv likte eg boka godt",
+            "base_prediction": "skj\u00f8v ligg deg boka godt",
+            "finetuned_prediction": "selv liggte jeg burka godt",
+            "base_wer": 60.0,
+            "finetuned_wer": 80.0,
+            "wer_improvement": -20.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "for eit land",
+            "base_prediction": "forr\u00f8yt landen",
+            "finetuned_prediction": "forret lavn",
+            "base_wer": 100.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 3
+        },
+        {
+            "reference": "eit favorittspr\u00e5k",
+            "base_prediction": "edd favorit spr\u00e5k",
+            "finetuned_prediction": "et favoritsblok",
+            "base_wer": 150.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": 50.0,
+            "utterance_length": 2
+        },
+        {
+            "reference": "kanskje ein bok eg b\u00f8r skaffe meg",
+            "base_prediction": "kanskje er en bok \u00e5 beskaffe meg",
+            "finetuned_prediction": "kanskje en bok \u00e5 v\u00e6re skaffet med",
+            "base_wer": 71.42857142857143,
+            "finetuned_wer": 71.42857142857143,
+            "wer_improvement": 0.0,
+            "utterance_length": 7
+        },
+        {
+            "reference": "ver eit ekstra hudlag",
+            "base_prediction": "verit ekstra hyllag",
+            "finetuned_prediction": "hver et ekstra hyllok",
+            "base_wer": 75.0,
+            "finetuned_wer": 75.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "i jula skal ein nyte litt",
+            "base_prediction": "jule skal enne utelitt",
+            "finetuned_prediction": "i hjulet skal v\u00e6re nytelig",
+            "base_wer": 83.33333333333334,
+            "finetuned_wer": 66.66666666666666,
+            "wer_improvement": 16.666666666666686,
+            "utterance_length": 6
+        },
+        {
+            "reference": "s\u00e5 skriv ho med humor",
+            "base_prediction": "s\u00e5 skriv hun med humor",
+            "finetuned_prediction": "s\u00e5 skrev hun med humort",
+            "base_wer": 20.0,
+            "finetuned_wer": 60.0,
+            "wer_improvement": -40.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "vart aldri fascinert av denne historia",
+            "base_prediction": "men aldri fascineret av denne historien",
+            "finetuned_prediction": "var aldrig fascineret av denne historier",
+            "base_wer": 50.0,
+            "finetuned_wer": 66.66666666666666,
+            "wer_improvement": -16.666666666666657,
+            "utterance_length": 6
+        },
+        {
+            "reference": "men kanskje eg skal utvikla eit eller anna system",
+            "base_prediction": "men kanskje skal vi utvikle et eller andre system",
+            "finetuned_prediction": "men kanskje skal ytvikle et eller andre system",
+            "base_wer": 55.55555555555556,
+            "finetuned_wer": 44.44444444444444,
+            "wer_improvement": 11.111111111111114,
+            "utterance_length": 9
+        },
+        {
+            "reference": "han er ikkje lenger ein av dei",
+            "base_prediction": "han er ikke lenger en av de",
+            "finetuned_prediction": "han er ikke l\u00e6ngere enig i dag",
+            "base_wer": 42.857142857142854,
+            "finetuned_wer": 71.42857142857143,
+            "wer_improvement": -28.571428571428577,
+            "utterance_length": 7
+        },
+        {
+            "reference": "eg fekk meir innsikt av \u00e5 lesa dette",
+            "base_prediction": "jeg fikk mer innsikt av det leste data",
+            "finetuned_prediction": "jeg fik mer indsikter der lade s\u00e5 dette",
+            "base_wer": 75.0,
+            "finetuned_wer": 87.5,
+            "wer_improvement": -12.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "s\u00e5 absolutt ikkje",
+            "base_prediction": "s\u00e5 absolutiske",
+            "finetuned_prediction": "s\u00e5 absolutt ikke",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 33.33333333333333,
+            "wer_improvement": 33.33333333333333,
+            "utterance_length": 3
+        },
+        {
+            "reference": "fekk ogs\u00e5 lyst til \u00e5 lese meir om den dominikanske republikk etter denne boka",
+            "base_prediction": "fikk ogs\u00e5 lyst til \u00e5 lese mer om den dominikanske republik etter denne boka",
+            "finetuned_prediction": "sikk ogs\u00e5 lyst til \u00e5 l\u00e6se mer om den dominkanske republik efter denne boker",
+            "base_wer": 21.428571428571427,
+            "finetuned_wer": 50.0,
+            "wer_improvement": -28.571428571428573,
+            "utterance_length": 14
+        },
+        {
+            "reference": "om \u00e5 skrive ein erotisk roman",
+            "base_prediction": "og man skriver en erotisk roman",
+            "finetuned_prediction": "om \u00e5 skrive en erotisk roman",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 16.666666666666664,
+            "wer_improvement": 49.99999999999999,
+            "utterance_length": 6
+        },
+        {
+            "reference": "kanskje eg pr\u00f8ver igjen",
+            "base_prediction": "kanskje jeg pr\u00f8ver igjen",
+            "finetuned_prediction": "konsekt pr\u00f8ver igjen",
+            "base_wer": 25.0,
+            "finetuned_wer": 50.0,
+            "wer_improvement": -25.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "ser eg ikkje er s\u00e5 bereist i den litt eldre litteraturen",
+            "base_prediction": "ser jeg ikke her s\u00e5 bereist i den litt eldre litteraturen",
+            "finetuned_prediction": "sere gechaer s\u00e5 beregst i den lidt \u00e6ldre litteraturen",
+            "base_wer": 27.27272727272727,
+            "finetuned_wer": 63.63636363636363,
+            "wer_improvement": -36.36363636363636,
+            "utterance_length": 11
+        },
+        {
+            "reference": "ja det er bra",
+            "base_prediction": "ja det er bra",
+            "finetuned_prediction": "ja det er bra",
+            "base_wer": 0.0,
+            "finetuned_wer": 0.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "er fors\u00e5vidt enig i at bella swan er eit heller d\u00e5rleg forbilde for ungjenter",
+            "base_prediction": "er forsovet enig i at bella swan er et heller d\u00e5rlig forbildet for ung jenter",
+            "finetuned_prediction": "er for s\u00e5 vidt jeg er neg i at balasone er et heller d\u00e5rlig forbilde for ungjenter",
+            "base_wer": 42.857142857142854,
+            "finetuned_wer": 71.42857142857143,
+            "wer_improvement": -28.571428571428577,
+            "utterance_length": 14
+        },
+        {
+            "reference": "slaviks blir ikkje her rekna som del av det europeiske faktisk",
+            "base_prediction": "slaviks blir ikke herrekkende som del av det europeiske faktisk",
+            "finetuned_prediction": "slaviks bliver ikke herr\u00e6kne som del av det europ\u00e6iske faktisk",
+            "base_wer": 27.27272727272727,
+            "finetuned_wer": 45.45454545454545,
+            "wer_improvement": -18.181818181818183,
+            "utterance_length": 11
+        },
+        {
+            "reference": "han hadde heilt sikkert vore eit betre gifte for cbc enn romeo",
+            "base_prediction": "han hadde helt sikkert v\u00e5re et bedre gifte for julige enn romeo",
+            "finetuned_prediction": "om han da helt sikkert var det et bedre gifte for juli enn rumio",
+            "base_wer": 41.66666666666667,
+            "finetuned_wer": 75.0,
+            "wer_improvement": -33.33333333333333,
+            "utterance_length": 12
+        },
+        {
+            "reference": "er eit temmeleg",
+            "base_prediction": "er et temmelig",
+            "finetuned_prediction": "er et temmel\u00e6g",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 66.66666666666666,
+            "wer_improvement": 0.0,
+            "utterance_length": 3
+        },
+        {
+            "reference": "gjer ikkje som eg har gjort",
+            "base_prediction": "gjer ikke som jeg har gjort",
+            "finetuned_prediction": "jeg er ikke som eg har gjort",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 50.0,
+            "wer_improvement": -16.66666666666667,
+            "utterance_length": 6
+        },
+        {
+            "reference": "det var eit godt ferieval",
+            "base_prediction": "det var utg\u00e5tt ferievalg",
+            "finetuned_prediction": "det var et godt f\u00e6rre valg",
+            "base_wer": 60.0,
+            "finetuned_wer": 60.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "veit eg ikkje",
+            "base_prediction": "veit det gisje",
+            "finetuned_prediction": "v\u00e6re",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -33.33333333333334,
+            "utterance_length": 3
+        },
+        {
+            "reference": "personleg pr\u00f8ver eg \u00e5 ikkje samle opp for mange b\u00f8ker som eg aldri brukar",
+            "base_prediction": "p\u00e5 sjone legg pr\u00f8ver jeg \u00e5 ikke samlo opp for mange b\u00f8ker s\u00e5 legg jeg aldri bruker",
+            "finetuned_prediction": "personen vil ikke pr\u00f8ve at jeg ikke samlo opp for mange b\u00f8rkjer s\u00e5 legger aldri bygge",
+            "base_wer": 71.42857142857143,
+            "finetuned_wer": 85.71428571428571,
+            "wer_improvement": -14.285714285714278,
+            "utterance_length": 14
+        },
+        {
+            "reference": "eg gleder meg til \u00e5 f\u00f8lgje diskusjonane i denne tr\u00e5den",
+            "base_prediction": "jeg gleder meg til \u00e5 f\u00f8lge diskusjonene i denne tr\u00e5den",
+            "finetuned_prediction": "jeg gleder meg til \u00e5 f\u00f8lge diskussionerne i denne tr\u00e5d",
+            "base_wer": 30.0,
+            "finetuned_wer": 40.0,
+            "wer_improvement": -10.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "eg har vore spesielt fascinert av outsiderpersonane i b\u00f8kene hennar",
+            "base_prediction": "jeg g\u00e5r spesielt fascineret av utseidepersjonene i b\u00f8kene hender",
+            "finetuned_prediction": "jeg gav ordet specielt fascinert av utsejede personer i b\u00f8kene h\u00e6nder",
+            "base_wer": 60.0,
+            "finetuned_wer": 70.0,
+            "wer_improvement": -10.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "eg er glad for at alle ber om sakte fart gjennom don quijotes rute",
+            "base_prediction": "jeg er glad for at alle b\u00f8r om sap og fart gjennom don quixotes rute",
+            "finetuned_prediction": "jeg er glad for at alle b\u00f8r om sagt og fart gjennom dong gik ut til slutten",
+            "base_wer": 35.714285714285715,
+            "finetuned_wer": 64.28571428571429,
+            "wer_improvement": -28.571428571428577,
+            "utterance_length": 14
+        },
+        {
+            "reference": "og sj\u00f8lv d\u00e5 trur eg at eg heller ville klandra meg sj\u00f8lv",
+            "base_prediction": "og selv d\u00e5 tror jeg at jeg heller ville kvannere meg selv",
+            "finetuned_prediction": "og selv tror jeg at jeg heller ville klandre meg selv",
+            "base_wer": 50.0,
+            "finetuned_wer": 58.333333333333336,
+            "wer_improvement": -8.333333333333336,
+            "utterance_length": 12
+        },
+        {
+            "reference": "minst ein elefant",
+            "base_prediction": "minst ein elefant",
+            "finetuned_prediction": "mindstegn eller fond",
+            "base_wer": 0.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -100.0,
+            "utterance_length": 3
+        },
+        {
+            "reference": "eg synest at det passar s\u00e5 godt p\u00e5 m\u00e5ten don quijote opplever verda p\u00e5",
+            "base_prediction": "jeg sier nesten at det passer s\u00e5 godt p\u00e5 m\u00e5ten don chiotte opplever velde p\u00e5",
+            "finetuned_prediction": "ikke senest at det passer s\u00e5 godt p\u00e5 m\u00e5ten don riote og oppleve hverdag p\u00e5",
+            "base_wer": 42.857142857142854,
+            "finetuned_wer": 50.0,
+            "wer_improvement": -7.142857142857146,
+            "utterance_length": 14
+        },
+        {
+            "reference": "for\u00f8vrig kan ein jo reagere sterkt p\u00e5 lisensiert whisky",
+            "base_prediction": "for \u00f8vrigt kan det noe reagere sterk p\u00e5 licensiaktiske",
+            "finetuned_prediction": "forr\u00f8bere kan ingen jo reagere st\u00e6rkt p\u00e5 licensiaktiske",
+            "base_wer": 77.77777777777779,
+            "finetuned_wer": 55.55555555555556,
+            "wer_improvement": 22.22222222222223,
+            "utterance_length": 9
+        },
+        {
+            "reference": "dette er ein av dei beste biografiane eg har lest",
+            "base_prediction": "dette er en av de beste biografiene jeg har lest",
+            "finetuned_prediction": "dette er en af de bedste biografier jeg har l\u00e6st",
+            "base_wer": 40.0,
+            "finetuned_wer": 70.0,
+            "wer_improvement": -30.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "og skrive kan ho",
+            "base_prediction": "og skrive kan n\u00e5",
+            "finetuned_prediction": "og skrider kambo",
+            "base_wer": 25.0,
+            "finetuned_wer": 75.0,
+            "wer_improvement": -50.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "er don quijotes misoppfatning av verda eit barokktrekk",
+            "base_prediction": "er donkeykoters misopflattning av hverdage et baroktrekk",
+            "finetuned_prediction": "er dong gikotters misopflatning og var det et baroktrek",
+            "base_wer": 75.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -25.0,
+            "utterance_length": 8
+        },
+        {
+            "reference": "men ingen andre enn du og eg",
+            "base_prediction": "men ingen andre enn to og eg",
+            "finetuned_prediction": "men ingen andre er en du og jeg",
+            "base_wer": 14.285714285714285,
+            "finetuned_wer": 42.857142857142854,
+            "wer_improvement": -28.57142857142857,
+            "utterance_length": 7
+        },
+        {
+            "reference": "det er ikkje eit m\u00e5l i seg sj\u00f8lv",
+            "base_prediction": "det er ikke et mal i seg sjuolf",
+            "finetuned_prediction": "det er ikke et mal i zig schulv",
+            "base_wer": 50.0,
+            "finetuned_wer": 62.5,
+            "wer_improvement": -12.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "paris er jo ein viktig person dramaturgisk",
+            "base_prediction": "peris er jo en viktig person dramaturgisk",
+            "finetuned_prediction": "paris er jo en vigtig person dramaturgisk",
+            "base_wer": 28.57142857142857,
+            "finetuned_wer": 28.57142857142857,
+            "wer_improvement": 0.0,
+            "utterance_length": 7
+        },
+        {
+            "reference": "den eg kan lukte p\u00e5",
+            "base_prediction": "den er kan lukke de pair",
+            "finetuned_prediction": "den er ikke karne l\u00f8kteper",
+            "base_wer": 80.0,
+            "finetuned_wer": 80.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "ei bok eg plukka med meg fr\u00e5 ein rimibutikk i fjor",
+            "base_prediction": "jeg b\u00f8r ikke plukke med meg fri en rimmig butik i fjor",
+            "finetuned_prediction": "jeg burde ikke plukke med meg fordi det er en rammig butik i fjort",
+            "base_wer": 72.72727272727273,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -27.272727272727266,
+            "utterance_length": 11
+        },
+        {
+            "reference": "leser resten av boka i h\u00e5p om at ho forandrar seg",
+            "base_prediction": "leser resten av bokka i hep om at \u00e5 forandrer seg",
+            "finetuned_prediction": "ledser resten af bugger i hab om at og forandrer sik",
+            "base_wer": 36.36363636363637,
+            "finetuned_wer": 63.63636363636363,
+            "wer_improvement": -27.272727272727266,
+            "utterance_length": 11
+        },
+        {
+            "reference": "d\u00e5 vart det straks mykje meir morosamt",
+            "base_prediction": "da var det et straks mj\u00f8kje mer morosamt",
+            "finetuned_prediction": "derfor er det straks mikke jeg er mor og samt",
+            "base_wer": 71.42857142857143,
+            "finetuned_wer": 114.28571428571428,
+            "wer_improvement": -42.85714285714285,
+            "utterance_length": 7
+        },
+        {
+            "reference": "person er eit interessant grep",
+            "base_prediction": "person er en interessant grep",
+            "finetuned_prediction": "person er et interessant greb",
+            "base_wer": 20.0,
+            "finetuned_wer": 40.0,
+            "wer_improvement": -20.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "ein les jo nok av dei",
+            "base_prediction": "annes jord nok av deg",
+            "finetuned_prediction": "anl\u00e6s jo nok af dig",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 66.66666666666666,
+            "wer_improvement": 0.0,
+            "utterance_length": 6
+        },
+        {
+            "reference": "d\u00e5 kan eg f\u00f8lgje med der",
+            "base_prediction": "da kan jeg forkje med der",
+            "finetuned_prediction": "der kan ej folke med dert",
+            "base_wer": 50.0,
+            "finetuned_wer": 66.66666666666666,
+            "wer_improvement": -16.666666666666657,
+            "utterance_length": 6
+        },
+        {
+            "reference": "eit kinn lagt mjukt mot kinnet hans",
+            "base_prediction": "et kin lagt m\u00f8kt m\u00e5nkena hans",
+            "finetuned_prediction": "et kin lagt mykt m\u00e5 en kinner hans",
+            "base_wer": 71.42857142857143,
+            "finetuned_wer": 85.71428571428571,
+            "wer_improvement": -14.285714285714278,
+            "utterance_length": 7
+        },
+        {
+            "reference": "eg tenkte meir p\u00e5 avsl\u00f8ringa av at ho tek livet av ungen sin",
+            "base_prediction": "jeg tenker mer pafslutringer av at hotek livet av ungen syn",
+            "finetuned_prediction": "jeg d\u00e6nker mer pe absolut finger af at hotek livet af ungensin",
+            "base_wer": 61.53846153846154,
+            "finetuned_wer": 92.3076923076923,
+            "wer_improvement": -30.769230769230766,
+            "utterance_length": 13
+        },
+        {
+            "reference": "iallfall ikkje utanom nokre veker om sommaren",
+            "base_prediction": "efall ikke utenom nokre fekker om samarbeid",
+            "finetuned_prediction": "f og i kan udenom nokre fekker om samarbejde",
+            "base_wer": 71.42857142857143,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -28.57142857142857,
+            "utterance_length": 7
+        },
+        {
+            "reference": "flott for drangedal",
+            "base_prediction": "flot for drangedal",
+            "finetuned_prediction": "flot for drangedal",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 33.33333333333333,
+            "wer_improvement": 0.0,
+            "utterance_length": 3
+        },
+        {
+            "reference": "ein liten tilf\u00f8yelse",
+            "base_prediction": "og litt til forhj\u00f8lser",
+            "finetuned_prediction": "en lettende tilforeelse",
+            "base_wer": 133.33333333333331,
+            "finetuned_wer": 100.0,
+            "wer_improvement": 33.333333333333314,
+            "utterance_length": 3
+        },
+        {
+            "reference": "heile livet mitt har eg samla vinterkveldar",
+            "base_prediction": "alla livet mitt er eg samla vindhjerkfilter",
+            "finetuned_prediction": "allelivet midt er jeg samler vinterkv\u00e6lder",
+            "base_wer": 42.857142857142854,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -57.142857142857146,
+            "utterance_length": 7
+        },
+        {
+            "reference": "eg blei litt skuffa",
+            "base_prediction": "jeg blir litt skuffa",
+            "finetuned_prediction": "jeg ikke ble ledsket for",
+            "base_wer": 50.0,
+            "finetuned_wer": 125.0,
+            "wer_improvement": -75.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "i mellomtida koser eg meg med henne",
+            "base_prediction": "i mellomtiden koser jeg meg med henne",
+            "finetuned_prediction": "lige mellom tiddakostr\u00e6er med med handler",
+            "base_wer": 28.57142857142857,
+            "finetuned_wer": 85.71428571428571,
+            "wer_improvement": -57.14285714285714,
+            "utterance_length": 7
+        },
+        {
+            "reference": "og slikt b\u00f8r ein ikkje gl\u00f8yma",
+            "base_prediction": "og slikt perenicig lemmer",
+            "finetuned_prediction": "og slikt b\u00f8rn i chiklammer",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 66.66666666666666,
+            "wer_improvement": 0.0,
+            "utterance_length": 6
+        },
+        {
+            "reference": "eg har ikkje vore med ragnhildarane til tr\u00f8ndelag",
+            "base_prediction": "jeg har ikke v\u00e6rt mer organilarene til trondel\u00f8y",
+            "finetuned_prediction": "jeg har ikke s\u00f8vrere mere organelle \u00e5 rende det jeg dr\u00f8nner det",
+            "base_wer": 75.0,
+            "finetuned_wer": 137.5,
+            "wer_improvement": -62.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "det finst eindel b\u00f8ker ein aldri sluttar \u00e5 lesa",
+            "base_prediction": "det finnes en del b\u00f8ker en aldri slutter \u00e5 lese",
+            "finetuned_prediction": "der findes der en del b\u00f8rkeren aldrig slutter \u00e5 l\u00e6re sig",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 111.11111111111111,
+            "wer_improvement": -44.44444444444446,
+            "utterance_length": 9
+        },
+        {
+            "reference": "denne her syntest eg var overraskande d\u00e5rleg",
+            "base_prediction": "denne her syntes det var overraskende d\u00e5rlig",
+            "finetuned_prediction": "denne hersynte steder over vraskerne er d\u00e5rlig",
+            "base_wer": 57.14285714285714,
+            "finetuned_wer": 85.71428571428571,
+            "wer_improvement": -28.57142857142857,
+            "utterance_length": 7
+        },
+        {
+            "reference": "det kan godt hende at eg las boka litt for kjapt og overflatisk",
+            "base_prediction": "det kan godt hende at jeg glasboka litt forkjapt og overflatisk",
+            "finetuned_prediction": "det kan godt henne at jeg kan ogs\u00e5 bruge litt forkjapt og uflatisk",
+            "base_wer": 38.46153846153847,
+            "finetuned_wer": 61.53846153846154,
+            "wer_improvement": -23.076923076923073,
+            "utterance_length": 13
+        },
+        {
+            "reference": "dette er ein bortgjemt skatt",
+            "base_prediction": "dette er en bortjemskat",
+            "finetuned_prediction": "dette er en bortjemskat",
+            "base_wer": 60.0,
+            "finetuned_wer": 60.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "ein drep ikkje det vonde med \u00f8ks",
+            "base_prediction": "ein drepitsche de wonderm\u00f8ks",
+            "finetuned_prediction": "er en dreppetje der vundet m\u00f8ks",
+            "base_wer": 85.71428571428571,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -14.285714285714292,
+            "utterance_length": 7
+        },
+        {
+            "reference": "ho blei tvunge til \u00e5 arbeida for \u00e5 f\u00f8 familien",
+            "base_prediction": "hun ble i tvunget til \u00e5 arbeide for \u00e5 f\u00f8re familien",
+            "finetuned_prediction": "fru blai tvunget til \u00e5 arbejde for \u00e5 f\u00f8re familien",
+            "base_wer": 60.0,
+            "finetuned_wer": 50.0,
+            "wer_improvement": 10.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "boka er vel egentlig ein ny og morsomere versjon av deler i bibelen",
+            "base_prediction": "buket er vel egentlig en ny og morsomreversjon av deler i bibelen",
+            "finetuned_prediction": "bruker jeg vel at jeg egentlig er en ny omr\u00e5de som er revisionen og det er alle rehabiliter",
+            "base_wer": 30.76923076923077,
+            "finetuned_wer": 115.38461538461537,
+            "wer_improvement": -84.6153846153846,
+            "utterance_length": 13
+        },
+        {
+            "reference": "denne leseopplevinga ville eg ikkje ha vore forutan",
+            "base_prediction": "denne lese opplevingen vil jeg ikke ha vare \u00e5 f\u00e5 ut av",
+            "finetuned_prediction": "denne l\u00e6rer s\u00e5 bladvinger og vi l\u00e6gger ikke har vore f\u00e5 ytter",
+            "base_wer": 125.0,
+            "finetuned_wer": 125.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 8
+        },
+        {
+            "reference": "s\u00e5 f\u00e5r eg nesten mitt eige bibliotek",
+            "base_prediction": "s\u00e5 f\u00e5r jeg nesten mitt eige bibliotek",
+            "finetuned_prediction": "s\u00e5 f\u00e5r renersen mit eik i bibliotek",
+            "base_wer": 14.285714285714285,
+            "finetuned_wer": 57.14285714285714,
+            "wer_improvement": -42.857142857142854,
+            "utterance_length": 7
+        },
+        {
+            "reference": "men boka handlar om meir enn det ogs\u00e5 s\u00e5 mykje meir",
+            "base_prediction": "men buker handler om mer og det er ogs\u00e5 s\u00e5 mye mer",
+            "finetuned_prediction": "man bruger handler om mer end det ogs\u00e5 s\u00e5 om ikke mer",
+            "base_wer": 63.63636363636363,
+            "finetuned_wer": 72.72727272727273,
+            "wer_improvement": -9.0909090909091,
+            "utterance_length": 11
+        },
+        {
+            "reference": "eller er det fleire av desse faktorane",
+            "base_prediction": "eller er det flere av disse faktorerne",
+            "finetuned_prediction": "allerede flere og disse faktorer",
+            "base_wer": 42.857142857142854,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -57.142857142857146,
+            "utterance_length": 7
+        },
+        {
+            "reference": "der set me fr\u00e5 oss dei me har lest og finn oss nye",
+            "base_prediction": "der setter vi fra oss de vi har lest og finnes nye",
+            "finetuned_prediction": "der er satme fra os der er med har l\u00e6st og finder os nye",
+            "base_wer": 53.84615384615385,
+            "finetuned_wer": 76.92307692307693,
+            "wer_improvement": -23.076923076923087,
+            "utterance_length": 13
+        },
+        {
+            "reference": "godt \u00e5 h\u00f8yre at eg er eit f\u00f8rebilete",
+            "base_prediction": "godt \u00e5 h\u00f8re at jeg er et f\u00f8rrige bild",
+            "finetuned_prediction": "godt \u00e5 h\u00f8re i rett er at jeg ikke f\u00f8rer beldet",
+            "base_wer": 62.5,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -37.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "solide artiklar om eit vidt spekter av emne",
+            "base_prediction": "solide artikler om et vitspekt\u00f8r\u00f8mne",
+            "finetuned_prediction": "s\u00e5 lide det artikklar om et vidt spektrum",
+            "base_wer": 75.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -25.0,
+            "utterance_length": 8
+        },
+        {
+            "reference": "likevel kom eg til annan konklusjon",
+            "base_prediction": "likevel kommer til annen konkursjon",
+            "finetuned_prediction": "lige valgkommandial og om en konklusion",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -33.33333333333334,
+            "utterance_length": 6
+        },
+        {
+            "reference": "nokon som har fleire",
+            "base_prediction": "n\u00e5 kommer sommer flere",
+            "finetuned_prediction": "nok gr\u00f8n som var flere",
+            "base_wer": 100.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "eg hadde gleda meg til \u00e5 lesa vidare om erica falck og s\u00f8stera",
+            "base_prediction": "jeg hadde gleda meg til \u00e5 lese videre om erika falt p\u00e5 s\u00f8stret",
+            "finetuned_prediction": "jeg er glad om meg til \u00e5 l\u00e6se videre om erika falk og sestre",
+            "base_wer": 53.84615384615385,
+            "finetuned_wer": 69.23076923076923,
+            "wer_improvement": -15.38461538461538,
+            "utterance_length": 13
+        },
+        {
+            "reference": "elles har vi jo hamsun med fleire fine b\u00f8ker",
+            "base_prediction": "ellers har vi hamsun med flere fine b\u00f8ker",
+            "finetuned_prediction": "ellers har vi jo ham s\u00f8nn med flere fine b\u00f8kker",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 55.55555555555556,
+            "wer_improvement": -22.22222222222223,
+            "utterance_length": 9
+        },
+        {
+            "reference": "f\u00f8ler ikkje at det bringer noko vesentleg nytt",
+            "base_prediction": "f\u00f8lger det ikke at det bringer noe v\u00e6sentlig nytt",
+            "finetuned_prediction": "f\u00f8lger det s\u00e5 at det bringer noe v\u00e6sentlig nytt",
+            "base_wer": 62.5,
+            "finetuned_wer": 62.5,
+            "wer_improvement": 0.0,
+            "utterance_length": 8
+        },
+        {
+            "reference": "det er det saka handlar om",
+            "base_prediction": "da er det sagt andre om",
+            "finetuned_prediction": "der er det der sagt han det om",
+            "base_wer": 50.0,
+            "finetuned_wer": 83.33333333333334,
+            "wer_improvement": -33.33333333333334,
+            "utterance_length": 6
+        },
+        {
+            "reference": "syns denne var meir seig og gl\u00f8mte den reint innimellom",
+            "base_prediction": "synsten var mer saig og glemte den rett inn mellom",
+            "finetuned_prediction": "syns den var mer saig og glemte den rett indimellom",
+            "base_wer": 80.0,
+            "finetuned_wer": 60.0,
+            "wer_improvement": 20.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "dette er ein drivende god thriller",
+            "base_prediction": "detta er en drivende god triller",
+            "finetuned_prediction": "dette er en drivende god triller",
+            "base_wer": 50.0,
+            "finetuned_wer": 33.33333333333333,
+            "wer_improvement": 16.66666666666667,
+            "utterance_length": 6
+        },
+        {
+            "reference": "men boka svarte slett ikkje til forventningane",
+            "base_prediction": "den boka svarte slett ikke til forventningene",
+            "finetuned_prediction": "men det er slet ikke til forventningerne",
+            "base_wer": 42.857142857142854,
+            "finetuned_wer": 71.42857142857143,
+            "wer_improvement": -28.571428571428577,
+            "utterance_length": 7
+        },
+        {
+            "reference": "for \u00e5 illustrere det heile",
+            "base_prediction": "for \u00e5 illustrere dette hele",
+            "finetuned_prediction": "for \u00e5 illustrere det her",
+            "base_wer": 40.0,
+            "finetuned_wer": 20.0,
+            "wer_improvement": 20.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "ja ikkje sant",
+            "base_prediction": "ja jeg syns",
+            "finetuned_prediction": "jeg er ikke s\u00e5nt",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 133.33333333333331,
+            "wer_improvement": -66.66666666666666,
+            "utterance_length": 3
+        },
+        {
+            "reference": "det teikna til ein overlag sommar i \u00e5r",
+            "base_prediction": "det tegner til en overlag som har gj\u00f8r",
+            "finetuned_prediction": "det er knartillegende \u00e5 overlagge s\u00e5 mange \u00e5r",
+            "base_wer": 62.5,
+            "finetuned_wer": 75.0,
+            "wer_improvement": -12.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "kjem nok ikkje til \u00e5 lese noko av denne forfattaren igjen",
+            "base_prediction": "kjem nok i siden til \u00e5 lese noe av denne forfattrene igjen",
+            "finetuned_prediction": "selv nok det sier til lasset n\u00e5r vi g\u00f8r det n\u00e5r vi f\u00e5r de partierne igjen",
+            "base_wer": 36.36363636363637,
+            "finetuned_wer": 118.18181818181819,
+            "wer_improvement": -81.81818181818181,
+            "utterance_length": 11
+        },
+        {
+            "reference": "eg held p\u00e5 med emma av jane austen og revolutionary road av richard yates",
+            "base_prediction": "jeg hjelper med emma jane olsen og revolutionary roder retudiates",
+            "finetuned_prediction": "jeg vil hj\u00e6lpe p\u00e5 med mr jan olsen og revolutionary rhoda retudiates",
+            "base_wer": 64.28571428571429,
+            "finetuned_wer": 78.57142857142857,
+            "wer_improvement": -14.285714285714278,
+            "utterance_length": 14
+        },
+        {
+            "reference": "i fem gonger ni m\u00e5nader gjekk eg med kvalmen i munn",
+            "base_prediction": "i fem ganger i nye m\u00e5neder gjekker jeg mer kvalmene i min",
+            "finetuned_prediction": "i fem gange i nye m\u00e5neder jeg kan ikke v\u00e6re kvar med n\u00e6vnte",
+            "base_wer": 81.81818181818183,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -18.181818181818173,
+            "utterance_length": 11
+        },
+        {
+            "reference": "dette er krim og samtidig ikkjekrim",
+            "base_prediction": "detta er kremos omtidig i kikrim",
+            "finetuned_prediction": "det er klima som de ideer i skikr\u00e6mmet",
+            "base_wer": 83.33333333333334,
+            "finetuned_wer": 116.66666666666667,
+            "wer_improvement": -33.33333333333333,
+            "utterance_length": 6
+        },
+        {
+            "reference": "ein av mine absolutte favorittar",
+            "base_prediction": "en av mine absolutte favoriter",
+            "finetuned_prediction": "enig mine absolutte favoritter",
+            "base_wer": 40.0,
+            "finetuned_wer": 60.0,
+            "wer_improvement": -20.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "noke kan ein selvsagt sette fingeren p\u00e5",
+            "base_prediction": "n\u00e5kig kan man kj\u00f8resakt sette fingeren p\u00e5",
+            "finetuned_prediction": "norge kan man selv sagt s\u00e6tte fingeren p\u00e5",
+            "base_wer": 42.857142857142854,
+            "finetuned_wer": 71.42857142857143,
+            "wer_improvement": -28.571428571428577,
+            "utterance_length": 7
+        },
+        {
+            "reference": "mia berner kastar ikkje vekk tida",
+            "base_prediction": "mye barner kaster ikke vekk 10",
+            "finetuned_prediction": "mere b\u00f8rnene kan slet ikke v\u00e6kke tider",
+            "base_wer": 83.33333333333334,
+            "finetuned_wer": 116.66666666666667,
+            "wer_improvement": -33.33333333333333,
+            "utterance_length": 6
+        },
+        {
+            "reference": "eg plukkar stjerner",
+            "base_prediction": "hei p\u00e5 kristianer",
+            "finetuned_prediction": "jeg vil klare stjerne",
+            "base_wer": 100.0,
+            "finetuned_wer": 133.33333333333331,
+            "wer_improvement": -33.333333333333314,
+            "utterance_length": 3
+        },
+        {
+            "reference": "godt eg ikkje las kommentarane f\u00f8rstmen eg er likevel heilt samd",
+            "base_prediction": "godt at jeg ikke las kommentarene f\u00f8rst men jeg er likevel helt sammen",
+            "finetuned_prediction": "godt ikke lade kommentarerne f\u00f8rst men jeg har lekt vel heilt sammen",
+            "base_wer": 81.81818181818183,
+            "finetuned_wer": 90.9090909090909,
+            "wer_improvement": -9.09090909090908,
+            "utterance_length": 11
+        },
+        {
+            "reference": "eg trur alle har noko \u00e5 bidra med",
+            "base_prediction": "jeg tror at alle har noe \u00e5 bidra med",
+            "finetuned_prediction": "jeg tror det er allerede noe \u00e5 g\u00e5 bedt med",
+            "base_wer": 50.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -50.0,
+            "utterance_length": 8
+        },
+        {
+            "reference": "dette medf\u00f8rer ein del problem",
+            "base_prediction": "dette medf\u00f8rer en del problem",
+            "finetuned_prediction": "dette med at f\u00f8rte var en del problem",
+            "base_wer": 20.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -80.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "berre eg er vaken",
+            "base_prediction": "bare jeg gj\u00f8r vaken",
+            "finetuned_prediction": "bare det jeg g\u00f8r varken",
+            "base_wer": 75.0,
+            "finetuned_wer": 125.0,
+            "wer_improvement": -50.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "i dag fann eg siste bok i serien om familien kanne",
+            "base_prediction": "i dag er det for en egesyste bok i serien om familien kan det",
+            "finetuned_prediction": "et \u00f8jefondet er ikke siste brugt gi s\u00e6rlige om formelding kammer",
+            "base_wer": 63.63636363636363,
+            "finetuned_wer": 81.81818181818183,
+            "wer_improvement": -18.181818181818194,
+            "utterance_length": 11
+        },
+        {
+            "reference": "eg synest slikt er veldig morsomt",
+            "base_prediction": "vi ser en slikt av alle morsomt",
+            "finetuned_prediction": "vi ser da slikt av alle mosomt",
+            "base_wer": 83.33333333333334,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -16.666666666666657,
+            "utterance_length": 6
+        },
+        {
+            "reference": "likevel kan boka vere god som utgangspunkt for arbeidet",
+            "base_prediction": "vi gikk i valgen \u00e5 \u00e5ke hver god som utgangspunkt for arbeidet",
+            "finetuned_prediction": "lige valgkan bev\u00e5kere v\u00e6re gode som \u00f8ksttranspunkt for arbejder",
+            "base_wer": 77.77777777777779,
+            "finetuned_wer": 77.77777777777779,
+            "wer_improvement": 0.0,
+            "utterance_length": 9
+        },
+        {
+            "reference": "dei finst det fleire av",
+            "base_prediction": "ty fins til flere av",
+            "finetuned_prediction": "drag fins det flere op",
+            "base_wer": 80.0,
+            "finetuned_wer": 80.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "eg kan tenkje meg at f\u00e5 f\u00f8lgjer dette til punkt og prikke i dag",
+            "base_prediction": "jeg kan tenke meg at f\u00e5 f\u00f8lge dette et punkt \u00e5 prikke i dag",
+            "finetuned_prediction": "jeg kan tanke meg at f\u00e5 og f\u00f8lger dette punkt og prikke i dag",
+            "base_wer": 35.714285714285715,
+            "finetuned_wer": 35.714285714285715,
+            "wer_improvement": 0.0,
+            "utterance_length": 14
+        },
+        {
+            "reference": "du har utsyn mot eit flott landskap",
+            "base_prediction": "det har \u00f8yt sin mutte fort landskap",
+            "finetuned_prediction": "det var \u00f8get s\u00e5 jeg m\u00e5 da befordre klonskap",
+            "base_wer": 71.42857142857143,
+            "finetuned_wer": 128.57142857142858,
+            "wer_improvement": -57.14285714285715,
+            "utterance_length": 7
+        },
+        {
+            "reference": "eg gleder meg til \u00e5 lese meir av stranger",
+            "base_prediction": "jeg gleder meg til \u00e5 lese mer rostranger",
+            "finetuned_prediction": "jeg gl\u00e6rer da meg til \u00e5 lade som mager og stranger",
+            "base_wer": 44.44444444444444,
+            "finetuned_wer": 77.77777777777779,
+            "wer_improvement": -33.33333333333334,
+            "utterance_length": 9
+        },
+        {
+            "reference": "eg opplevde den som b\u00e5de forn\u00f8yelig og irriterande",
+            "base_prediction": "jeg opplevde dansen b\u00e5de for n\u00f8yelig og irriterende",
+            "finetuned_prediction": "jeg oppplever laderen som vordet forn\u00f8yler \u00f8vritererne",
+            "base_wer": 75.0,
+            "finetuned_wer": 87.5,
+            "wer_improvement": -12.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "eg puster lilla",
+            "base_prediction": "det er f\u00f8rste lilla",
+            "finetuned_prediction": "af f\u00f8sterlander",
+            "base_wer": 100.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 3
+        },
+        {
+            "reference": "livlegare litteratur finst ikkje",
+            "base_prediction": "levlere litteratur finst ikke",
+            "finetuned_prediction": "lavlere letterat\u00f8rer findes det s\u00e5",
+            "base_wer": 50.0,
+            "finetuned_wer": 125.0,
+            "wer_improvement": -75.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "dette er noko eg misliker p\u00e5 det sterkaste",
+            "base_prediction": "dette er nok \u00e5 mye slik p\u00e5 starkaste",
+            "finetuned_prediction": "dette er nok \u00e5 misleke p\u00e5 et st\u00e6rkere",
+            "base_wer": 75.0,
+            "finetuned_wer": 62.5,
+            "wer_improvement": 12.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "hvorfor er unn s\u00e5 flau neste dag at ho ikkje vil treffe p\u00e5 siss",
+            "base_prediction": "hvorfor er unns\u00e5f l\u00f8ya neste dag at vi ikke vil treffe p\u00e5 sist",
+            "finetuned_prediction": "hvorfor \u00f8nser fl\u00f8ye n\u00e6ste dag at vi ikke treffer pr\u00e6cis",
+            "base_wer": 42.857142857142854,
+            "finetuned_wer": 78.57142857142857,
+            "wer_improvement": -35.714285714285715,
+            "utterance_length": 14
+        },
+        {
+            "reference": "korfor har regjeringa snudd",
+            "base_prediction": "hvorfor har regjeringens n\u00f8dt",
+            "finetuned_prediction": "godt forh\u00f8rer regeringen og snydt",
+            "base_wer": 75.0,
+            "finetuned_wer": 125.0,
+            "wer_improvement": -50.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "eg er ein stad der det er ein bokhandlar",
+            "base_prediction": "ja installer da det ein bok kan lukk",
+            "finetuned_prediction": "jeg er en st\u00f8rre d\u00f8r der eien bok h\u00e5ndler",
+            "base_wer": 100.0,
+            "finetuned_wer": 88.88888888888889,
+            "wer_improvement": 11.111111111111114,
+            "utterance_length": 9
+        },
+        {
+            "reference": "ikkje annleis",
+            "base_prediction": "skj\u00f8nnais",
+            "finetuned_prediction": "shaun leis",
+            "base_wer": 100.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 2
+        },
+        {
+            "reference": "og so er det den eg h\u00f8yrer p\u00e5 lydbok",
+            "base_prediction": "ogs\u00e5 hadde danning h\u00f8ra for ledbok",
+            "finetuned_prediction": "og s\u00e5 er det da en h\u00e6re \u00e5 f\u00e5 letet vuk",
+            "base_wer": 100.0,
+            "finetuned_wer": 88.88888888888889,
+            "wer_improvement": 11.111111111111114,
+            "utterance_length": 9
+        },
+        {
+            "reference": "tar eg meg av alt det andre",
+            "base_prediction": "tjener jeg meg av alt det andre",
+            "finetuned_prediction": "tror jeg at man g\u00e5r opp alt og andre",
+            "base_wer": 28.57142857142857,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -71.42857142857143,
+            "utterance_length": 7
+        },
+        {
+            "reference": "skal seie fr\u00e5 om eg oppdagar det heime",
+            "base_prediction": "hva sa jeg ifr\u00e5 med koptaker til hjemme",
+            "finetuned_prediction": "s\u00e5 er jeg fro om jeg guptokker det her i mig",
+            "base_wer": 100.0,
+            "finetuned_wer": 112.5,
+            "wer_improvement": -12.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "eg har veldig f\u00e5 b\u00f8ker eg er flau over \u00e5 ha lest",
+            "base_prediction": "jeg har veldig p\u00e5 \u00e5 b\u00f8ke og ge fl\u00f8y og \u00e5 l\u00f8st",
+            "finetuned_prediction": "jeg var valg p\u00e5 \u00e5 b\u00f8rke og gefl\u00f8g og og l\u00f8st",
+            "base_wer": 83.33333333333334,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -16.666666666666657,
+            "utterance_length": 12
+        },
+        {
+            "reference": "eg klarar nok ikkje \u00e5 forklare dette heilt",
+            "base_prediction": "jeg klarer noe \u00e5 kj\u00f8pe og klarer etter helt",
+            "finetuned_prediction": "er klare nok at jobber klare dette helt",
+            "base_wer": 112.5,
+            "finetuned_wer": 75.0,
+            "wer_improvement": 37.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "dette var berre eit lite utval av det som st\u00e5r p\u00e5 lista",
+            "base_prediction": "dette var bare et lite utvalg av dess stoppl\u00f8ster",
+            "finetuned_prediction": "der var bare et l\u00f8y til \u00f8vrigt og da st\u00e5 p\u00e5 l\u00f8ster",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 83.33333333333334,
+            "wer_improvement": -16.666666666666686,
+            "utterance_length": 12
+        },
+        {
+            "reference": "eg kan tydeleg sj\u00e5 det",
+            "base_prediction": "jeg kan tydelig se det",
+            "finetuned_prediction": "jeg kom til det er sjovt der",
+            "base_wer": 60.0,
+            "finetuned_wer": 140.0,
+            "wer_improvement": -80.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "no gler eg meg til \u00e5 lese noko anna",
+            "base_prediction": "n\u00e5 gleder meg til \u00e5 l\u00f8se noe annet",
+            "finetuned_prediction": "n\u00e5 gl\u00e6rer jeg meg til at l\u00f8se noe under",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 77.77777777777779,
+            "wer_improvement": -11.111111111111128,
+            "utterance_length": 9
+        },
+        {
+            "reference": "her er det opp til fleire scener som f\u00e5r t\u00e5rene til \u00e5 trille",
+            "base_prediction": "her har det opptatt flere senere som f\u00e5r t\u00e5net trelle",
+            "finetuned_prediction": "herre rupte flere sanner som f\u00e5r t\u00e5rene til tr\u00e6ller",
+            "base_wer": 69.23076923076923,
+            "finetuned_wer": 69.23076923076923,
+            "wer_improvement": 0.0,
+            "utterance_length": 13
+        },
+        {
+            "reference": "n\u00e5r ein fyrst kjem i gang skikkeleg",
+            "base_prediction": "n\u00e5 f\u00f8rst kjem igang skikkelig",
+            "finetuned_prediction": "n\u00e5r f\u00f8rst skal vi igangsikkele",
+            "base_wer": 85.71428571428571,
+            "finetuned_wer": 85.71428571428571,
+            "wer_improvement": 0.0,
+            "utterance_length": 7
+        },
+        {
+            "reference": "parallelle verder kan eg leve med",
+            "base_prediction": "parallelle verder kan jeg glede med",
+            "finetuned_prediction": "parallelle v\u00e6rder jeg kan ned og gl\u00e6ve med",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 83.33333333333334,
+            "wer_improvement": -50.000000000000014,
+            "utterance_length": 6
+        },
+        {
+            "reference": "kva f\u00e5r eg igjen med \u00e5 lese den",
+            "base_prediction": "hva f\u00e5r jeg gjennom \u00e5 lese den",
+            "finetuned_prediction": "k\u00f8r for det er gj\u00f8rnet med l\u00e6rselen",
+            "base_wer": 50.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -50.0,
+            "utterance_length": 8
+        },
+        {
+            "reference": "eg l\u00e6rte veldig mykje om tyskaranes herjingar austover",
+            "base_prediction": "jeg l\u00e6rte veldig mye om tyskerens herring jeg st\u00f8ver",
+            "finetuned_prediction": "er i lart det valnemisje om tyskerens herring jeg st\u00e5r",
+            "base_wer": 75.0,
+            "finetuned_wer": 112.5,
+            "wer_improvement": -37.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "dette er andre boka av aage hauken eg har lese",
+            "base_prediction": "dette er andre bok av \u00e5ge h\u00f8ker negales\u00f8",
+            "finetuned_prediction": "dette er et andre bok av \u00e5ge hevken jeg kan l\u00e6se",
+            "base_wer": 60.0,
+            "finetuned_wer": 70.0,
+            "wer_improvement": -10.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "for no kjem det bes\u00f8k i fleire omgangar",
+            "base_prediction": "for i nordkjem det bes\u00f8ker flere omganger",
+            "finetuned_prediction": "for det nu utjemte bes\u00f8ker flere omganger",
+            "base_wer": 75.0,
+            "finetuned_wer": 87.5,
+            "wer_improvement": -12.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "ein fin kveld",
+            "base_prediction": "en fin kveld",
+            "finetuned_prediction": "er en fin kv\u00e6rdel",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -66.66666666666667,
+            "utterance_length": 3
+        },
+        {
+            "reference": "reknar ikkje med at vi er heilt ferdige med hodbinsbarna heller",
+            "base_prediction": "reknar vi ikke med at vi er helt ferdig med hovedbindsparende heller",
+            "finetuned_prediction": "jeg reknar ikke med at vi er helt f\u00e6rdige med hovedbindsparene heller",
+            "base_wer": 45.45454545454545,
+            "finetuned_wer": 45.45454545454545,
+            "wer_improvement": 0.0,
+            "utterance_length": 11
+        },
+        {
+            "reference": "eg kan forst\u00e5 det du skriv",
+            "base_prediction": "jeg kan forst\u00e5 det du skriver",
+            "finetuned_prediction": "jeg kan forst\u00e5 at det sker",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 66.66666666666666,
+            "wer_improvement": -33.33333333333333,
+            "utterance_length": 6
+        },
+        {
+            "reference": "boka er uansett ei fin skildring av eit s\u00e5rt barnesinn",
+            "base_prediction": "puka er uansett en fin skildring av et sort barnesinn",
+            "finetuned_prediction": "brugere er \u00f8nset af fin skildring og arbejdsort barnesind",
+            "base_wer": 40.0,
+            "finetuned_wer": 70.0,
+            "wer_improvement": -30.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "denne gler eg meg til \u00e5 lese",
+            "base_prediction": "den er gledig meg til \u00e5 lese",
+            "finetuned_prediction": "denne gl\u00e6er jeg ikke med at du l\u00e6ser",
+            "base_wer": 42.857142857142854,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -57.142857142857146,
+            "utterance_length": 7
+        },
+        {
+            "reference": "han har d\u00f8delig d\u00e5rlig samvittighet ovenfor ho",
+            "base_prediction": "han har d\u00f8d i d\u00e5rlig samvittet om forh\u00e5",
+            "finetuned_prediction": "han var d\u00f8rlig d\u00e5rlig som visste at dom fortog",
+            "base_wer": 71.42857142857143,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -28.57142857142857,
+            "utterance_length": 7
+        },
+        {
+            "reference": "det er i alle fall ein veldig fin film",
+            "base_prediction": "da er det i alle fall en veldig fin film",
+            "finetuned_prediction": "der er det jo alle for at der er en veldig fin film",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 88.88888888888889,
+            "wer_improvement": -55.55555555555556,
+            "utterance_length": 9
+        },
+        {
+            "reference": "verkeleg ein herleg bok",
+            "base_prediction": "virkelig en herlig book",
+            "finetuned_prediction": "hvert klokken har legbook",
+            "base_wer": 100.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "ein studie av majakovskij er det viktigaste innslaget i denne boka",
+            "base_prediction": "en studie av maja kovirski er det viktigaste innslaget i denne boken",
+            "finetuned_prediction": "en studium og jacoviske er det viktigaste i nedslaget i denne boker",
+            "base_wer": 36.36363636363637,
+            "finetuned_wer": 63.63636363636363,
+            "wer_improvement": -27.272727272727266,
+            "utterance_length": 11
+        },
+        {
+            "reference": "og eg synest ikkje dei er s\u00e5 upraktiske i bruk",
+            "base_prediction": "og eg synes ikke det er s\u00e5 praktisk jeg bruk",
+            "finetuned_prediction": "og eg synes ikke det er s\u00e5 upraktiske brug",
+            "base_wer": 50.0,
+            "finetuned_wer": 50.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "eg har akkurat begynt og storkosar meg",
+            "base_prediction": "jeg er akkurat begynt og stor koser meg",
+            "finetuned_prediction": "jeg g\u00f8r det akkurat begynt og storkoser meg",
+            "base_wer": 57.14285714285714,
+            "finetuned_wer": 57.14285714285714,
+            "wer_improvement": 0.0,
+            "utterance_length": 7
+        },
+        {
+            "reference": "korfor er det s\u00e5nn",
+            "base_prediction": "kul for arzon",
+            "finetuned_prediction": "kunne f\u00e5 det alts\u00e5",
+            "base_wer": 100.0,
+            "finetuned_wer": 75.0,
+            "wer_improvement": 25.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "eit hus full av m\u00f8rker av rune belsvik",
+            "base_prediction": "et hus full av m\u00f8rker av runebergsvik",
+            "finetuned_prediction": "et hus fylder m\u00f8rker af runde bergsvik",
+            "base_wer": 37.5,
+            "finetuned_wer": 75.0,
+            "wer_improvement": -37.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "vi kan ikkje eige kvarandre",
+            "base_prediction": "vi kan ikke gj\u00f8re det under",
+            "finetuned_prediction": "vi kunde ikke kvarende",
+            "base_wer": 80.0,
+            "finetuned_wer": 80.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "ikkje heilt feil den",
+            "base_prediction": "ikke helt feil den",
+            "finetuned_prediction": "et til heilt falden",
+            "base_wer": 50.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -50.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "gildt at du blei inspirert",
+            "base_prediction": "hjult at det ble inspirert",
+            "finetuned_prediction": "jilt at det ble inspirert",
+            "base_wer": 60.0,
+            "finetuned_wer": 60.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "gler meg til \u00e5 lesa lukka er ein sjeldan fugl",
+            "base_prediction": "gleder meg til \u00e5 lese lucka her er en skildan fugel",
+            "finetuned_prediction": "jeg gleder meg til \u00e5 lade s\u00e5 lukker jeg en sj\u00e6lder og en f\u00f8gel",
+            "base_wer": 70.0,
+            "finetuned_wer": 110.00000000000001,
+            "wer_improvement": -40.000000000000014,
+            "utterance_length": 10
+        },
+        {
+            "reference": "s\u00f8taste historia ein kan tenke seg",
+            "base_prediction": "sv\u00f8teste historia en kan tenke seg",
+            "finetuned_prediction": "s\u00f8rterste historie er en kontanthj\u00e6lpssag",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -66.66666666666667,
+            "utterance_length": 6
+        },
+        {
+            "reference": "ein av klassikarane i dansk litteratur og ei favorittbok for min del",
+            "base_prediction": "en av klassikerene i dansk litatur og er i favoritt bok for min del",
+            "finetuned_prediction": "er en av klassikeren i dansk litatur og er i favoritbuk for min del",
+            "base_wer": 58.333333333333336,
+            "finetuned_wer": 58.333333333333336,
+            "wer_improvement": 0.0,
+            "utterance_length": 12
+        },
+        {
+            "reference": "javisst har eg smilerynkar",
+            "base_prediction": "ja visst har jeg smile rinkar",
+            "finetuned_prediction": "jeg visst har det ikke smile i ryngar",
+            "base_wer": 125.0,
+            "finetuned_wer": 175.0,
+            "wer_improvement": -50.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "piercy er ein meister i \u00e5 lage gode personar som engasjerer lesaren",
+            "base_prediction": "p\u00f8sje er en m\u00f8ster i \u00e5 lage gode personer som engasjerer ledseren",
+            "finetuned_prediction": "f\u00f8rse er en mestere og lagde i bue og personer som engagerer og l\u00e6ser det",
+            "base_wer": 41.66666666666667,
+            "finetuned_wer": 108.33333333333333,
+            "wer_improvement": -66.66666666666666,
+            "utterance_length": 12
+        },
+        {
+            "reference": "har ein stor svakhet for slike freistingar",
+            "base_prediction": "her er en stor saket hos like for\u00f8sdinger",
+            "finetuned_prediction": "har en stor s\u00e5ket hos legefr\u00f8sninger",
+            "base_wer": 100.0,
+            "finetuned_wer": 71.42857142857143,
+            "wer_improvement": 28.57142857142857,
+            "utterance_length": 7
+        },
+        {
+            "reference": "ta seg ein kaffi",
+            "base_prediction": "ta seg i en kaffe",
+            "finetuned_prediction": "tager seg en kaffe",
+            "base_wer": 75.0,
+            "finetuned_wer": 75.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 4
+        },
+        {
+            "reference": "eg for min del les fordi det er s\u00e5 inn i hampen morosamt",
+            "base_prediction": "jeg f\u00e5r mindre les for det er dessin i hampel morsomt",
+            "finetuned_prediction": "jeg f\u00e5r mindet det lest fordi jeg ser en h\u00e5mpel morsomt",
+            "base_wer": 69.23076923076923,
+            "finetuned_wer": 92.3076923076923,
+            "wer_improvement": -23.07692307692308,
+            "utterance_length": 13
+        },
+        {
+            "reference": "og eg kjenner din vilje",
+            "base_prediction": "jeg skj\u00f8nner den bedre",
+            "finetuned_prediction": "jeg kjender den ved det",
+            "base_wer": 100.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "ofte les eg b\u00f8ker dersom eg har likt andre av samme forfattar",
+            "base_prediction": "ofte leser b\u00f8ker der som jeg har likt andre av samme forfatter",
+            "finetuned_prediction": "ofte l\u00e6ser b\u00f8ker der som man har lagt andre og samme forfatter",
+            "base_wer": 50.0,
+            "finetuned_wer": 66.66666666666666,
+            "wer_improvement": -16.666666666666657,
+            "utterance_length": 12
+        },
+        {
+            "reference": "berre av \u00e5 h\u00f8yre tittelen fekk eg lyst til \u00e5 lese den boka",
+            "base_prediction": "derover h\u00f8yre tittelen fikk jeg lyst til \u00e5 lese et anboker",
+            "finetuned_prediction": "der r\u00e5ber h\u00f8yre tiddelen for ikke lyst til \u00e5 l\u00e6se at anvokker",
+            "base_wer": 53.84615384615385,
+            "finetuned_wer": 69.23076923076923,
+            "wer_improvement": -15.38461538461538,
+            "utterance_length": 13
+        },
+        {
+            "reference": "ein godt fortalt historisk roman med karakterar du ikkje gl\u00f8ymer s\u00e5 lett",
+            "base_prediction": "en godt fortalt historisk roman med karakterer er du ikke glad med s\u00e5 lett",
+            "finetuned_prediction": "en godt fortalt historisk roman med karakterer eller ikke gl\u00f8ymer s\u00e5 lett",
+            "base_wer": 50.0,
+            "finetuned_wer": 33.33333333333333,
+            "wer_improvement": 16.66666666666667,
+            "utterance_length": 12
+        },
+        {
+            "reference": "eg \u00f2g lika boka godt",
+            "base_prediction": "det er uglig det boka godt",
+            "finetuned_prediction": "jeg \u00f8klig at det brukker godt",
+            "base_wer": 80.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -20.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "denne m\u00e5 eg lesa om att",
+            "base_prediction": "denne m\u00e5l er s\u00e5 omatt",
+            "finetuned_prediction": "denne m\u00e5 jeg l\u00e6se om at",
+            "base_wer": 83.33333333333334,
+            "finetuned_wer": 50.0,
+            "wer_improvement": 33.33333333333334,
+            "utterance_length": 6
+        },
+        {
+            "reference": "ho skriv godt og denne likte eg",
+            "base_prediction": "skriv godt og den er riktig",
+            "finetuned_prediction": "udskrev godt og den er legtag",
+            "base_wer": 57.14285714285714,
+            "finetuned_wer": 71.42857142857143,
+            "wer_improvement": -14.285714285714292,
+            "utterance_length": 7
+        },
+        {
+            "reference": "eg les gjerne b\u00f8ker om igjen",
+            "base_prediction": "jeg lyst gjerne b\u00f8ker om igjen",
+            "finetuned_prediction": "jernet b\u00f8kke rummeren",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -66.66666666666667,
+            "utterance_length": 6
+        },
+        {
+            "reference": "kan du seie meg kor eg f\u00e5r trikken til sandviken",
+            "base_prediction": "kan du se med korre for \u00e5 trykke til sandvikken",
+            "finetuned_prediction": "s\u00e5 jeg vil kunne f\u00e5 drikke til s\u00e5dan mikken",
+            "base_wer": 70.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -30.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "dette er ei livsn\u00f8dvendig bok eg har lese den to gonger",
+            "base_prediction": "dette er livsn\u00f8vendig bok jeg har leset den to ganger",
+            "finetuned_prediction": "det er livsn\u00f8mvendigbrug jeg har l\u00e6st den to gange",
+            "base_wer": 45.45454545454545,
+            "finetuned_wer": 63.63636363636363,
+            "wer_improvement": -18.18181818181818,
+            "utterance_length": 11
+        },
+        {
+            "reference": "herlig bok for alle oss som helst ville vore ein heilt annan stad",
+            "base_prediction": "herlig bok for alle oss som helst ville v\u00e6re en helt annen stad",
+            "finetuned_prediction": "herre levuk for alle og ogs\u00e5 som helst vil vore en helt andre omst\u00e5et",
+            "base_wer": 30.76923076923077,
+            "finetuned_wer": 69.23076923076923,
+            "wer_improvement": -38.46153846153845,
+            "utterance_length": 13
+        },
+        {
+            "reference": "og snart skal eg h\u00f8re han i litteraturhuset i oslo",
+            "base_prediction": "og snart skal jeg h\u00f8re ham i litteraturhus i oslo",
+            "finetuned_prediction": "og snart skal jeg h\u00f8re om det i litteraturhuset er uslog",
+            "base_wer": 30.0,
+            "finetuned_wer": 50.0,
+            "wer_improvement": -20.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "b\u00f8ker er som oftest best p\u00e5 det spr\u00e5ket dei vart skreven p\u00e5",
+            "base_prediction": "b\u00f8ker som ofte er best p\u00e5 det spr\u00e5ket jeg har skrevet p\u00e5",
+            "finetuned_prediction": "virker som ofte ogs\u00e5 bedst p\u00e5 det sprukke der jeg var skrevet p\u00e5",
+            "base_wer": 50.0,
+            "finetuned_wer": 83.33333333333334,
+            "wer_improvement": -33.33333333333334,
+            "utterance_length": 12
+        },
+        {
+            "reference": "augo dine bar i seg ein varme",
+            "base_prediction": "det er jo god innen bare gi seg en varme",
+            "finetuned_prediction": "er jo ikke det en baris jeg kan vare",
+            "base_wer": 114.28571428571428,
+            "finetuned_wer": 128.57142857142858,
+            "wer_improvement": -14.285714285714306,
+            "utterance_length": 7
+        },
+        {
+            "reference": "ikkje enig",
+            "base_prediction": "ikke einig",
+            "finetuned_prediction": "ikke er enig",
+            "base_wer": 100.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 2
+        },
+        {
+            "reference": "det skal visst komma film av denne romanen har eg lest",
+            "base_prediction": "det skal vi komme og filme det noen mann har l\u00e6st",
+            "finetuned_prediction": "skal vi skumme og filmer det noe man har lagt",
+            "base_wer": 81.81818181818183,
+            "finetuned_wer": 90.9090909090909,
+            "wer_improvement": -9.09090909090908,
+            "utterance_length": 11
+        },
+        {
+            "reference": "dette er eit av sommarens store h\u00f8gdepunkt",
+            "base_prediction": "dette er etter sommeren store h\u00f8gde punkt",
+            "finetuned_prediction": "dette er etter sommerens store r\u00e6kketepunkt",
+            "base_wer": 71.42857142857143,
+            "finetuned_wer": 57.14285714285714,
+            "wer_improvement": 14.285714285714292,
+            "utterance_length": 7
+        },
+        {
+            "reference": "gjennom denne boka f\u00e5r me eit grusomt bilde p\u00e5 kva som foregjekk",
+            "base_prediction": "gjennom denne boka f\u00e5r vi grus om bildet p\u00e5 hva som f\u00f8r jeg gikk",
+            "finetuned_prediction": "jennom denne bog g\u00f8r \u00e5 f\u00e5 med et grus om b\u00e6lte p\u00e5 kors om f\u00f8rerik",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 108.33333333333333,
+            "wer_improvement": -41.66666666666667,
+            "utterance_length": 12
+        },
+        {
+            "reference": "no har eg sett filmen",
+            "base_prediction": "n\u00e5 har jeg sett filmen",
+            "finetuned_prediction": "nu har ikke s\u00e5 f\u00e6lgmand",
+            "base_wer": 40.0,
+            "finetuned_wer": 80.0,
+            "wer_improvement": -40.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "ein skuffelse",
+            "base_prediction": "en skuffelse",
+            "finetuned_prediction": "er en sk\u00f8ftf\u00e6lse",
+            "base_wer": 50.0,
+            "finetuned_wer": 150.0,
+            "wer_improvement": -100.0,
+            "utterance_length": 2
+        },
+        {
+            "reference": "ein likandes kar",
+            "base_prediction": "en liten skarf",
+            "finetuned_prediction": "en likerneskap",
+            "base_wer": 100.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 3
+        },
+        {
+            "reference": "og langenscheidts gresktyske og tyskgreske lommeordbok har med ein del vanskelege former",
+            "base_prediction": "og langenskj\u00e6ds gr\u00e6sttyske og tyskgr\u00e6ske lommobok kan v\u00e6re en del vanskeligg for \u00e5 mer",
+            "finetuned_prediction": "hvor langt endte jeg et tysk gr\u00e6ske lommobo komme med og den vanskelige format",
+            "base_wer": 91.66666666666666,
+            "finetuned_wer": 108.33333333333333,
+            "wer_improvement": -16.66666666666667,
+            "utterance_length": 12
+        },
+        {
+            "reference": "men eg har ikkje nokre sikre kjeldar \u00e5 sl\u00e5 i bordet med",
+            "base_prediction": "men jeg har ikke noen kresikere kjeller \u00e5 sl\u00e5 i bordet med",
+            "finetuned_prediction": "men jeg har ikke noen kritik jeg ikke \u00e6ldre sl\u00e5r i gode med",
+            "base_wer": 41.66666666666667,
+            "finetuned_wer": 75.0,
+            "wer_improvement": -33.33333333333333,
+            "utterance_length": 12
+        },
+        {
+            "reference": "spr\u00e5ket synes eg er godt og variert",
+            "base_prediction": "fr\u00e5ker synes eg er godt og variert",
+            "finetuned_prediction": "fruokke synes jeg er godt og varieret",
+            "base_wer": 14.285714285714285,
+            "finetuned_wer": 42.857142857142854,
+            "wer_improvement": -28.57142857142857,
+            "utterance_length": 7
+        },
+        {
+            "reference": "kvifor gidd vi slite oss gjennom b\u00f8ker som ein knapt orkar",
+            "base_prediction": "vi forgylder vi sliter oss gjennom b\u00f8ker som en knappt orkar",
+            "finetuned_prediction": "vi f\u00e5r givet slit osjen og b\u00f8ker som en knapt orker",
+            "base_wer": 45.45454545454545,
+            "finetuned_wer": 72.72727272727273,
+            "wer_improvement": -27.27272727272728,
+            "utterance_length": 11
+        },
+        {
+            "reference": "f\u00f8rste gangen eg las den",
+            "base_prediction": "just ig\u00e5ng en elastand",
+            "finetuned_prediction": "\u00f8ste gongen er lodstammet",
+            "base_wer": 100.0,
+            "finetuned_wer": 100.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "resten er kan hende meir diffuse",
+            "base_prediction": "resten ned kan hende mer diffusen",
+            "finetuned_prediction": "resten kan hente mer og diffuser",
+            "base_wer": 50.0,
+            "finetuned_wer": 83.33333333333334,
+            "wer_improvement": -33.33333333333334,
+            "utterance_length": 6
+        },
+        {
+            "reference": "for nokre f\u00e5 \u00e5r sidan h\u00f8yrde eg i adioen eit intervju med lena einjorn",
+            "base_prediction": "n\u00e5r dere f\u00e5r \u00e5r siden h\u00f8rer dere i radioen et intervju med lena einjorn",
+            "finetuned_prediction": "krafo \u00e5rsjerven h\u00f8rte ikke radioen et interview med lande og ingenjorden",
+            "base_wer": 57.14285714285714,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -42.85714285714286,
+            "utterance_length": 14
+        },
+        {
+            "reference": "fire b\u00f8ker blei det p\u00e5 meg i \u00e5r",
+            "base_prediction": "fyre b\u00f8ker blyde p\u00e5 meg i \u00e5r",
+            "finetuned_prediction": "fire b\u00f8ker pleide p\u00e5 meg i \u00e5r",
+            "base_wer": 37.5,
+            "finetuned_wer": 25.0,
+            "wer_improvement": 12.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "dette var narturleg slik han blei kjent med ida",
+            "base_prediction": "dette var naturliggselig kan ble kjent med i dag",
+            "finetuned_prediction": "dette var naturlig at slikom ble kjent med ida",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 44.44444444444444,
+            "wer_improvement": 22.222222222222214,
+            "utterance_length": 9
+        },
+        {
+            "reference": "kvar ein tanke som eg tenkte til sitt upphav dei batt",
+            "base_prediction": "hva er den tanke som jeg tenkte til sitt opphavde i batt",
+            "finetuned_prediction": "hvor er den tanke som jeg t\u00e6nkte til sit upavdeibat",
+            "base_wer": 54.54545454545454,
+            "finetuned_wer": 81.81818181818183,
+            "wer_improvement": -27.272727272727288,
+            "utterance_length": 11
+        },
+        {
+            "reference": "du kjenner meg truleg ikkje",
+            "base_prediction": "du kjenner meg til \u00e5 legge til",
+            "finetuned_prediction": "nu kjenner meg ikke",
+            "base_wer": 80.0,
+            "finetuned_wer": 60.0,
+            "wer_improvement": 20.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "eg har vore igjennom alt han har skrive",
+            "base_prediction": "jeg har v\u00e6rt gjennom alt \u00e5 skrive",
+            "finetuned_prediction": "jeg g\u00e5r gjennom aftalen og skriver",
+            "base_wer": 62.5,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -37.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "og s\u00e5g og lydde inntil ein bil",
+            "base_prediction": "og s\u00e5 lydde hun til en bil",
+            "finetuned_prediction": "h\u00e5p st\u00e5 og g\u00e5 lindel og en bil",
+            "base_wer": 71.42857142857143,
+            "finetuned_wer": 85.71428571428571,
+            "wer_improvement": -14.285714285714278,
+            "utterance_length": 7
+        },
+        {
+            "reference": "vi skal ikkje sova fr\u00e5 h\u00f8ys\u00e5teangen",
+            "base_prediction": "vi skal litt sove for \u00e5 h\u00f8ys\u00e5te angene",
+            "finetuned_prediction": "vi skal ikke sove for du har h\u00f8yt sv\u00e5te anglene",
+            "base_wer": 100.0,
+            "finetuned_wer": 133.33333333333331,
+            "wer_improvement": -33.333333333333314,
+            "utterance_length": 6
+        },
+        {
+            "reference": "desse tek eg fram og les i rett som det er",
+            "base_prediction": "dessutekig fram og leser er rett som det er",
+            "finetuned_prediction": "det sidker jeg frem og l\u00e6ser rett som det er",
+            "base_wer": 45.45454545454545,
+            "finetuned_wer": 54.54545454545454,
+            "wer_improvement": -9.090909090909086,
+            "utterance_length": 11
+        },
+        {
+            "reference": "det er jo ikkje ein typisk krim",
+            "base_prediction": "da er jo i seg en typisk kerimme",
+            "finetuned_prediction": "der er jo is\u00e6r en tydelig krim",
+            "base_wer": 71.42857142857143,
+            "finetuned_wer": 57.14285714285714,
+            "wer_improvement": 14.285714285714292,
+            "utterance_length": 7
+        },
+        {
+            "reference": "eit par amerikanske klassikarar kan eg slenga med \u00f2g",
+            "base_prediction": "et par amerikanske klassikerer kan jeg slinga med og",
+            "finetuned_prediction": "et par amerikanske klasikere kan slenge med ord",
+            "base_wer": 55.55555555555556,
+            "finetuned_wer": 55.55555555555556,
+            "wer_improvement": 0.0,
+            "utterance_length": 9
+        },
+        {
+            "reference": "sj\u00f8lv om ho ofte ristar p\u00e5 hovudet over valet mitt av sjanger",
+            "base_prediction": "kj\u00f8ll om \u00e5 ofte ristet p\u00e5 hovedover valmitt av sjanger",
+            "finetuned_prediction": "sj\u00f8lo m\u00e5 ofte rister p\u00e5 hoved\u00e5 v\u00e6re valgmitte av schanget",
+            "base_wer": 58.333333333333336,
+            "finetuned_wer": 75.0,
+            "wer_improvement": -16.666666666666664,
+            "utterance_length": 12
+        },
+        {
+            "reference": "h\u00e5per at eit bibliotek vil kunne hjelpe deg",
+            "base_prediction": "hopper at et bibliotek vil kunne hjelpe deg",
+            "finetuned_prediction": "h\u00e5per at et bibliotek vil kunne hj\u00e6lpe",
+            "base_wer": 25.0,
+            "finetuned_wer": 37.5,
+            "wer_improvement": -12.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "mykje ein skulle ha teke fatt i",
+            "base_prediction": "missen skulle ha tekk fattig",
+            "finetuned_prediction": "misselskulle har tikket fattig",
+            "base_wer": 71.42857142857143,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -28.57142857142857,
+            "utterance_length": 7
+        },
+        {
+            "reference": "her var google heldigare enn ho eller han er til vanleg",
+            "base_prediction": "her var google heldigeren ho eller han er tilvanlig",
+            "finetuned_prediction": "har vel bygget halvdeg\u00f8r den hue eller at han er til vornl\u00e6g",
+            "base_wer": 36.36363636363637,
+            "finetuned_wer": 72.72727272727273,
+            "wer_improvement": -36.36363636363637,
+            "utterance_length": 11
+        },
+        {
+            "reference": "lykka er ein sjeldan fugl av anna gavalda",
+            "base_prediction": "lykker den kjelden fugl av anna gewalder",
+            "finetuned_prediction": "ligger den sj\u00e6ldern f\u00f8kkel og vannene og gavalder",
+            "base_wer": 62.5,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -37.5,
+            "utterance_length": 8
+        },
+        {
+            "reference": "i kveld er eg diktet",
+            "base_prediction": "i kveld er det dikte",
+            "finetuned_prediction": "kvalit er det dikta",
+            "base_wer": 40.0,
+            "finetuned_wer": 80.0,
+            "wer_improvement": -40.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "no sist har eg repetert verket som lydbok i bilen",
+            "base_prediction": "n\u00e5 sist har jeg repetert verket som lydbok i bilen",
+            "finetuned_prediction": "n\u00e5 sidste har jeg repetert hverket som lydbok i bilen",
+            "base_wer": 20.0,
+            "finetuned_wer": 40.0,
+            "wer_improvement": -20.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "han brende mest aldri ein pinne",
+            "base_prediction": "han brenner mest aldri en pinne",
+            "finetuned_prediction": "han br\u00e6nker mest aldri en pinne",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 33.33333333333333,
+            "wer_improvement": 0.0,
+            "utterance_length": 6
+        },
+        {
+            "reference": "eg var i danmark og s\u00e5g rett s\u00e5 mange vindm\u00f8ller",
+            "base_prediction": "jeg var i danmark og s\u00e5g rett som om du vinn m\u00f8ller",
+            "finetuned_prediction": "jeg gjorde i danmark og solgede s\u00e5 mange de vindm\u00f8lle",
+            "base_wer": 60.0,
+            "finetuned_wer": 60.0,
+            "wer_improvement": 0.0,
+            "utterance_length": 10
+        },
+        {
+            "reference": "noko moderator trenger vi ikkje",
+            "base_prediction": "n\u00e5 kommer det r\u00e5tt hver tenker vi ikke",
+            "finetuned_prediction": "nokomoderat tvinger vi ikke",
+            "base_wer": 140.0,
+            "finetuned_wer": 80.0,
+            "wer_improvement": 60.0,
+            "utterance_length": 5
+        },
+        {
+            "reference": "men eg synest boka vart tolka bra i overf\u00f8ringa til film",
+            "base_prediction": "men ikke sinest boka vars tolker bra i overf\u00f8ringet til filmen",
+            "finetuned_prediction": "men ikke senest nukker vores told godt bra i \u00e5 v\u00e6re i f\u00f8ringer til film",
+            "base_wer": 54.54545454545454,
+            "finetuned_wer": 90.9090909090909,
+            "wer_improvement": -36.36363636363637,
+            "utterance_length": 11
+        },
+        {
+            "reference": "sj\u00f8lvbiografien til gruvearbeidaren som etter andre verdskrigen vart medlem av regjeringas i frankrike",
+            "base_prediction": "sj\u00f8lv biografien til gruvarbeideren som etter andre verskrigen v\u00e5rt medlem av regjeringass i frankrike",
+            "finetuned_prediction": "sj\u00f8l biografien til gruvarbejderen som etter andre v\u00e6rskrigen m\u00e5tte medlemmeabrieringen gas i fremklikket",
+            "base_wer": 46.15384615384615,
+            "finetuned_wer": 69.23076923076923,
+            "wer_improvement": -23.076923076923073,
+            "utterance_length": 13
+        },
+        {
+            "reference": "korfor er det ingen som tar ordet n\u00e5r ein ser seg sj\u00f8l i speilet",
+            "base_prediction": "hvorfor er det ingen som tar ord n\u00e5r den ser seg selv i speilet",
+            "finetuned_prediction": "godt for da er det ingen som t\u00f8r ordet n\u00e5r den ser seksuelig spejler",
+            "base_wer": 28.57142857142857,
+            "finetuned_wer": 64.28571428571429,
+            "wer_improvement": -35.71428571428572,
+            "utterance_length": 14
+        },
+        {
+            "reference": "blei nesten provosert",
+            "base_prediction": "bland nesten provosert",
+            "finetuned_prediction": "blik n\u00e6sten provoseret",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -66.66666666666667,
+            "utterance_length": 3
+        },
+        {
+            "reference": "meir om ibsen",
+            "base_prediction": "mayr om iksen",
+            "finetuned_prediction": "mael omixen",
+            "base_wer": 66.66666666666666,
+            "finetuned_wer": 100.0,
+            "wer_improvement": -33.33333333333334,
+            "utterance_length": 3
+        },
+        {
+            "reference": "stykket passar nok bra p\u00e5 ein ungdommskule",
+            "base_prediction": "stykkepasser nok bra p\u00e5 en ungdomsskule",
+            "finetuned_prediction": "stykkepasser nok bra p\u00e5 en ungdomskjule",
+            "base_wer": 57.14285714285714,
+            "finetuned_wer": 57.14285714285714,
+            "wer_improvement": 0.0,
+            "utterance_length": 7
+        },
+        {
+            "reference": "eit bokprosjekt for alle som vil stira ned i den menneskelege br\u00f8nn",
+            "base_prediction": "et bokprojekt for alle som vil styre ned i den menneskelige br\u00f8nn",
+            "finetuned_prediction": "et bokprojekt for alle som vil styre ned i den menneskelige br\u00f8nn",
+            "base_wer": 33.33333333333333,
+            "finetuned_wer": 33.33333333333333,
+            "wer_improvement": 0.0,
+            "utterance_length": 12
+        },
+        {
+            "reference": "eg har nettopp lese den gode borgermester",
+            "base_prediction": "jeg har nesten gleset den gode burgermester",
+            "finetuned_prediction": "heger n\u00e6ste bl\u00e6ser den gode burgermester",
+            "base_wer": 57.14285714285714,
+            "finetuned_wer": 71.42857142857143,
+            "wer_improvement": -14.285714285714292,
+            "utterance_length": 7
+        },
+        {
+            "reference": "da f\u00e5r eg g\u00e5 p\u00e5 jakt etter de nevnte b\u00f8kene",
+            "base_prediction": "d\u00e5 f\u00e5r du g\u00e5 p\u00e5 jaktet der der nemlig b\u00f8kene",
+            "finetuned_prediction": "f\u00e5r vi g\u00e5 p\u00e5 jakte der der er nemlig b\u00f8kene",
+            "base_wer": 60.0,
+            "finetuned_wer": 70.0,
+            "wer_improvement": -10.0,
+            "utterance_length": 10
+        }
+    ]
+}

@@ -1,0 +1,77 @@
+{
+    "metadata": {
+        "evaluation_date": "2024-12-16 21:54:35",
+        "base_model": "openai/whisper-small",
+        "finetuned_model": "cbc/whisper-small-ftspeech",
+        "num_samples": null,
+        "dataset": "mozilla-foundation/common_voice_15_0/nn-NO"
+    },
+    "overall_metrics": {
+        "base_model": {
+            "wer": 92.02151501568802,
+            "cer": 81.05419321057684
+        },
+        "finetuned": {
+            "wer": 81.48812191842222,
+            "cer": 36.89676237018937
+        }
+    },
+    "improvement_analysis": {
+        "mean_improvement": 8.744505494505496,
+        "median_improvement": 0.0,
+        "std_improvement": 48.001082827854084,
+        "percent_improved": 45.0,
+        "best_cases": [
+            {
+                "reference": "paris er jo ein viktig person dramaturgisk",
+                "base_pred": "\u10da\u10dc\u10da \u10d5\u10d8\u10d5 \u10d4\u10e0\u10d4 \u10db\u10e1\u10e3\u10d7 \u10d7\u10df\u10db \u10d8 \u10dc \u10e0 \u10e1 \u10e4\u10e4 \u10e6\u10e6 \u10e7\u10dd\u10d1\u10d2\u10d3 \u10ea\u10e8\u10d9\u10d0 \u10d9 \u10e3 \u10df \u10e8 \u10ee\u10eb\u10ee \u10eb \u10e9\u10e9 \u10f0\u10f2\u10ea \u10ec\u10e7 \u10f2 \u10dd \u10e2\u10ec \u10f1\u10f0 \u10f8\u10f1 \u10de\u10ed\u10e2 \u10d0 \u10f3\u10fa\u10de \u10f7 \u10ed \u10fa \u10e5\u10e5 \u10fe \u10ef\u10fd \u10f4\u10f3 \u10fc",
+                "finetuned_pred": "paris er jo en vigtig person dramaturgisk",
+                "improvement": 514.2857142857143,
+                "base_wer": 542.8571428571429,
+                "finetuned_wer": 28.57142857142857
+            },
+            {
+                "reference": "og sj\u00f8lv d\u00e5 trur eg at eg heller ville klandra meg sj\u00f8lv",
+                "base_pred": "\u1e0d \u1e07 \u1e01 \u1e05 \u1e13 \u1e1d\u1d00\u1d0f\u1d07\u1e01 \u1e23 \u1e25 \u1e09 \u1e1b \u1e25 \u1e19 \u1e0f \u1e17 \u1e1f \u1e39 \u1e21 \u1e23 \u1e21 \u1e27 \u1e27 \u1e31 \u1e3f \u1e19 \u1e15 \u1e1d \u1e29 \u1e2f \u1e2d \u1e2b \u1e2d \u1e2f \u1e37 \u1e31 \u1e3d \u1e37 \u1e2b \u1e35 \u1e33 \u1e33 \u1e15 \u1e35 \u1e3d \u1e29 \u1e39 \u1e3f \u1e3b \u1e0f \u1e03 \u1e1b \u1e17 \u1e11 \u1e03 \u1e09 \u1e05 \u1e07 \u1e11 \u1e13 \u1e0b \u1e0b \u1e01 \u1e0d \u1e3b \u1e1f sh\u1e1d",
+                "finetuned_pred": "skj\u00f8l d\u00e5 trydrede jeg heller viddlet kvandrede mig skj\u00f8rl",
+                "improvement": 458.33333333333337,
+                "base_wer": 541.6666666666667,
+                "finetuned_wer": 83.33333333333334
+            },
+            {
+                "reference": "person er eit interessant grep",
+                "base_pred": "\u1e0d\u1d43\u1da6\u1d57\u1d9c\u1d49 \u1d80\u1da0\u1da4\u1d94\u1d89\u1d85 \u1d84\u1d97\u1d4d\u1d95\u1d92\u1d8f\u1d84",
+                "finetuned_pred": "person er eit interessant greb",
+                "improvement": 80.0,
+                "base_wer": 100.0,
+                "finetuned_wer": 20.0
+            }
+        ],
+        "worst_cases": [
+            {
+                "reference": "minst ein elefant",
+                "base_pred": "minst ein elefant",
+                "finetuned_pred": "menst ej en telefon",
+                "improvement": -133.33333333333331,
+                "base_wer": 0.0,
+                "finetuned_wer": 133.33333333333331
+            },
+            {
+                "reference": "sikkert ikkje utan grunn",
+                "base_pred": "\u1e0d\u1d57\u1da6\u1d43\u1d49\u1d9c\u1da0\u1d52\u1da4\u1d4d\u1d95\u1d97\u1d4f\u1d94\u1d85\u1d92\u1d47\u1d84\u1d89\u1d48\u1d88\u1d4a\u1d8f\u1d40\u1d81\u1d82\u1d8e\u1d87\u1d44\u1d5c\u1d50\u1d93\u1d8b\u1d80\u1d55\u1d58\u1d91\u1d83\u1d86\u1d8d\u1d00\u1d07\u1d04\u1d0f\u1d05\u1d13\u1d14\u1d1c\u1d1b\u1d90\u1d02\u1d12\u1d1d\u1d15\u1d0e\u1d17\u1d21\u1d20\u1d1a\u1d31\u1d3e\u1d1f\u1d23\u1d25\u1d10\u1d56\u1d3a\u1d16\u1d5d\u1d54\u1d4c\u1d11\u1d38\u1d22\u1d0d",
+                "finetuned_pred": "sikr i siger det ikke yt om gr\u00f8n",
+                "improvement": -100.0,
+                "base_wer": 100.0,
+                "finetuned_wer": 200.0
+            },
+            {
+                "reference": "han likar \u00e5 vere i fred",
+                "base_pred": "han likar \u00e5 vere i fred",
+                "finetuned_pred": "ham likg\u00e5rd v\u00e6rre isread",
+                "improvement": -100.0,
+                "base_wer": 0.0,
+                "finetuned_wer": 100.0
+            }
+        ]
+    }
+}

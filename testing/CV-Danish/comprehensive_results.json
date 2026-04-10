@@ -1,0 +1,77 @@
+{
+    "metadata": {
+        "evaluation_date": "2024-12-15 22:39:14",
+        "base_model": "openai/whisper-small",
+        "finetuned_model": "cbc/whisper-small-ftspeech",
+        "num_samples": null,
+        "dataset": "mozilla-foundation/common_voice_15_0/da"
+    },
+    "overall_metrics": {
+        "base_model": {
+            "wer": 32.42932438907523,
+            "cer": 11.889710827168797
+        },
+        "finetuned": {
+            "wer": 22.879731672256828,
+            "cer": 8.23974445191661
+        }
+    },
+    "improvement_analysis": {
+        "mean_improvement": 11.228751131574372,
+        "median_improvement": 8.333333333333329,
+        "std_improvement": 25.367531695417707,
+        "percent_improved": 52.741407528641574,
+        "best_cases": [
+            {
+                "reference": "ja",
+                "base_pred": "ja nu kan vi lide det",
+                "finetuned_pred": "jeg",
+                "improvement": 400.0,
+                "base_wer": 500.0,
+                "finetuned_wer": 100.0
+            },
+            {
+                "reference": "0",
+                "base_pred": "nu er det",
+                "finetuned_pred": "0",
+                "improvement": 300.0,
+                "base_wer": 300.0,
+                "finetuned_wer": 0.0
+            },
+            {
+                "reference": "prindsessen jamrede gr\u00e6d",
+                "base_pred": "pr\u00f8v at se at det er en jammel lokal",
+                "finetuned_pred": "pr\u00e6ksten jammeren og",
+                "improvement": 200.0,
+                "base_wer": 300.0,
+                "finetuned_wer": 100.0
+            }
+        ],
+        "worst_cases": [
+            {
+                "reference": "hun forn\u00e6gter mig jo",
+                "base_pred": "hun forn\u00e6gter mig jo",
+                "finetuned_pred": "hun forn\u00e6gte mario",
+                "improvement": -75.0,
+                "base_wer": 0.0,
+                "finetuned_wer": 75.0
+            },
+            {
+                "reference": "hun er lun madammen",
+                "base_pred": "hun er lun madame",
+                "finetuned_pred": "pun alun madame",
+                "improvement": -75.0,
+                "base_wer": 25.0,
+                "finetuned_wer": 100.0
+            },
+            {
+                "reference": "deres overforenklede udelukkelse af databehandling udelukker signalbehandling digital teknologi",
+                "base_pred": "deres overforindklede udelukkelse af databehandling udelukker signalbehandlingen digital teknologi",
+                "finetuned_pred": "deres over for at inkludere udelukkelse af databahandling udelukkes signalbehandling digitalteknologi",
+                "improvement": -66.66666666666666,
+                "base_wer": 22.22222222222222,
+                "finetuned_wer": 88.88888888888889
+            }
+        ]
+    }
+}

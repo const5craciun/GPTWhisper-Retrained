@@ -1,0 +1,280 @@
+Running on desktop1.hpc.itu.dk:
+Requirement already satisfied: transformers in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (4.47.0)
+Requirement already satisfied: evaluate in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (0.4.3)
+Requirement already satisfied: filelock in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (3.13.1)
+Requirement already satisfied: huggingface-hub<1.0,>=0.24.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (0.26.3)
+Requirement already satisfied: numpy>=1.17 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (1.26.4)
+Requirement already satisfied: packaging>=20.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (24.2)
+Requirement already satisfied: pyyaml>=5.1 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (6.0.2)
+Requirement already satisfied: regex!=2019.12.17 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (2024.11.6)
+Requirement already satisfied: requests in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (2.32.3)
+Requirement already satisfied: tokenizers<0.22,>=0.21 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (0.21.0)
+Requirement already satisfied: safetensors>=0.4.1 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (0.4.5)
+Requirement already satisfied: tqdm>=4.27 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from transformers) (4.67.1)
+Requirement already satisfied: datasets>=2.0.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from evaluate) (3.1.0)
+Requirement already satisfied: dill in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from evaluate) (0.3.8)
+Requirement already satisfied: pandas in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from evaluate) (2.2.3)
+Requirement already satisfied: xxhash in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from evaluate) (3.5.0)
+Requirement already satisfied: multiprocess in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from evaluate) (0.70.16)
+Requirement already satisfied: fsspec>=2021.05.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from fsspec[http]>=2021.05.0->evaluate) (2024.9.0)
+Requirement already satisfied: pyarrow>=15.0.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from datasets>=2.0.0->evaluate) (16.1.0)
+Requirement already satisfied: aiohttp in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from datasets>=2.0.0->evaluate) (3.11.9)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from huggingface-hub<1.0,>=0.24.0->transformers) (4.12.2)
+Requirement already satisfied: charset-normalizer<4,>=2 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from requests->transformers) (3.3.2)
+Requirement already satisfied: idna<4,>=2.5 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from requests->transformers) (3.7)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from requests->transformers) (2.2.3)
+Requirement already satisfied: certifi>=2017.4.17 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from requests->transformers) (2024.8.30)
+Requirement already satisfied: python-dateutil>=2.8.2 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from pandas->evaluate) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from pandas->evaluate) (2024.1)
+Requirement already satisfied: tzdata>=2022.7 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from pandas->evaluate) (2024.2)
+Requirement already satisfied: aiohappyeyeballs>=2.3.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from aiohttp->datasets>=2.0.0->evaluate) (2.4.4)
+Requirement already satisfied: aiosignal>=1.1.2 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from aiohttp->datasets>=2.0.0->evaluate) (1.3.1)
+Requirement already satisfied: attrs>=17.3.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from aiohttp->datasets>=2.0.0->evaluate) (24.2.0)
+Requirement already satisfied: frozenlist>=1.1.1 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from aiohttp->datasets>=2.0.0->evaluate) (1.5.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from aiohttp->datasets>=2.0.0->evaluate) (6.1.0)
+Requirement already satisfied: propcache>=0.2.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from aiohttp->datasets>=2.0.0->evaluate) (0.2.1)
+Requirement already satisfied: yarl<2.0,>=1.17.0 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from aiohttp->datasets>=2.0.0->evaluate) (1.18.3)
+Requirement already satisfied: six>=1.5 in /home/gifa/.conda/envs/pytorchenv/lib/python3.12/site-packages (from python-dateutil>=2.8.2->pandas->evaluate) (1.17.0)
+/home/gifa/.conda/envs/pytorchenv/bin/python
+Python 3.12.2
+NVIDIA GeForce RTX 2070
+Evaluation Configuration:
+Base Model: whisper-small
+Fine-tuned Model: whisper-small-ftspeech
+Number of samples: None
+Batch size: 8
+Max audio length: 30.0 seconds
+Dataset: mozilla-foundation/common_voice_15_0/da
+
+Loading dataset...
+Generating train split: 0 examples [00:00, ? examples/s]
+Reading metadata...: 0it [00:00, ?it/s][AReading metadata...: 3381it [00:00, 267959.30it/s]
+Generating train split: 227 examples [00:00, 2048.80 examples/s]Generating train split: 500 examples [00:00, 2423.44 examples/s]Generating train split: 787 examples [00:00, 2618.76 examples/s]Generating train split: 1132 examples [00:00, 2442.73 examples/s]Generating train split: 1405 examples [00:00, 2526.46 examples/s]Generating train split: 1689 examples [00:00, 2622.86 examples/s]Generating train split: 1960 examples [00:00, 2646.65 examples/s]Generating train split: 2359 examples [00:00, 2649.38 examples/s]Generating train split: 2642 examples [00:01, 2694.54 examples/s]Generating train split: 2925 examples [00:01, 2729.44 examples/s]Generating train split: 3329 examples [00:01, 2712.42 examples/s]Generating train split: 3381 examples [00:01, 2368.88 examples/s]
+Generating validation split: 0 examples [00:00, ? examples/s]
+Reading metadata...: 0it [00:00, ?it/s][AReading metadata...: 2105it [00:00, 267318.94it/s]
+Generating validation split: 274 examples [00:00, 2601.71 examples/s]Generating validation split: 577 examples [00:00, 2847.37 examples/s]Generating validation split: 881 examples [00:00, 2929.48 examples/s]Generating validation split: 1301 examples [00:00, 2855.40 examples/s]Generating validation split: 1593 examples [00:00, 2874.12 examples/s]Generating validation split: 1888 examples [00:00, 2894.25 examples/s]Generating validation split: 2105 examples [00:00, 2596.93 examples/s]
+Generating test split: 0 examples [00:00, ? examples/s]
+Reading metadata...: 0it [00:00, ?it/s][AReading metadata...: 2444it [00:00, 272789.37it/s]
+Generating test split: 274 examples [00:00, 2328.62 examples/s]Generating test split: 581 examples [00:00, 2731.40 examples/s]Generating test split: 882 examples [00:00, 2851.22 examples/s]Generating test split: 1323 examples [00:00, 2889.25 examples/s]Generating test split: 1617 examples [00:00, 2902.22 examples/s]Generating test split: 1911 examples [00:00, 2912.49 examples/s]Generating test split: 2333 examples [00:00, 2867.78 examples/s]Generating test split: 2444 examples [00:00, 2723.20 examples/s]
+Generating other split: 0 examples [00:00, ? examples/s]
+Reading metadata...: 0it [00:00, ?it/s][AReading metadata...: 472it [00:00, 264490.51it/s]
+Generating other split: 293 examples [00:00, 2580.18 examples/s]Generating other split: 472 examples [00:00, 1975.94 examples/s]
+Generating invalidated split: 0 examples [00:00, ? examples/s]
+Reading metadata...: 0it [00:00, ?it/s][AReading metadata...: 387it [00:00, 266841.30it/s]
+Generating invalidated split: 281 examples [00:00, 2366.67 examples/s]Generating invalidated split: 387 examples [00:00, 2024.61 examples/s]
+Full dataset size: 2444
+Available fields: ['client_id', 'path', 'audio', 'sentence', 'up_votes', 'down_votes', 'age', 'gender', 'accent', 'locale', 'segment', 'variant']
+
+Dataset Overview and Characteristics:
+==================================================
+Dataset Overview:
+--------------------------------------------------
+Number of samples: 2444
+Features available: ['client_id', 'path', 'audio', 'sentence', 'up_votes', 'down_votes', 'age', 'gender', 'accent', 'locale', 'segment', 'variant']
+
+Audio Characteristics:
+--------------------------------------------------
+Sampling rate: 16000 Hz
+Average duration: 4.72 seconds
+Min duration: 1.48 seconds
+Max duration: 19.98 seconds
+
+Text Characteristics:
+--------------------------------------------------
+Average words per sample: 8.77
+Min words: 1
+Max words: 15
+
+Number of unique speakers: 120
+
+Example Sample:
+--------------------------------------------------
+Text: seks
+Client ID: 21796be65c438c3bac2d1d2404506b22c3b381e11929b3a00c1fc2b55d7e582b0c048f1ca5acd7c5f9857f04368768bef956aa6eff4d60d1fd9e66c3f0743e07
+Duration: 1.55 seconds
+
+Generating dataset distribution plots...
+
+Starting model comparison...
+Using CUDA GPU: NVIDIA GeForce RTX 2070
+Loading base model...
+Loading fine-tuned model...
+Loading dataset...
+
+Processing dataset...
+  0%|          | 0/306 [00:00<?, ?it/s]You have passed task=transcribe, but also have set `forced_decoder_ids` to [[1, 50259], [2, 50359], [3, 50363]] which creates a conflict. `forced_decoder_ids` will be ignored in favor of task=transcribe.
+From v4.47 onwards, when a model cache is to be returned, `generate` will return a `Cache` instance instead by default (as opposed to the legacy tuple of tuples format). If you want to keep returning the legacy format, please set `return_legacy_cache=True`.
+  0%|          | 1/306 [00:04<23:58,  4.72s/it]  1%|          | 2/306 [00:10<26:45,  5.28s/it]  1%|          | 3/306 [00:17<30:07,  5.96s/it]  1%|▏         | 4/306 [00:23<30:13,  6.01s/it]  2%|▏         | 5/306 [00:30<32:53,  6.56s/it]  2%|▏         | 6/306 [00:38<34:57,  6.99s/it]  2%|▏         | 7/306 [00:45<35:03,  7.04s/it]  3%|▎         | 8/306 [00:53<36:40,  7.38s/it]  3%|▎         | 9/306 [01:00<35:56,  7.26s/it]  3%|▎         | 10/306 [01:08<35:58,  7.29s/it]  4%|▎         | 11/306 [01:15<36:24,  7.41s/it]  4%|▍         | 12/306 [01:24<38:23,  7.84s/it]  4%|▍         | 13/306 [01:31<37:21,  7.65s/it]  5%|▍         | 14/306 [01:40<38:24,  7.89s/it]  5%|▍         | 15/306 [01:47<37:39,  7.77s/it]  5%|▌         | 16/306 [01:55<37:13,  7.70s/it]  6%|▌         | 17/306 [02:03<37:05,  7.70s/it]  6%|▌         | 18/306 [02:10<36:24,  7.58s/it]  6%|▌         | 19/306 [02:17<35:13,  7.36s/it]  7%|▋         | 20/306 [02:25<35:51,  7.52s/it]  7%|▋         | 21/306 [02:32<36:04,  7.59s/it]  7%|▋         | 22/306 [02:42<38:09,  8.06s/it]  8%|▊         | 23/306 [02:49<37:12,  7.89s/it]  8%|▊         | 24/306 [02:56<36:17,  7.72s/it]  8%|▊         | 25/306 [03:05<37:46,  8.06s/it]  8%|▊         | 26/306 [03:13<36:51,  7.90s/it]  9%|▉         | 27/306 [03:21<37:46,  8.12s/it]  9%|▉         | 28/306 [03:31<39:37,  8.55s/it]  9%|▉         | 29/306 [03:38<37:35,  8.14s/it] 10%|▉         | 30/306 [03:44<34:40,  7.54s/it] 10%|█         | 31/306 [03:51<34:02,  7.43s/it] 10%|█         | 32/306 [03:59<34:12,  7.49s/it] 11%|█         | 33/306 [04:07<34:49,  7.66s/it] 11%|█         | 34/306 [04:14<33:23,  7.36s/it] 11%|█▏        | 35/306 [04:22<33:43,  7.47s/it] 12%|█▏        | 36/306 [04:28<32:34,  7.24s/it] 12%|█▏        | 37/306 [04:35<32:03,  7.15s/it] 12%|█▏        | 38/306 [04:44<33:44,  7.55s/it] 13%|█▎        | 39/306 [04:53<35:33,  7.99s/it] 13%|█▎        | 40/306 [05:02<36:48,  8.30s/it] 13%|█▎        | 41/306 [05:11<37:26,  8.48s/it] 14%|█▎        | 42/306 [05:20<38:00,  8.64s/it] 14%|█▍        | 43/306 [05:26<35:11,  8.03s/it] 14%|█▍        | 44/306 [05:33<34:01,  7.79s/it] 15%|█▍        | 45/306 [05:41<34:00,  7.82s/it] 15%|█▌        | 46/306 [05:50<35:06,  8.10s/it] 15%|█▌        | 47/306 [05:57<33:14,  7.70s/it] 16%|█▌        | 48/306 [06:04<33:00,  7.68s/it] 16%|█▌        | 49/306 [06:12<32:29,  7.59s/it] 16%|█▋        | 50/306 [06:21<33:58,  7.96s/it] 17%|█▋        | 51/306 [06:30<35:00,  8.24s/it] 17%|█▋        | 52/306 [06:37<34:02,  8.04s/it] 17%|█▋        | 53/306 [06:43<31:10,  7.40s/it] 18%|█▊        | 54/306 [06:50<30:55,  7.36s/it] 18%|█▊        | 55/306 [06:57<30:00,  7.17s/it] 18%|█▊        | 56/306 [07:07<32:58,  7.91s/it] 19%|█▊        | 57/306 [07:15<33:24,  8.05s/it] 19%|█▉        | 58/306 [07:23<32:37,  7.89s/it] 19%|█▉        | 59/306 [07:29<30:18,  7.36s/it] 20%|█▉        | 60/306 [07:35<29:09,  7.11s/it] 20%|█▉        | 61/306 [07:42<28:20,  6.94s/it] 20%|██        | 62/306 [07:49<28:39,  7.05s/it] 21%|██        | 63/306 [07:57<29:20,  7.24s/it] 21%|██        | 64/306 [08:06<31:20,  7.77s/it] 21%|██        | 65/306 [08:14<31:23,  7.81s/it] 22%|██▏       | 66/306 [08:21<30:58,  7.74s/it] 22%|██▏       | 67/306 [08:28<29:29,  7.40s/it] 22%|██▏       | 68/306 [08:36<29:59,  7.56s/it] 23%|██▎       | 69/306 [08:44<30:46,  7.79s/it] 23%|██▎       | 70/306 [08:52<30:53,  7.85s/it] 23%|██▎       | 71/306 [09:00<30:25,  7.77s/it] 24%|██▎       | 72/306 [09:08<30:43,  7.88s/it] 24%|██▍       | 73/306 [09:16<31:18,  8.06s/it] 24%|██▍       | 74/306 [09:24<31:03,  8.03s/it] 25%|██▍       | 75/306 [09:33<31:31,  8.19s/it] 25%|██▍       | 76/306 [09:42<32:54,  8.58s/it] 25%|██▌       | 77/306 [09:49<29:58,  7.85s/it] 25%|██▌       | 78/306 [09:57<30:27,  8.01s/it] 26%|██▌       | 79/306 [10:06<31:08,  8.23s/it] 26%|██▌       | 80/306 [10:15<32:07,  8.53s/it] 26%|██▋       | 81/306 [10:22<30:56,  8.25s/it] 27%|██▋       | 82/306 [10:31<31:31,  8.45s/it] 27%|██▋       | 83/306 [10:40<31:36,  8.50s/it] 27%|██▋       | 84/306 [10:49<31:52,  8.62s/it] 28%|██▊       | 85/306 [10:58<32:17,  8.77s/it] 28%|██▊       | 86/306 [11:06<31:43,  8.65s/it] 28%|██▊       | 87/306 [11:15<31:46,  8.70s/it] 29%|██▉       | 88/306 [11:23<30:33,  8.41s/it] 29%|██▉       | 89/306 [11:31<29:51,  8.26s/it] 29%|██▉       | 90/306 [11:39<29:19,  8.14s/it] 30%|██▉       | 91/306 [11:47<29:28,  8.22s/it] 30%|███       | 92/306 [11:56<29:45,  8.34s/it] 30%|███       | 93/306 [12:04<29:15,  8.24s/it] 31%|███       | 94/306 [12:11<28:31,  8.08s/it] 31%|███       | 95/306 [12:22<30:32,  8.68s/it] 31%|███▏      | 96/306 [12:30<29:44,  8.50s/it] 32%|███▏      | 97/306 [12:38<29:34,  8.49s/it] 32%|███▏      | 98/306 [12:47<29:28,  8.50s/it] 32%|███▏      | 99/306 [12:56<30:11,  8.75s/it] 33%|███▎      | 100/306 [13:03<28:22,  8.26s/it] 33%|███▎      | 101/306 [13:10<27:00,  7.90s/it] 33%|███▎      | 102/306 [13:18<26:47,  7.88s/it] 34%|███▎      | 103/306 [13:27<27:44,  8.20s/it] 34%|███▍      | 104/306 [13:35<27:35,  8.19s/it] 34%|███▍      | 105/306 [13:44<28:12,  8.42s/it] 35%|███▍      | 106/306 [13:53<28:43,  8.62s/it] 35%|███▍      | 107/306 [14:02<28:43,  8.66s/it] 35%|███▌      | 108/306 [14:10<28:01,  8.49s/it] 36%|███▌      | 109/306 [14:20<29:04,  8.86s/it] 36%|███▌      | 110/306 [14:26<26:41,  8.17s/it] 36%|███▋      | 111/306 [14:34<25:55,  7.98s/it] 37%|███▋      | 112/306 [14:41<25:08,  7.77s/it] 37%|███▋      | 113/306 [14:49<25:07,  7.81s/it] 37%|███▋      | 114/306 [14:55<23:46,  7.43s/it] 38%|███▊      | 115/306 [15:03<23:16,  7.31s/it] 38%|███▊      | 116/306 [15:10<23:18,  7.36s/it] 38%|███▊      | 117/306 [15:17<23:02,  7.32s/it] 39%|███▊      | 118/306 [15:26<24:08,  7.70s/it] 39%|███▉      | 119/306 [15:33<23:05,  7.41s/it] 39%|███▉      | 120/306 [15:40<23:27,  7.57s/it] 40%|███▉      | 121/306 [15:48<23:08,  7.51s/it] 40%|███▉      | 122/306 [15:56<23:21,  7.62s/it] 40%|████      | 123/306 [16:04<24:10,  7.93s/it] 41%|████      | 124/306 [16:12<23:50,  7.86s/it] 41%|████      | 125/306 [16:20<24:06,  7.99s/it] 41%|████      | 126/306 [16:28<23:24,  7.80s/it] 42%|████▏     | 127/306 [16:36<23:40,  7.93s/it] 42%|████▏     | 128/306 [16:45<24:19,  8.20s/it] 42%|████▏     | 129/306 [16:51<22:36,  7.66s/it] 42%|████▏     | 130/306 [17:00<23:52,  8.14s/it] 43%|████▎     | 131/306 [17:09<23:47,  8.16s/it] 43%|████▎     | 132/306 [17:17<23:52,  8.23s/it] 43%|████▎     | 133/306 [17:24<22:43,  7.88s/it] 44%|████▍     | 134/306 [17:32<22:53,  7.99s/it] 44%|████▍     | 135/306 [17:41<23:04,  8.09s/it] 44%|████▍     | 136/306 [17:50<23:33,  8.31s/it] 45%|████▍     | 137/306 [17:57<22:32,  8.00s/it] 45%|████▌     | 138/306 [18:04<21:27,  7.67s/it] 45%|████▌     | 139/306 [18:10<20:30,  7.37s/it] 46%|████▌     | 140/306 [18:19<21:08,  7.64s/it] 46%|████▌     | 141/306 [18:27<21:53,  7.96s/it] 46%|████▋     | 142/306 [18:36<21:59,  8.05s/it] 47%|████▋     | 143/306 [18:43<21:23,  7.87s/it] 47%|████▋     | 144/306 [18:52<21:49,  8.08s/it] 47%|████▋     | 145/306 [18:59<20:49,  7.76s/it] 48%|████▊     | 146/306 [19:07<20:52,  7.83s/it] 48%|████▊     | 147/306 [19:14<20:00,  7.55s/it] 48%|████▊     | 148/306 [19:21<19:32,  7.42s/it] 49%|████▊     | 149/306 [19:28<19:09,  7.32s/it] 49%|████▉     | 150/306 [19:35<19:19,  7.43s/it] 49%|████▉     | 151/306 [19:44<19:41,  7.62s/it] 50%|████▉     | 152/306 [19:51<19:29,  7.59s/it] 50%|█████     | 153/306 [19:59<19:52,  7.79s/it] 50%|█████     | 154/306 [20:08<20:18,  8.02s/it] 51%|█████     | 155/306 [20:15<19:35,  7.79s/it] 51%|█████     | 156/306 [20:25<20:51,  8.34s/it] 51%|█████▏    | 157/306 [20:34<21:06,  8.50s/it] 52%|█████▏    | 158/306 [20:42<20:33,  8.33s/it] 52%|█████▏    | 159/306 [20:48<18:42,  7.64s/it] 52%|█████▏    | 160/306 [20:55<18:17,  7.52s/it] 53%|█████▎    | 161/306 [21:01<17:25,  7.21s/it] 53%|█████▎    | 162/306 [21:08<17:00,  7.08s/it] 53%|█████▎    | 163/306 [21:15<16:54,  7.10s/it] 54%|█████▎    | 164/306 [21:24<18:21,  7.76s/it] 54%|█████▍    | 165/306 [21:33<19:02,  8.10s/it] 54%|█████▍    | 166/306 [21:42<19:30,  8.36s/it] 55%|█████▍    | 167/306 [21:51<19:46,  8.54s/it] 55%|█████▍    | 168/306 [21:59<19:22,  8.42s/it] 55%|█████▌    | 169/306 [22:09<19:53,  8.72s/it] 56%|█████▌    | 170/306 [22:16<18:44,  8.27s/it] 56%|█████▌    | 171/306 [22:24<18:13,  8.10s/it] 56%|█████▌    | 172/306 [22:33<18:45,  8.40s/it] 57%|█████▋    | 173/306 [22:42<18:56,  8.54s/it] 57%|█████▋    | 174/306 [22:50<18:54,  8.59s/it] 57%|█████▋    | 175/306 [22:57<17:25,  7.98s/it] 58%|█████▊    | 176/306 [23:04<16:28,  7.60s/it] 58%|█████▊    | 177/306 [23:10<15:26,  7.18s/it] 58%|█████▊    | 178/306 [23:17<15:32,  7.28s/it] 58%|█████▊    | 179/306 [23:25<15:35,  7.37s/it] 59%|█████▉    | 180/306 [23:33<16:07,  7.68s/it] 59%|█████▉    | 181/306 [23:43<16:56,  8.14s/it] 59%|█████▉    | 182/306 [23:52<17:25,  8.43s/it] 60%|█████▉    | 183/306 [24:00<16:57,  8.27s/it] 60%|██████    | 184/306 [24:08<17:07,  8.42s/it] 60%|██████    | 185/306 [24:17<16:48,  8.34s/it] 61%|██████    | 186/306 [24:24<16:23,  8.20s/it] 61%|██████    | 187/306 [24:33<16:22,  8.26s/it] 61%|██████▏   | 188/306 [24:42<16:53,  8.59s/it] 62%|██████▏   | 189/306 [24:50<16:22,  8.39s/it] 62%|██████▏   | 190/306 [24:58<15:47,  8.17s/it] 62%|██████▏   | 191/306 [25:07<15:58,  8.33s/it] 63%|██████▎   | 192/306 [25:15<15:53,  8.36s/it] 63%|██████▎   | 193/306 [25:23<15:46,  8.37s/it] 63%|██████▎   | 194/306 [25:31<15:18,  8.20s/it] 64%|██████▎   | 195/306 [25:41<15:51,  8.57s/it] 64%|██████▍   | 196/306 [25:49<15:39,  8.54s/it] 64%|██████▍   | 197/306 [25:58<15:37,  8.60s/it] 65%|██████▍   | 198/306 [26:07<16:00,  8.89s/it] 65%|██████▌   | 199/306 [26:15<15:12,  8.53s/it] 65%|██████▌   | 200/306 [26:25<15:36,  8.83s/it] 66%|██████▌   | 201/306 [26:35<16:10,  9.24s/it] 66%|██████▌   | 202/306 [26:43<15:22,  8.87s/it] 66%|██████▋   | 203/306 [26:51<14:42,  8.57s/it] 67%|██████▋   | 204/306 [27:00<14:48,  8.71s/it] 67%|██████▋   | 205/306 [27:09<14:59,  8.90s/it] 67%|██████▋   | 206/306 [27:17<14:09,  8.49s/it] 68%|██████▊   | 207/306 [27:24<13:37,  8.25s/it] 68%|██████▊   | 208/306 [27:33<13:42,  8.39s/it] 68%|██████▊   | 209/306 [27:41<13:26,  8.31s/it] 69%|██████▊   | 210/306 [27:50<13:24,  8.38s/it] 69%|██████▉   | 211/306 [27:58<13:21,  8.43s/it] 69%|██████▉   | 212/306 [28:06<12:49,  8.18s/it] 70%|██████▉   | 213/306 [28:14<12:27,  8.04s/it] 70%|██████▉   | 214/306 [28:20<11:42,  7.64s/it] 70%|███████   | 215/306 [28:28<11:48,  7.79s/it] 71%|███████   | 216/306 [28:35<11:04,  7.38s/it] 71%|███████   | 217/306 [28:42<10:51,  7.31s/it] 71%|███████   | 218/306 [28:50<11:03,  7.54s/it] 72%|███████▏  | 219/306 [28:57<10:39,  7.35s/it] 72%|███████▏  | 220/306 [29:04<10:31,  7.34s/it] 72%|███████▏  | 221/306 [29:12<10:44,  7.58s/it] 73%|███████▎  | 222/306 [29:22<11:37,  8.30s/it] 73%|███████▎  | 223/306 [29:30<11:06,  8.03s/it] 73%|███████▎  | 224/306 [29:38<10:52,  7.96s/it] 74%|███████▎  | 225/306 [29:46<11:01,  8.16s/it] 74%|███████▍  | 226/306 [29:54<10:45,  8.07s/it] 74%|███████▍  | 227/306 [30:03<10:57,  8.32s/it] 75%|███████▍  | 228/306 [30:12<10:57,  8.44s/it] 75%|███████▍  | 229/306 [30:19<10:34,  8.25s/it] 75%|███████▌  | 230/306 [30:29<10:48,  8.53s/it] 75%|███████▌  | 231/306 [30:37<10:26,  8.35s/it] 76%|███████▌  | 232/306 [30:45<10:19,  8.38s/it] 76%|███████▌  | 233/306 [30:53<09:59,  8.22s/it] 76%|███████▋  | 234/306 [31:01<09:51,  8.22s/it] 77%|███████▋  | 235/306 [31:10<09:56,  8.40s/it] 77%|███████▋  | 236/306 [31:19<09:56,  8.52s/it] 77%|███████▋  | 237/306 [31:27<09:47,  8.51s/it] 78%|███████▊  | 238/306 [31:36<09:41,  8.55s/it] 78%|███████▊  | 239/306 [31:45<09:39,  8.65s/it] 78%|███████▊  | 240/306 [31:54<09:33,  8.69s/it] 79%|███████▉  | 241/306 [32:01<09:01,  8.33s/it] 79%|███████▉  | 242/306 [32:10<08:57,  8.40s/it] 79%|███████▉  | 243/306 [32:16<08:20,  7.95s/it] 80%|███████▉  | 244/306 [32:24<07:59,  7.73s/it] 80%|████████  | 245/306 [32:31<07:49,  7.70s/it] 80%|████████  | 246/306 [32:39<07:49,  7.83s/it] 81%|████████  | 247/306 [32:47<07:28,  7.60s/it] 81%|████████  | 248/306 [32:55<07:34,  7.84s/it] 81%|████████▏ | 249/306 [33:02<07:10,  7.55s/it] 82%|████████▏ | 250/306 [33:10<07:09,  7.67s/it] 82%|████████▏ | 251/306 [33:16<06:43,  7.34s/it] 82%|████████▏ | 252/306 [33:23<06:26,  7.15s/it] 83%|████████▎ | 253/306 [33:29<06:02,  6.84s/it] 83%|████████▎ | 254/306 [33:38<06:33,  7.56s/it] 83%|████████▎ | 255/306 [33:45<06:15,  7.37s/it] 84%|████████▎ | 256/306 [33:54<06:32,  7.85s/it] 84%|████████▍ | 257/306 [34:03<06:32,  8.01s/it] 84%|████████▍ | 258/306 [34:11<06:24,  8.02s/it] 85%|████████▍ | 259/306 [34:18<06:13,  7.94s/it] 85%|████████▍ | 260/306 [34:27<06:19,  8.26s/it] 85%|████████▌ | 261/306 [34:37<06:25,  8.56s/it] 86%|████████▌ | 262/306 [34:44<05:57,  8.13s/it] 86%|████████▌ | 263/306 [34:52<05:46,  8.06s/it] 86%|████████▋ | 264/306 [35:00<05:46,  8.26s/it] 87%|████████▋ | 265/306 [35:09<05:45,  8.42s/it] 87%|████████▋ | 266/306 [35:18<05:36,  8.41s/it] 87%|████████▋ | 267/306 [35:26<05:29,  8.45s/it] 88%|████████▊ | 268/306 [35:34<05:18,  8.38s/it] 88%|████████▊ | 269/306 [35:43<05:12,  8.44s/it] 88%|████████▊ | 270/306 [35:51<04:59,  8.33s/it] 89%|████████▊ | 271/306 [35:59<04:51,  8.33s/it] 89%|████████▉ | 272/306 [36:08<04:45,  8.40s/it] 89%|████████▉ | 273/306 [36:16<04:36,  8.39s/it] 90%|████████▉ | 274/306 [36:24<04:25,  8.30s/it] 90%|████████▉ | 275/306 [36:34<04:29,  8.70s/it] 90%|█████████ | 276/306 [36:43<04:19,  8.65s/it] 91%|█████████ | 277/306 [36:51<04:12,  8.72s/it] 91%|█████████ | 278/306 [36:59<03:56,  8.44s/it] 91%|█████████ | 279/306 [37:08<03:49,  8.50s/it] 92%|█████████▏| 280/306 [37:16<03:37,  8.35s/it] 92%|█████████▏| 281/306 [37:25<03:35,  8.63s/it] 92%|█████████▏| 282/306 [37:34<03:26,  8.61s/it] 92%|█████████▏| 283/306 [37:43<03:22,  8.82s/it] 93%|█████████▎| 284/306 [37:51<03:06,  8.48s/it] 93%|█████████▎| 285/306 [37:58<02:52,  8.23s/it] 93%|█████████▎| 286/306 [38:06<02:39,  7.99s/it] 94%|█████████▍| 287/306 [38:14<02:33,  8.06s/it] 94%|█████████▍| 288/306 [38:23<02:28,  8.24s/it] 94%|█████████▍| 289/306 [38:31<02:17,  8.11s/it] 95%|█████████▍| 290/306 [38:39<02:12,  8.29s/it] 95%|█████████▌| 291/306 [38:48<02:08,  8.54s/it] 95%|█████████▌| 292/306 [38:55<01:51,  7.98s/it] 96%|█████████▌| 293/306 [39:03<01:42,  7.86s/it] 96%|█████████▌| 294/306 [39:12<01:41,  8.44s/it] 96%|█████████▋| 295/306 [39:21<01:34,  8.58s/it] 97%|█████████▋| 296/306 [39:28<01:18,  7.88s/it] 97%|█████████▋| 297/306 [39:34<01:06,  7.33s/it] 97%|█████████▋| 298/306 [39:42<01:00,  7.60s/it] 98%|█████████▊| 299/306 [39:50<00:53,  7.65s/it] 98%|█████████▊| 300/306 [39:56<00:43,  7.23s/it] 98%|█████████▊| 301/306 [40:02<00:34,  6.99s/it] 99%|█████████▊| 302/306 [40:10<00:29,  7.29s/it] 99%|█████████▉| 303/306 [40:19<00:23,  7.74s/it] 99%|█████████▉| 304/306 [40:27<00:15,  7.76s/it]100%|█████████▉| 305/306 [40:36<00:08,  8.10s/it]100%|██████████| 306/306 [40:39<00:00,  6.79s/it]100%|██████████| 306/306 [40:39<00:00,  7.97s/it]
+
+Analyzing error patterns...
+Creating visualizations...
+
+==================================================
+EVALUATION RESULTS
+==================================================
+
+Overall Metrics:
+Base Model     - WER: 32.43% | CER: 11.89%
+Fine-tuned     - WER: 22.88% | CER: 8.24%
+Improvement    - WER: 9.55% | CER: 3.65%
+
+Analysis by Utterance Length:
+
+Short utterances:
+Base Model     - WER: 60.25% ± 56.55% (n=217)
+Fine-tuned     - WER: 31.57% ± 32.74%
+
+Medium utterances:
+Base Model     - WER: 32.96% ± 24.75% (n=2227)
+Fine-tuned     - WER: 23.43% ± 21.26%
+
+Long utterances:
+No samples in this category
+
+Improvement Analysis:
+Mean Improvement: 11.23%
+Median Improvement: 8.33%
+Percentage of Samples Improved: 52.7%
+
+Best Improvements:
+
+1. Improvement: 400.00%
+Reference: ja
+Base Model: ja nu kan vi lide det
+Fine-tuned: jeg
+
+2. Improvement: 300.00%
+Reference: 0
+Base Model: nu er det
+Fine-tuned: 0
+
+3. Improvement: 200.00%
+Reference: prindsessen jamrede græd
+Base Model: prøv at se at det er en jammel lokal
+Fine-tuned: præksten jammeren og
+
+Worst Cases:
+
+1. Deterioration: 75.00%
+Reference: hun fornægter mig jo
+Base Model: hun fornægter mig jo
+Fine-tuned: hun fornægte mario
+
+2. Deterioration: 75.00%
+Reference: hun er lun madammen
+Base Model: hun er lun madame
+Fine-tuned: pun alun madame
+
+3. Deterioration: 66.67%
+Reference: deres overforenklede udelukkelse af databehandling udelukker signalbehandling digital teknologi
+Base Model: deres overforindklede udelukkelse af databehandling udelukker signalbehandlingen digital teknologi
+Fine-tuned: deres over for at inkludere udelukkelse af databahandling udelukkes signalbehandling digitalteknologi
+
+Detailed Error Analysis
+==================================================
+
+1. Best Improvements:
+
+Example 1 (Improvement: 400.00%)
+Reference: ja
+Base Model: ja nu kan vi lide det
+Fine-tuned: jeg
+
+Improvement Analysis:
+Words correctly added: set()
+Incorrect words removed: {'det', 'vi', 'lide', 'nu', 'kan'}
+
+Example 2 (Improvement: 300.00%)
+Reference: 0
+Base Model: nu er det
+Fine-tuned: 0
+
+Improvement Analysis:
+Words correctly added: {'0'}
+Incorrect words removed: {'det', 'nu', 'er'}
+
+Example 3 (Improvement: 200.00%)
+Reference: prindsessen jamrede græd
+Base Model: prøv at se at det er en jammel lokal
+Fine-tuned: præksten jammeren og
+
+Improvement Analysis:
+Words correctly added: set()
+Incorrect words removed: {'det', 'lokal', 'er', 'prøv', 'en', 'se', 'at', 'jammel'}
+
+2. Worst Cases:
+
+Example 1 (Deterioration: 75.00%)
+Reference: hun fornægter mig jo
+Base Model: hun fornægter mig jo
+Fine-tuned: hun fornægte mario
+
+Error Analysis:
+Words incorrectly removed: {'mig', 'jo', 'fornægter'}
+Incorrect words added: {'fornægte', 'mario'}
+
+Example 2 (Deterioration: 75.00%)
+Reference: hun er lun madammen
+Base Model: hun er lun madame
+Fine-tuned: pun alun madame
+
+Error Analysis:
+Words incorrectly removed: {'lun', 'er', 'hun'}
+Incorrect words added: {'alun', 'pun'}
+
+Example 3 (Deterioration: 66.67%)
+Reference: deres overforenklede udelukkelse af databehandling udelukker signalbehandling digital teknologi
+Base Model: deres overforindklede udelukkelse af databehandling udelukker signalbehandlingen digital teknologi
+Fine-tuned: deres over for at inkludere udelukkelse af databahandling udelukkes signalbehandling digitalteknologi
+
+Error Analysis:
+Words incorrectly removed: {'teknologi', 'udelukker', 'databehandling', 'digital'}
+Incorrect words added: {'udelukkes', 'digitalteknologi', 'inkludere', 'over', 'databahandling', 'for', 'at'}
+
+Creating advanced visualizations...
+
+Overall Results
+==================================================
+
+1. Overall Performance:
+Base Model WER: 32.43%
+Fine-tuned WER: 22.88%
+WER Improvement: 9.55%
+
+2. Character Error Rate (CER) Analysis:
+Base Model CER: 11.89%
+Fine-tuned CER: 8.24%
+CER Improvement: 3.65%
+
+3. Analysis by Utterance Length:
+
+Short utterances:
+Number of samples: 217
+Base Model:
+  - Average WER: 60.25% ± 56.55%
+  - Median WER: 50.00%
+Fine-tuned Model:
+  - Average WER: 31.57% ± 32.74%
+  - Median WER: 25.00%
+
+Medium utterances:
+Number of samples: 2227
+Base Model:
+  - Average WER: 32.96% ± 24.75%
+  - Median WER: 28.57%
+Fine-tuned Model:
+  - Average WER: 23.43% ± 21.26%
+  - Median WER: 20.00%
+
+Long utterances:
+No samples in this category
+
+Saving all results...
+
+Evaluation complete. Results saved to:
+- comprehensive_results.json (readable results)
+- evaluation_results.pkl (complete data for further analysis)
+- transcriptions.json (all transcriptions)
+- dataset_distributions.png
+- detailed_analysis.png
+- asr_analysis.png

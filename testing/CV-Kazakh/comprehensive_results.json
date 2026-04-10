@@ -1,0 +1,77 @@
+{
+    "metadata": {
+        "evaluation_date": "2024-12-15 15:51:36",
+        "base_model": "openai/whisper-small",
+        "finetuned_model": "cbc/whisper-small-ftspeech",
+        "num_samples": null,
+        "dataset": "mozilla-foundation/common_voice_15_0/kk"
+    },
+    "overall_metrics": {
+        "base_model": {
+            "wer": 84.3986543313709,
+            "cer": 27.249716912009593
+        },
+        "finetuned": {
+            "wer": 91.08494533221194,
+            "cer": 38.54659295277426
+        }
+    },
+    "improvement_analysis": {
+        "mean_improvement": -6.181514604881439,
+        "median_improvement": 0.0,
+        "std_improvement": 20.222316937355988,
+        "percent_improved": 15.577889447236181,
+        "best_cases": [
+            {
+                "reference": "\u0442\u0430\u043c\u044b\u0440 \u0442\u0430\u0440\u0442\u049b\u0430\u043d \u0442\u0430\u0440\u044b\u049b\u043f\u0430\u0441",
+                "base_pred": "\u0442\u0430 \u04d9\u043c\u0456\u0440 \u0442\u0430\u0440\u0434\u044b\u0493\u0430\u043d \u0442\u0430\u0440\u044b\u049b \u0431\u0430\u0441\u044b",
+                "finetuned_pred": "\u0442\u0430\u0440\u043c\u0430\u0440\u0441\u0442\u0430\u0440 \u0442\u04b1\u0493\u0430\u043d \u0442\u0430\u0440\u0430\u0434\u043e\u043a\u043f\u0430\u0441",
+                "improvement": 66.66666666666669,
+                "base_wer": 166.66666666666669,
+                "finetuned_wer": 100.0
+            },
+            {
+                "reference": "\u04e9\u0437\u0456\u04a3\u0434\u0456 \u043e\u043b\u0436\u0430\u043b\u0430\u0442\u043f\u0430\u0439 \u04e9\u0437\u0433\u0435\u043d\u0456 \u043e\u043b\u0436\u0430\u043b\u0430\u0439 \u0430\u043b\u043c\u0430\u0439\u0441\u044b\u04a3",
+                "base_pred": "\u0443\u044b\u0437\u044b\u043d\u0434\u044b \u04e9\u043b \u0436\u04b1\u043b \u043e\u0442\u043f\u0430\u0439\u044b \u04af\u0437\u0433\u0435\u043d\u0456\u04a3 \u043e\u043b \u0436\u044b\u043b\u0430\u0439 \u0430\u043b\u043c\u0430\u0439\u0441\u044b\u043d",
+                "finetuned_pred": "\u0443\u0456\u0437\u0456\u04a3\u0434\u0456 \u0431\u043e\u043b\u0436\u0443\u043b\u0430 \u0431\u0430\u0435\u04a3\u0493\u044b\u0437\u0493\u0435\u043d\u0456 \u0431\u043e\u043b\u0437\u0443\u043b\u0430 \u044f\u0493\u044b\u043c\u0430\u0439\u0441\u044b\u04a3",
+                "improvement": 60.0,
+                "base_wer": 160.0,
+                "finetuned_wer": 100.0
+            },
+            {
+                "reference": "\u0436\u0430\u043c\u0430\u043d\u043d\u044b\u04a3 \u043e\u0439\u044b\u043d\u044b \u0436\u0430\u043c\u0430\u043d \u0431\u04b1\u049b\u0430\u043d\u044b\u04a3 \u043c\u043e\u0439\u043d\u044b \u0436\u0430\u043c\u0430\u043d",
+                "base_pred": "\u0436\u0430\u043c\u0430\u043d\u0434\u044b\u04a3 \u04e9\u0439\u0456\u043d\u0435 \u0436\u0430\u043c\u0430\u043d \u0431\u04b1\u049b\u0430\u043d\u044b\u043d \u04af\u043d\u0456\u0448\u0430\u043c\u0430\u043d",
+                "finetuned_pred": "\u0436\u0430\u043c\u0430\u043d\u043d\u044b\u04a3 \u043e\u0439\u043d\u044b \u0436\u0430\u043c\u0430\u043d \u0431\u04b1\u049b\u0430\u043d\u044b\u04a3 \u043c\u043e\u0439\u043d\u044b \u0448\u0430\u043c\u0430\u043d",
+                "improvement": 50.000000000000014,
+                "base_wer": 83.33333333333334,
+                "finetuned_wer": 33.33333333333333
+            }
+        ],
+        "worst_cases": [
+            {
+                "reference": "\u04e9\u0437 \u0445\u0430\u043b\u049b\u044b\u043d\u044b\u04a3 \u049b\u0430\u0440\u0493\u044b\u0441\u044b\u043d\u0430 \u049b\u0430\u043b\u0493\u0430\u043d \u04e9\u0437\u0433\u0435 \u0445\u0430\u043b\u044b\u049b\u0442\u044b\u04a3 \u0430\u043b\u0493\u044b\u0441\u044b\u043d \u0430\u043b\u043c\u0430\u0441",
+                "base_pred": "\u0443\u044b\u0437 \u0445\u0430\u043b\u049b\u044b\u043d\u044b\u04a3 \u049b\u0430\u0440\u0493\u044b\u0441\u044b\u043d\u0430 \u049b\u0430\u043b\u0493\u0430\u043d \u04e9\u0437\u0433\u0435 \u0445\u0430\u043b\u044b\u049b\u0442\u044b\u04a3 \u0430\u043b\u0493\u044b\u0441\u044b\u043d \u0430\u043b\u043c\u0430\u0441",
+                "finetuned_pred": "\u04b3\u04d9\u0441 \u049b\u0430\u043b\u049b\u044b\u043d\u044b\u04a3 \u049b\u0430\u0440\u0493\u044b\u0441\u044b\u04a3 \u0430\u049b\u044b\u043b\u0493\u0430\u043d \u04b3\u0499\u0437\u0433\u0435 \u049b\u0430\u043b\u0430\u049b\u0442\u044b\u04a3 \u0430\u0440\u0493\u044b\u043b\u044b\u0441\u044b\u04a3 \u0430\u043b\u043c\u0430\u0437",
+                "improvement": -87.5,
+                "base_wer": 12.5,
+                "finetuned_wer": 100.0
+            },
+            {
+                "reference": "\u0436\u043e\u049b \u049b\u043e\u043b\u044b\u043c\u043d\u0430\u043d \u043a\u0435\u043b\u043c\u0435\u0439\u0434\u0456",
+                "base_pred": "\u0436\u043e\u049b \u049b\u043e\u043b\u043c\u0435\u043d \u043a\u0435\u043b\u043c\u0435\u0439\u0434\u0456",
+                "finetuned_pred": "\u0436\u04b1\u049b \u049b\u04b1\u0493\u044b\u04a3\u0430\u043d\u0493\u044b\u043b\u043c\u0435\u0434\u0456",
+                "improvement": -66.66666666666667,
+                "base_wer": 33.33333333333333,
+                "finetuned_wer": 100.0
+            },
+            {
+                "reference": "\u043c\u04d9\u0443\u0435\u043b\u0456 \u0430\u0493\u0430\u0448 \u043c\u0430\u0439\u044b\u0441\u049b\u0430\u049b",
+                "base_pred": "\u043c\u04e9\u0435\u043b\u0456 \u0430\u0493\u0430\u0448 \u043c\u0430\u0439\u044b\u0441\u049b\u0430\u049b",
+                "finetuned_pred": "\u043c\u04d9\u043b\u0456 \u04b1\u0493\u0430\u0448\u043c\u0430\u0439\u044b \u049b\u0440\u0430\u043a",
+                "improvement": -66.66666666666667,
+                "base_wer": 33.33333333333333,
+                "finetuned_wer": 100.0
+            }
+        ]
+    }
+}

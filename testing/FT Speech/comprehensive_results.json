@@ -1,0 +1,77 @@
+{
+    "metadata": {
+        "evaluation_date": "2024-12-17 01:53:58",
+        "base_model": "openai/whisper-small",
+        "finetuned_model": "cbc/whisper-small-ftspeech",
+        "num_samples": null,
+        "dataset": "alexandrainst/ftspeech/default"
+    },
+    "overall_metrics": {
+        "base_model": {
+            "wer": 34.022451711234645,
+            "cer": 18.259424227055202
+        },
+        "finetuned": {
+            "wer": 16.22912860394908,
+            "cer": 8.355051613345987
+        }
+    },
+    "improvement_analysis": {
+        "mean_improvement": 22.62705192425426,
+        "median_improvement": 17.64705882352941,
+        "std_improvement": 25.93782293679831,
+        "percent_improved": 83.65598766489634,
+        "best_cases": [
+            {
+                "reference": "nu",
+                "base_pred": "det er en gaj",
+                "finetuned_pred": "jo",
+                "improvement": 300.0,
+                "base_wer": 400.0,
+                "finetuned_wer": 100.0
+            },
+            {
+                "reference": "man",
+                "base_pred": "alts\u00e5 den ene del af det",
+                "finetuned_pred": "den ene del",
+                "improvement": 300.0,
+                "base_wer": 600.0,
+                "finetuned_wer": 300.0
+            },
+            {
+                "reference": "at",
+                "base_pred": "det er chefen pr\u00f8v her",
+                "finetuned_pred": "chefen pr\u00f8ver at",
+                "improvement": 300.0,
+                "base_wer": 500.0,
+                "finetuned_wer": 200.0
+            }
+        ],
+        "worst_cases": [
+            {
+                "reference": "mad sl\u00e5r",
+                "base_pred": "mad sl\u00e5r barnet osv",
+                "finetuned_pred": "mad sl\u00e5r barnet sa videre s\u00e5 man s\u00f8rger for",
+                "improvement": -250.0,
+                "base_wer": 100.0,
+                "finetuned_wer": 350.0
+            },
+            {
+                "reference": "bevidste sk\u00e6ldsord",
+                "base_pred": "bevidste skelthog",
+                "finetuned_pred": "er en bevidst skilsord",
+                "improvement": -150.0,
+                "base_wer": 50.0,
+                "finetuned_wer": 200.0
+            },
+            {
+                "reference": "dem",
+                "base_pred": "tak for besparen",
+                "finetuned_pred": "at sp\u00f8rge sig lidt",
+                "improvement": -100.0,
+                "base_wer": 300.0,
+                "finetuned_wer": 400.0
+            }
+        ]
+    }
+}
